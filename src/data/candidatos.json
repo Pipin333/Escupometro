@@ -1,48 +1,47 @@
 [
   {
-    "id": "news-2026-11-27-f5769bbf38__dicho-giras-extranjero",
+    "id": "news-2026-11-28-4594841d1d__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-11-27-f5769bbf38",
-      "titulo": "\"Parte fundamental del nuevo cine chileno\": Muere a los 98 años Shenda Román, actriz conocida por su trabajo en\"Tres tristes tigres\" y \"El Chacal de Nahueltoro\"",
-      "bajada": "Tras el Golpe de Estado de 1973, Román Dobson se exilió en Cuba trabajando en montajes como \"Guarda tu luz, oh patria\", obra que la llevó de gira por Europa. Al retornar a Chile se dedicó a la docencia, participando fugazmente en cortometrajes. Por su trabajo en pos de los derechos de las mujeres en 2015 fue reconocida con el premio Elena Caffarena. En 2021 fue una de las candidatas al Premio Nacional de Artes de la ",
-      "medio": "The Clinic",
-      "fecha": "2026-11-27",
-      "publicadoEn": "2026-11-27T23:39:41.000Z",
-      "url": "https://www.theclinic.cl/2026/11/27/parte-fundamental-del-nuevo-cine-chileno-muere-a-los-98-anos-shenda-roman-actriz-conocida-por-su-trabajo-entres-tristes-tigres-y-el-chacal-de-nahueltoro/"
+      "id": "news-2026-11-28-4594841d1d",
+      "titulo": "Amnistía Internacional acusa al ministro Rabat de excluir tratados internacionales para liberar a violadores, abusadores y criminales de lesa humanidad",
+      "bajada": "El Ciudadano Amnistía Internacional expone en la acusación constitucional contra el ministro de Justicia y derechos humanos: \"El ministro Rabat decidió excluir una parte del ordenamiento jurídico de su ponderación\" La organización expuso ante la comisión revisora de la acusación constitucional contra el ministro de Justicia y Derechos Humanos, Fernando Rabat, instancia en la que cuestionó la […] La entrada Amnistía I",
+      "medio": "El Ciudadano",
+      "fecha": "2026-11-28",
+      "publicadoEn": "2026-11-28T14:32:28.000Z",
+      "url": "https://www.elciudadano.com/actualidad/amnistia-internacional-acusa-al-ministro-rabat-de-excluir-tratados-internacionales-para-liberar-a-violadores-y-genocidas/11/28/"
     },
     "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
       "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
       ]
     },
-    "scoreContradiccion": 60,
-    "tipoChoque": "Bumerán retórico",
+    "scoreContradiccion": 72,
+    "tipoChoque": "Inversión de postura",
     "evidenciasLexicas": [
-      "gira",
-      "roma",
-      "europa",
-      "xi"
+      "abusador",
+      "violador",
+      "justicia",
+      "rabat"
     ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, roma, europa, xi). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (abusador, violador, justicia, rabat). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL)).",
     "generadoEn": "2026-11-28",
     "metodoAnalisis": "motor-determinista"
   }
