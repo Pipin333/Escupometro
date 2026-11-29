@@ -1,52 +1,5 @@
 [
   {
-    "id": "news-2026-11-29-70fb668188__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-29-70fb668188",
-      "titulo": "Diputado Cuadrado por AC a Rabat: \"Los violadores no tienen perdón y los que les rebajan las penas merecen castigo ejemplar\"",
-      "bajada": "El Ciudadano «Yo votaré para castigar a Rabat» El diputado Carlos Cuadrado Prats confirmó a través de sus redes sociales que votará a favor de la acusación constitucional contra el ministro de Justicia y Derechos Humanos, Fernando Rabat. «Los violadores de niños no tienen perdón y los que les rebajan las penas merecen castigo ejemplar. Con los […] La entrada Diputado Cuadrado por AC a Rabat: \"Los violadores no tienen",
-      "medio": "El Ciudadano",
-      "fecha": "2026-11-29",
-      "publicadoEn": "2026-11-29T14:14:11.000Z",
-      "url": "https://www.elciudadano.com/actualidad/diputado-cuadrado-por-ac-a-rabat-los-violadores-no-tienen-perdon-y-los-que-les-rebajan-las-penas-merecen-castigo-ejemplar/11/29/"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "violador",
-      "justicia",
-      "rabat"
-    ],
-    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, pena, violador, justicia, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-11-29",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-11-29-0f9cb54990__dicho-giras-extranjero",
     "noticia": {
       "id": "news-2026-11-29-0f9cb54990",
