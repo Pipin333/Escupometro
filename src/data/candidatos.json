@@ -1,1 +1,95 @@
-[]
+[
+  {
+    "id": "news-2026-11-29-70fb668188__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-29-70fb668188",
+      "titulo": "Diputado Cuadrado por AC a Rabat: \"Los violadores no tienen perdón y los que les rebajan las penas merecen castigo ejemplar\"",
+      "bajada": "El Ciudadano «Yo votaré para castigar a Rabat» El diputado Carlos Cuadrado Prats confirmó a través de sus redes sociales que votará a favor de la acusación constitucional contra el ministro de Justicia y Derechos Humanos, Fernando Rabat. «Los violadores de niños no tienen perdón y los que les rebajan las penas merecen castigo ejemplar. Con los […] La entrada Diputado Cuadrado por AC a Rabat: \"Los violadores no tienen",
+      "medio": "El Ciudadano",
+      "fecha": "2026-11-29",
+      "publicadoEn": "2026-11-29T14:14:11.000Z",
+      "url": "https://www.elciudadano.com/actualidad/diputado-cuadrado-por-ac-a-rabat-los-violadores-no-tienen-perdon-y-los-que-les-rebajan-las-penas-merecen-castigo-ejemplar/11/29/"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "violador",
+      "justicia",
+      "rabat"
+    ],
+    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, pena, violador, justicia, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-11-29",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-29-0f9cb54990__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-11-29-0f9cb54990",
+      "titulo": "Crisis de confianza en La Moneda: 62,2% considera a Kast «poco o nada creíble» y aprobación cae al 21,4%, según Pulso Ciudadano",
+      "bajada": "El Ciudadano Baja aprobación presidencial Una nueva versión de la encuesta Pulso Ciudadano, correspondiente a noviembre, reveló que solo un 21,4% aprueba la gestión del presidente José Antonio Kast, mientras que un 66,5% la desaprueba, según informó Radio Biobío. La edición 130 del sondeo, que considera un universo de 1.038 casos con un margen de error del […] La entrada Crisis de confianza en La Moneda: 62,2% consid",
+      "medio": "El Ciudadano",
+      "fecha": "2026-11-29",
+      "publicadoEn": "2026-11-29T15:16:38.000Z",
+      "url": "https://www.elciudadano.com/actualidad/crisis-de-confianza-en-la-moneda-622-considera-a-kast-poco-o-nada-creible-y-aprobacion-cae-al-214-segun-pulso-ciudadano/11/29/"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
+      ]
+    },
+    "scoreContradiccion": 58,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "crisis",
+      "moneda",
+      "presidente"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (crisis, moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-11-29",
+    "metodoAnalisis": "motor-determinista"
+  }
+]
