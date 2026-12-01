@@ -1,14 +1,14 @@
 [
   {
-    "id": "news-2026-11-30-98b0f2883a__dicho-indulto-abusadores",
+    "id": "news-2026-11-30-3525781d71__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-11-30-98b0f2883a",
-      "titulo": "Con Maturana y Crespo como invitados de honor: Republicanos hacen «cena de desagravio» a Luis Silva y proponen llevarlo al Senado",
-      "bajada": "El Ciudadano Un grupo de parlamentarios y figuras asociadas al Partido Republicano organizaron el pasado viernes una «cena de desagravio» al exsubsecretario de Justicia, Luis Silva, tras su salida del Gobierno en medio de la crisis desatada por la rebaja de penas a pederastas. Según informó The Clinic, la instancia comenzó a gestionarse pocos días después de […] La entrada Con Maturana y Crespo como invitados de hono",
-      "medio": "El Ciudadano",
+      "id": "news-2026-11-30-3525781d71",
+      "titulo": "Diputados rechazan AC contra Rabat; Gendarmería ha incautado en 2026 más de 20 mil celulares en las cárceles, y reinauguración del Hospital del Salvador sufre nueva postergación hasta el próximo año",
+      "bajada": "La entrada Diputados rechazan AC contra Rabat; Gendarmería ha incautado en 2026 más de 20 mil celulares en las cárceles, y reinauguración del Hospital del Salvador sufre nueva postergación hasta el próximo año se publicó primero en CIPER Chile .",
+      "medio": "CIPER Chile",
       "fecha": "2026-11-30",
-      "publicadoEn": "2026-11-30T19:49:41.000Z",
-      "url": "https://www.elciudadano.com/actualidad/con-maturana-y-crespo-como-invitados-de-honor-republicanos-hacen-cena-de-desagravio-a-luis-silva-y-proponen-llevarlo-al-senado/11/30/"
+      "publicadoEn": "2026-11-30T23:06:06.000Z",
+      "url": "https://www.ciperchile.cl/2026/11/30/radar-30-11-26/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=radar-30-11-26"
     },
     "dicho": {
       "id": "dicho-indulto-abusadores",
@@ -33,28 +33,26 @@
         "carcel"
       ]
     },
-    "scoreContradiccion": 86,
+    "scoreContradiccion": 66,
     "tipoChoque": "Inversión de postura",
     "evidenciasLexicas": [
-      "pederasta",
-      "rebaja",
-      "pena",
-      "justicia"
+      "rabat",
+      "carcel"
     ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (pederasta, rebaja, pena, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-11-30",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, carcel). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL)).",
+    "generadoEn": "2026-12-01",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-30-ac74e7df7f__dicho-indulto-abusadores",
+    "id": "news-2026-11-30-2fe3adaa96__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-11-30-ac74e7df7f",
-      "titulo": "Diputado Cuello (PC): «Quienes rechacen AC contra Rabat se estarán poniendo del lado de peligrosos delincuentes»",
-      "bajada": "El Ciudadano El diputado Luis Cuello (PC) emplazó a los parlamentarios que están evaluando votar en contra la Acusación Constitución contra el ministro de Justicia, Fernando Rabat, afirmando que su destitución es un «deber ético» que tiene la Cámara de Diputados. Desde el Congreso Nacional en Valparaíso, el diputado Cuello recordó que el ministro Rabat se encuentra […] La entrada Diputado Cuello (PC): «Quienes rechac",
-      "medio": "El Ciudadano",
+      "id": "news-2026-11-30-2fe3adaa96",
+      "titulo": "El live de la \"capitana\" Rodríguez, los llamados de Parisi y las sorpresivas llegadas de Bello y Celis: lo que no se vio de la fallida AC contra Rabat",
+      "bajada": "La confianza inicial del oficialismo contrastaba con la resignación de la oposición durante las primeras horas de la tramitación de la acusación constitucional contra el ministro de Justicia. Sin embargo, las gestiones reservadas con diputados del PDG, la intervención de Franco Parisi y la llegada al Congreso de parlamentarios que se encuentran en pleno tratamiento médico estrecharon los márgenes de una votación en l",
+      "medio": "The Clinic",
       "fecha": "2026-11-30",
-      "publicadoEn": "2026-11-30T15:23:33.000Z",
-      "url": "https://www.elciudadano.com/actualidad/diputado-cuello-pc-quienes-rechacen-ac-contra-rabat-se-estaran-poniendo-del-lado-de-peligrosos-delincuentes/11/30/"
+      "publicadoEn": "2026-11-30T21:50:29.000Z",
+      "url": "https://www.theclinic.cl/2026/11/30/el-live-de-la-capitana-rodriguez-los-llamados-de-parisi-y-las-sorpresivas-llegadas-de-bello-y-celis-lo-que-no-se-vio-de-la-fallida-ac-contra-rabat/"
     },
     "dicho": {
       "id": "dicho-indulto-abusadores",
@@ -86,7 +84,89 @@
       "justicia"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, justicia). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL)).",
-    "generadoEn": "2026-11-30",
+    "generadoEn": "2026-12-01",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-01-b0d42a0d54__dicho-constitucion-80",
+    "noticia": {
+      "id": "news-2026-12-01-b0d42a0d54",
+      "titulo": "\"Nos da tranquilidad, pero no hay satisfacción\": La reflexión de Fernando Rabat tras ser rechazada su Acusación Constitucional en la Cámara Baja",
+      "bajada": "El líbelo acusatorio necesitaba de 77 votos para ser despachado al Senado y continuar con su tramitación, sin embargo, obtuvo el respaldo de 75 legisladores, el rechazo de 69 y se abstuvieron nueve. The post \"Nos da tranquilidad, pero no hay satisfacción\": La reflexión de Fernando Rabat tras ser rechazada su Acusación Constitucional en la Cámara Baja appeared first on The Clinic .",
+      "medio": "The Clinic",
+      "fecha": "2026-12-01",
+      "publicadoEn": "2026-12-01T00:35:28.000Z",
+      "url": "https://www.theclinic.cl/2026/11/30/nos-da-tranquilidad-pero-no-hay-satisfaccion-la-reflexion-de-fernando-rabat-tras-ser-rechazada-su-acusacion-constitucional-en-la-camara-baja/"
+    },
+    "dicho": {
+      "id": "dicho-constitucion-80",
+      "fecha": "2020-10-15",
+      "rol": "Líder Partido Republicano",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La Constitución del 80 nos dio los 40 años más prósperos de nuestra historia. Rechazo con orgullo y fuerza. Cambiarla es rendirse ante el chantaje de la izquierda violenta.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "constitucion",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "constitucion",
+        "reforma",
+        "consejo",
+        "rechazo",
+        "a favor",
+        "carta magna",
+        "plebiscito"
+      ]
+    },
+    "scoreContradiccion": 52,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "constitucion",
+      "rechazo"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (constitucion, rechazo). El titular/bajada registra indicadores de ejecución contraria o conflicto (continua) frente a la postura original de \"prohibe\" emitida el 2020-10-15.",
+    "generadoEn": "2026-12-01",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-30-84c11a4f03__yt-fUfJmxVgttA-t1336",
+    "noticia": {
+      "id": "news-2026-11-30-84c11a4f03",
+      "titulo": "Quiénes fueron los diputados que salvaron al ministro Rabat de la destitución: revisa el listado de cómo votaron la Acusación Constitucional",
+      "bajada": "El líbelo acusatorio necesitaba de 77 votos para ser despachado al Senado y continuar con su tramitación, sin embargo, obtuvo el respaldo de 75 legisladores, el rechazo de 69 y se abstuvieron nueve. En esta pasada, el fraccionamiento de la bancada del PDG fue clave al momento de la deliberación. The post Quiénes fueron los diputados que salvaron al ministro Rabat de la destitución: revisa el listado de cómo votaron l",
+      "medio": "The Clinic",
+      "fecha": "2026-11-30",
+      "publicadoEn": "2026-11-30T22:17:53.000Z",
+      "url": "https://www.theclinic.cl/2026/11/30/quienes-fueron-los-diputados-que-salvaron-al-ministro-rabat-de-la-destitucion-revisa-el-listado-de-como-votaron-la-acusacion-constitucional/"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t1336",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Senado de la República y el diputado Mesa habló sobre eso, de que alguien quiera extraer una frase de ahí y decir, \"Este señor va a liberar a pedófilo, a esto, lo otro.\" Los únicos que le han dado pensión de gracia a pedófilos son ellos. En ese en esas pensiones de gracias masivas que dieron para los",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1336",
+      "categoria": "constitucion",
+      "postura": "condena",
+      "conceptosClave": [
+        "republica",
+        "senado",
+        "pedofilo",
+        "pension",
+        "gracia",
+        "diputado",
+        "alguien",
+        "extraer"
+      ]
+    },
+    "scoreContradiccion": 52,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "senado",
+      "diputado"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (senado, diputado). El titular/bajada registra indicadores de ejecución contraria o conflicto (continua) frente a la postura original de \"condena\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-01",
     "metodoAnalisis": "motor-determinista"
   }
 ]
