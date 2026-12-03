@@ -40,48 +40,134 @@
       "carcel"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, carcel). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL)).",
-    "generadoEn": "2026-12-02",
+    "generadoEn": "2026-12-03",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-01-fc4d423452__yt-fUfJmxVgttA-t1782",
+    "id": "news-2026-12-03-ae8ab249ac__yt-fUfJmxVgttA-t1336",
     "noticia": {
-      "id": "news-2026-12-01-fc4d423452",
-      "titulo": "La credencial y los derechos humanos de las personas con discapacidad",
-      "bajada": "El Ciudadano Por Juan Pino Morán, académico e investigador El 6 de octubre, el Presidente José Antonio Kast presentó un plan para agilizar la certificación de discapacidad. El problema es real: 96 mil solicitudes pendientes ante las COMPIN, con nueve meses de retraso promedio. La respuesta: plataforma digital, aplicación telefónica del Instrumento de Valoración del Desempeño en […] La entrada La credencial y los dere",
+      "id": "news-2026-12-03-ae8ab249ac",
+      "titulo": "Gatica exige explicaciones a Kast por anunciar revocación de 232 pensiones de la revuelta: «Las responsabilidades del Estado permanecen»",
+      "bajada": "El Ciudadano \"Como beneficiario de una pensión de gracia tras perder la vista por disparos de Carabineros, conozco de primera mano lo que significa reconstruir la vida después de sufrir violencia estatal\", planteó el diputado, al exigir al Gobierno explicar qué criterios utilizó para revocar las pensiones de gracia. La entrada Gatica exige explicaciones a Kast por anunciar revocación de 232 pensiones de la revuelta: ",
       "medio": "El Ciudadano",
-      "fecha": "2026-12-01",
-      "publicadoEn": "2026-12-01T22:00:36.000Z",
-      "url": "https://www.elciudadano.com/chile/la-credencial-y-los-derechos-humanos-de-las-personas-con-discapacidad/12/01/"
+      "fecha": "2026-12-03",
+      "publicadoEn": "2026-12-03T13:56:25.000Z",
+      "url": "https://www.elciudadano.com/politica/gatica-exige-explicaciones-a-kast-por-anunciar-revocacion-de-232-pensiones-de-la-revuelta-las-responsabilidades-del-estado-permanecen/12/03/"
     },
     "dicho": {
-      "id": "yt-fUfJmxVgttA-t1782",
+      "id": "yt-fUfJmxVgttA-t1336",
       "fecha": "2025-12-10",
       "rol": "Candidato Presidencial (Debate ANATEL 2025)",
       "tipoMedio": "debate",
-      "cita": "les estamos señalando que les quedan 92 días y después de los 92 días la persona que vaya a resolicitar cualquier recurso del Estado, sea en salud, sea en educación, sea en transporte, sea para una remesa, sea para un contrato, sea para vender algo, esa persona va a quedar registrada y va a ser invitada a",
-      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1782",
-      "categoria": "gasto-publico",
+      "cita": "Senado de la República y el diputado Mesa habló sobre eso, de que alguien quiera extraer una frase de ahí y decir, \"Este señor va a liberar a pedófilo, a esto, lo otro.\" Los únicos que le han dado pensión de gracia a pedófilos son ellos. En ese en esas pensiones de gracias masivas que dieron para los",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1336",
+      "categoria": "constitucion",
       "postura": "condena",
       "conceptosClave": [
-        "estado",
-        "para",
-        "persona",
-        "dias",
-        "resolicitar",
-        "transporte",
-        "registrada",
-        "senalando"
+        "republica",
+        "senado",
+        "pedofilo",
+        "pension",
+        "gracia",
+        "diputado",
+        "alguien",
+        "extraer"
       ]
     },
-    "scoreContradiccion": 52,
+    "scoreContradiccion": 62,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "para",
-      "persona"
+      "pension",
+      "gracia",
+      "diputado"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (para, persona). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-02",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (pension, gracia, diputado). El titular/bajada registra indicadores de ejecución contraria o conflicto (paro) frente a la postura original de \"condena\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-03",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-03-e09c42df2e__yt-fUfJmxVgttA-t632",
+    "noticia": {
+      "id": "news-2026-12-03-e09c42df2e",
+      "titulo": "\"Esta gente no aprende\": Dichos de Boric sobre necesidad de \"actualizar\" la Constitución desatan críticas de la derecha",
+      "bajada": "Militantes de la UDI y del Partido Republicano repudiaron los dichos del expresidente. \"El pueblo de Chile ya se manifestó dos veces con más del 60% ratificando la actual Constitución\", planteó el vicepresidente del Senado, Iván Moreira. The post \"Esta gente no aprende\": Dichos de Boric sobre necesidad de \"actualizar\" la Constitución desatan críticas de la derecha appeared first on The Clinic .",
+      "medio": "The Clinic",
+      "fecha": "2026-12-03",
+      "publicadoEn": "2026-12-03T13:21:02.000Z",
+      "url": "https://www.theclinic.cl/2026/12/03/esta-gente-no-aprende-dichos-de-boric-sobre-necesidad-de-actualizar-la-constitucion-desatan-criticas-de-la-derecha/"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t632",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Creo que no tiene ninguna relevancia ser o no ser militante del partido republicano. No lo voy a hacer. No lo voy a no voy a seguir siendo milante del partido republicano. Como lo dije hace 4 años atrás, entregué la chapita republicana y le dije cuando pasé de la primera vuelta a la segunda vuelta, aquí",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=632",
+      "categoria": "constitucion",
+      "postura": "condena",
+      "conceptosClave": [
+        "republicano",
+        "partido",
+        "vuelta",
+        "dije",
+        "relevancia",
+        "republicana",
+        "militante",
+        "entregue"
+      ]
+    },
+    "scoreContradiccion": 54,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "republicano",
+      "partido",
+      "militante"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (republicano, partido, militante). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-03",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-03-be77cafa7d__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-12-03-be77cafa7d",
+      "titulo": "Pedofilia, delitos sexuales y lesa humanidad marcan la conversación sobre Rabat en redes sociales: 78,5% de sentimiento negativo",
+      "bajada": "El Ciudadano El informe Horizonte Digital revela que Rabat lidera las métricas de gobierno con 4,9 millones de interacciones, pero alcanzando un 78,5% de rechazo en redes sociales, donde su nombre es vinculando a conceptos de alta connotación negativa como \"abuso sexual\", \"delitos sexuales\", \"pedofilia\" y \"lesa humanidad\", una crisis salpica directamente al Presidente Kast ya que la consigna \"renunciakast renunciarab",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-03",
+      "publicadoEn": "2026-12-03T11:31:18.000Z",
+      "url": "https://www.elciudadano.com/politica/pedofilia-delitos-sexuales-y-lesa-humanidad-marcan-la-conversacion-sobre-rabat-en-redes-sociales-785-de-sentimiento-negativo/12/03/"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rabat"
+    ],
+    "explicacionMotor": "Coincidencia temática en 1 concepto(s) clave (rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (renuncia) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-03",
     "metodoAnalisis": "motor-determinista"
   }
 ]
