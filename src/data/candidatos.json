@@ -1,53 +1,5 @@
 [
   {
-    "id": "news-2026-12-04-68c66a25ec__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-12-04-68c66a25ec",
-      "titulo": "La desesperanza de una generación: el negocio que Chile no está atendiendo",
-      "bajada": "El Ciudadano Por Álvaro Ortiz Villalobos Llevamos cuatro semanas hablando del ministro de Justicia, Fernando Rabat, y una acusación constitucional en su contra por la rebaja de condenas a 56 violadores y abusadores de menores. Eso sin contar los otros 1.886 decretos de rebaja de condena que terminaron ampliando el escándalo a otros delitos. Cuatro semanas de […] La entrada La desesperanza de una generación: el negoci",
-      "medio": "El Ciudadano",
-      "fecha": "2026-12-04",
-      "publicadoEn": "2026-12-04T23:42:08.000Z",
-      "url": "https://www.elciudadano.com/chile/la-desesperanza-de-una-generacion-el-negocio-que-chile-no-esta-atendiendo/12/04/"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 96,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rabat",
-      "rebaja",
-      "condena",
-      "abusador",
-      "violador",
-      "justicia"
-    ],
-    "explicacionMotor": "Coincidencia temática en 6 concepto(s) clave (rabat, rebaja, condena, abusador, violador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, decretos) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-05",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-12-05-cb95ea566e__dicho-cargos-preparados-sedini",
     "noticia": {
       "id": "news-2026-12-05-cb95ea566e",
@@ -87,51 +39,6 @@
       "renuncia"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (cargo, renuncia). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas, renuncia) frente a la postura original de \"condena\" emitida el 2024-06-15.",
-    "generadoEn": "2026-12-05",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-05-261e39044e__tweet-1400126410358988806",
-    "noticia": {
-      "id": "news-2026-12-05-261e39044e",
-      "titulo": "Columna de Danilo Herrera: Habitar el cargo",
-      "bajada": "El emplazamiento público del Presidente Kast al senador Vlado Mirosevic por la supuesta demora en la tramitación de proyectos de seguridad abrió un nuevo flanco político para La Moneda. Danilo Herrera revisa la cronología legislativa, cuestiona la estrategia comunicacional del Gobierno y advierte sobre las dificultades de gobernar un Congreso donde los acuerdos son indispensables. \"Las agendas legislativas avanzan co",
-      "medio": "The Clinic",
-      "fecha": "2026-12-05",
-      "publicadoEn": "2026-12-05T11:06:00.000Z",
-      "url": "https://www.theclinic.cl/2026/12/05/columna-de-danilo-herrera-habitar-el-cargo/"
-    },
-    "dicho": {
-      "id": "tweet-1400126410358988806",
-      "fecha": "2021-06-02",
-      "rol": "Líder de oposición / Candidato presidencial",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Cumplir la palabra empeñada. Pitutos para parientes y amigos en cargos públicos. Malgastar fondos públicos. Influir para que medios de comunicación y justicia no investiguen. Temas que deben ser parte del debate público #Jadue #Lavin #Sichel",
-      "fuenteUrl": "https://x.com/joseantoniokast/status/1400126410358988806",
-      "archivoUrl": "https://web.archive.org/web/20210602165627/https://twitter.com/joseantoniokast/status/1400126410358988806",
-      "categoria": "nepotismo",
-      "postura": "exige",
-      "conceptosClave": [
-        "pariente",
-        "pituto",
-        "cargo",
-        "publico",
-        "para",
-        "comunicacion",
-        "investiguen",
-        "malgastar"
-      ]
-    },
-    "scoreContradiccion": 60,
-    "tipoChoque": "Promesa incumplida",
-    "evidenciasLexicas": [
-      "cargo",
-      "publico",
-      "para",
-      "comunicacion"
-    ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (cargo, publico, para, comunicacion). Relación directa con el compromiso histórico de 2021-06-02 (Líder de oposición / Candidato presidencial).",
     "generadoEn": "2026-12-05",
     "metodoAnalisis": "motor-determinista"
   },
