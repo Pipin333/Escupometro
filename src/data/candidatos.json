@@ -1,46 +1,136 @@
 [
   {
-    "id": "news-2026-12-04-4d3b00b713__tweet-1400118478745608192",
+    "id": "news-2026-12-04-68c66a25ec__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-12-04-4d3b00b713",
-      "titulo": "Un asesor trabaja con dos diputados republicanos y mantiene contrato con INDAP: registros suman $6,2 millones mensuales",
-      "bajada": "El Ciudadano Un asesor, dos diputados republicanos y un contrato paralelo con un organismo del Estado. Francisco Andrés Yáñez Gula figura simultáneamente en los registros de personal de apoyo parlamentario de Chiara Barchiesi y Sebastián Zamora, así como en las nóminas de honorarios del Instituto de Desarrollo Agropecuario (INDAP), según antecedentes de transparencia examinados por El Ciudadano. […] La entrada Un ase",
+      "id": "news-2026-12-04-68c66a25ec",
+      "titulo": "La desesperanza de una generación: el negocio que Chile no está atendiendo",
+      "bajada": "El Ciudadano Por Álvaro Ortiz Villalobos Llevamos cuatro semanas hablando del ministro de Justicia, Fernando Rabat, y una acusación constitucional en su contra por la rebaja de condenas a 56 violadores y abusadores de menores. Eso sin contar los otros 1.886 decretos de rebaja de condena que terminaron ampliando el escándalo a otros delitos. Cuatro semanas de […] La entrada La desesperanza de una generación: el negoci",
       "medio": "El Ciudadano",
       "fecha": "2026-12-04",
-      "publicadoEn": "2026-12-04T13:16:14.000Z",
-      "url": "https://www.elciudadano.com/actualidad/asesor-diputados-republicanos-indap-62-millones/12/04/"
+      "publicadoEn": "2026-12-04T23:42:08.000Z",
+      "url": "https://www.elciudadano.com/chile/la-desesperanza-de-una-generacion-el-negocio-que-chile-no-esta-atendiendo/12/04/"
     },
     "dicho": {
-      "id": "tweet-1400118478745608192",
-      "fecha": "2021-06-02",
-      "rol": "Líder de oposición / Candidato presidencial",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Es indispensable modernizar el sistema de información del Estado. Millones de vacunados, millones de inscritos en el Registro Social, Millones en el Registro Civil, Millones en SII, ¿Cómo no podemos conocer mejor a los chilenos para apoyarlos de mejor manera? pic.twitter.com/D5S21QE5uM",
-      "fuenteUrl": "https://x.com/joseantoniokast/status/1400118478745608192",
-      "archivoUrl": "https://web.archive.org/web/20210602161631/https://twitter.com/joseantoniokast/status/1400118478745608192",
-      "categoria": "impuestos",
-      "postura": "condena",
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
       "conceptosClave": [
-        "estado",
-        "millon",
-        "registro",
-        "mejor",
-        "indispensable",
-        "modernizar",
-        "informacion",
-        "d5s21qe5um"
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
       ]
     },
-    "scoreContradiccion": 70,
+    "scoreContradiccion": 96,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rabat",
+      "rebaja",
+      "condena",
+      "abusador",
+      "violador",
+      "justicia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 6 concepto(s) clave (rabat, rebaja, condena, abusador, violador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, decretos) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-05",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-05-cb95ea566e__dicho-cargos-preparados-sedini",
+    "noticia": {
+      "id": "news-2026-12-05-cb95ea566e",
+      "titulo": "No se va Rabat, pero sí Poduje: Kast le pidió la renuncia tras duras críticas a la Dipres",
+      "bajada": "El Ciudadano Fue la última de sus polémicas. Tras criticar públicamente a la Dirección de Presupuestos (Dipres), el ministro de Vivienda, Iván Poduje, fue removido de su cargo por el Presidente José A. Kast. Recordemos que, hace unos días, en entrevista con El Mercurio, el ahora exministro cuestionó «en duros términos» los índices de ejecución de la […] La entrada No se va Rabat, pero sí Poduje: Kast le pidió la renu",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-05",
+      "publicadoEn": "2026-12-05T00:13:12.000Z",
+      "url": "https://www.elciudadano.com/chile/no-se-va-rabat-pero-si-poduje-kast-le-pidio-la-renuncia-tras-criticas-a-la-dipres/12/04/"
+    },
+    "dicho": {
+      "id": "dicho-cargos-preparados-sedini",
+      "fecha": "2024-06-15",
+      "rol": "Panelista en Sin Filtros / Cuadro Republicano",
+      "tipoMedio": "prensa",
+      "cita": "El primer y mayor acto de corrupción que un ser humano comete es aceptar un cargo para el cual no está preparado.",
+      "fuenteUrl": "https://www.ellibero.cl",
+      "categoria": "nepotismo",
+      "postura": "condena",
+      "conceptosClave": [
+        "cargo",
+        "corrupcion",
+        "preparado",
+        "vocera",
+        "segegob",
+        "renuncia",
+        "sedini",
+        "gabinete",
+        "ministra",
+        "inexperiencia"
+      ]
+    },
+    "scoreContradiccion": 74,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "estado",
-      "millon",
-      "registro"
+      "cargo",
+      "renuncia"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (estado, millon, registro). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene) frente a la postura original de \"condena\" emitida el 2021-06-02.",
-    "generadoEn": "2026-12-04",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (cargo, renuncia). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas, renuncia) frente a la postura original de \"condena\" emitida el 2024-06-15.",
+    "generadoEn": "2026-12-05",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-04-83b646e0c0__dicho-cargos-preparados-sedini",
+    "noticia": {
+      "id": "news-2026-12-04-83b646e0c0",
+      "titulo": "Poduje sale del Gobierno: Kast pide la renuncia al ministro mejor evaluado de su gabinete tras críticas a su director de la Dipres",
+      "bajada": "En un breve punto de prensa, el subsecretario Gonzalo Arenas señaló que para el Gobierno, el trabajo del gabinete ministerial se hace en equipo y las diferencias que puedan existir deben trabajarse de forma interna. The post Poduje sale del Gobierno: Kast pide la renuncia al ministro mejor evaluado de su gabinete tras críticas a su director de la Dipres appeared first on The Clinic .",
+      "medio": "The Clinic",
+      "fecha": "2026-12-04",
+      "publicadoEn": "2026-12-04T23:03:37.000Z",
+      "url": "https://www.theclinic.cl/2026/12/04/poduje-sale-del-gobierno-kast-pide-la-renuncia-al-ministro-mejor-evaluado-de-su-gabinete-tras-criticas-a-su-director-de-la-dipres/"
+    },
+    "dicho": {
+      "id": "dicho-cargos-preparados-sedini",
+      "fecha": "2024-06-15",
+      "rol": "Panelista en Sin Filtros / Cuadro Republicano",
+      "tipoMedio": "prensa",
+      "cita": "El primer y mayor acto de corrupción que un ser humano comete es aceptar un cargo para el cual no está preparado.",
+      "fuenteUrl": "https://www.ellibero.cl",
+      "categoria": "nepotismo",
+      "postura": "condena",
+      "conceptosClave": [
+        "cargo",
+        "corrupcion",
+        "preparado",
+        "vocera",
+        "segegob",
+        "renuncia",
+        "sedini",
+        "gabinete",
+        "ministra",
+        "inexperiencia"
+      ]
+    },
+    "scoreContradiccion": 72,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "renuncia",
+      "gabinete"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (renuncia, gabinete). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas, renuncia) frente a la postura original de \"condena\" emitida el 2024-06-15.",
+    "generadoEn": "2026-12-05",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -84,50 +174,97 @@
       "carcel"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, carcel). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL)).",
-    "generadoEn": "2026-12-04",
+    "generadoEn": "2026-12-05",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-04-1ee73a536d__dicho-fundaciones-corrupcion",
+    "id": "news-2026-12-05-d33443d72f__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-12-04-1ee73a536d",
-      "titulo": "A 10 años de su fundación: notbank.com busca ser el puente entre las criptomonedas, el dólar digital y los pagos globales en Latinoamérica",
-      "bajada": "La fintech chilena nació en 2016 como la primera casa de cambio de Ether de la región. Hoy suma más de 700.000 clientes en seis países y más de USD 4.500 millones procesados. Su apuesta es que comprar criptomonedas, ahorrar en stablecoins, ganar intereses diarios y enviar dinero al exterior se pueda hacer desde una sola plataforma y con moneda local. The post A 10 años de su fundación: notbank.com busca ser el puente",
+      "id": "news-2026-12-05-d33443d72f",
+      "titulo": "\"Es como sacar a Messi\": Decisión presidencial de remover a Poduje sorprende a los partidos y genera reproches transversales",
+      "bajada": "Las críticas que emitió el ahora exministro contra el director de Presupuestos terminaron por sellar su salida del gabinete presidencial. Desde el oficialismo hubo personeros que señalaron que su continuidad era inviable, dada su mala relación con su entorno, aunque otros lo defendieron. En la oposición, en tanto, compararon la situación de Poduje con la del ministro de Justicia, Fernando Rabat. The post \"Es como sac",
       "medio": "The Clinic",
-      "fecha": "2026-12-04",
-      "publicadoEn": "2026-12-04T17:55:54.000Z",
-      "url": "https://www.theclinic.cl/2026/12/04/fundacion-notbank-com-10-anos/"
+      "fecha": "2026-12-05",
+      "publicadoEn": "2026-12-05T00:32:27.000Z",
+      "url": "https://www.theclinic.cl/2026/12/04/cronica-de-una-muerte-anunciada-oficialismo-se-alinea-detras-de-kast-tras-remocion-de-poduje-y-oposicion-rechaza-salida-del-urbanista/"
     },
     "dicho": {
-      "id": "dicho-fundaciones-corrupcion",
-      "fecha": "2023-06-28",
-      "rol": "Líder Partido Republicano",
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 54,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rabat",
+      "justicia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-05",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-04-3be8cb8223__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-12-04-3be8cb8223",
+      "titulo": "Así anunció el Gobierno la salida de Iván Poduje del gabinete de Kast",
+      "bajada": "El Presidente José Antonio Kast pidió este viernes la renuncia al ministro de Vivienda, Iván Poduje, según adelantaron fuentes a The Clinic . Más tarde, el subsecretario general de Gobierno y vocero de La Moneda, Gonzalo Arenas, oficializó la salida mediante una breve declaración, en la que deseó éxito al ahora exministro y recordó que \"el trabajo es en equipo\" y que \"las diferencias se ven internamente\". La decisión",
+      "medio": "The Clinic",
+      "fecha": "2026-12-04",
+      "publicadoEn": "2026-12-04T23:36:11.000Z",
+      "url": "https://www.theclinic.cl/2026/12/04/kast-poduje-renuncia-video/"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
       "tipoMedio": "tweet",
       "usuarioTweet": "@joseantoniokast",
-      "cita": "El escándalo de las fundaciones es la punta del iceberg de la corrupción. No puede haber impunidad ni defensas corporativas. Caiga quien caiga, los que se robaron la plata de los chilenos deben terminar presos.",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
       "fuenteUrl": "https://x.com/joseantoniokast",
       "categoria": "gasto-publico",
       "postura": "condena",
       "conceptosClave": [
-        "fundaciones",
-        "convenios",
-        "fraude",
-        "fisco",
-        "desafuero",
-        "corrupcion",
-        "ojeda",
-        "trato directo",
-        "millones"
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
       ]
     },
-    "scoreContradiccion": 58,
+    "scoreContradiccion": 54,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "fundaciones",
-      "millones"
+      "xi",
+      "moneda",
+      "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (fundaciones, millones). Relación directa con el compromiso histórico de 2023-06-28 (Líder Partido Republicano).",
-    "generadoEn": "2026-12-04",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (xi, moneda, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (renuncia) frente a la postura original de \"condena\" emitida el 2023-07-18.",
+    "generadoEn": "2026-12-05",
     "metodoAnalisis": "motor-determinista"
   }
 ]
