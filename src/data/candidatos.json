@@ -1,45 +1,42 @@
 [
   {
-    "id": "news-2026-12-05-b4d1da7ccb__dicho-indulto-abusadores",
+    "id": "news-2026-12-06-640d39f55e__yt-fUfJmxVgttA-t1319",
     "noticia": {
-      "id": "news-2026-12-05-b4d1da7ccb",
-      "titulo": "\"Sacan al ministro por criticar y mantienen a quien liberó pedófilos. ¿Mundo al revés?\": La ácida crítica de Matthei a Kast por la salida de Poduje",
-      "bajada": "La excandidata presidencial de Chile Vamos cuestionó la decisión de José Antonio Kast de remover a Iván Poduje del Ministerio de Vivienda, en contraste con el respaldo que ha mantenido al titular de Justicia, Fernando Rabat. A través de redes sociales, la exalcaldesa acusó al Ejecutivo de \"controlar a través del miedo y castigar al que no obedece\". The post \"Sacan al ministro por criticar y mantienen a quien liberó p",
+      "id": "news-2026-12-06-640d39f55e",
+      "titulo": "Zandra Parisi, diputada PDG: \"Todos buscan sacar a Franco de la carrera política, pero con esta bancada no lo lograrán\"",
+      "bajada": "La parlamentaria, hermana del excandidato presidencial, descarta que el fallido intento de destituir al ministro Fernando Rabat —en el que su bancada se dividió entre las tres opciones de voto disponibles— haya supuesto un golpe al liderazgo del economista, quien estaba a favor del libelo acusatorio. \"Franco está consolidado con su éxito, como líder dentro del partido y líder dentro de Chile\", afirma, pese al anteced",
       "medio": "The Clinic",
-      "fecha": "2026-12-05",
-      "publicadoEn": "2026-12-05T12:11:59.000Z",
-      "url": "https://www.theclinic.cl/2026/12/05/sacan-al-ministro-por-criticar-y-mantienen-a-quien-libero-pedofilos-mundo-al-reves-la-acida-critica-de-matthei-a-kast-por-la-salida-de-poduje/"
+      "fecha": "2026-12-06",
+      "publicadoEn": "2026-12-06T11:00:00.000Z",
+      "url": "https://www.theclinic.cl/2026/12/06/zandra-parisi-diputada-pdg-todos-buscan-sacar-a-franco-de-la-carrera-politica-pero-con-esta-bancada-no-lo-lograran/"
     },
     "dicho": {
-      "id": "dicho-indulto-abusadores",
+      "id": "yt-fUfJmxVgttA-t1319",
       "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
       "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
+      "cita": "que a los de la ley de por droga que tengan delitos penas bajas, los vamos a mandar al extranjero. Aquí no vamos a mandar a nadie al extranjero que sea un delincuente. Van a cumplir la pena en Chile completa. Respecto del tema de los indultos, hoy día hay una discusión parlamentaria, hay una discusión en el",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1319",
       "categoria": "seguridad",
-      "postura": "prohibe",
+      "postura": "promete",
       "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
         "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
+        "delincuente",
+        "indulto",
+        "extranjero",
+        "discusion",
+        "mandar",
+        "vamo",
+        "parlamentaria"
       ]
     },
-    "scoreContradiccion": 54,
-    "tipoChoque": "Inversión de postura",
+    "scoreContradiccion": 44,
+    "tipoChoque": "Promesa incumplida",
     "evidenciasLexicas": [
       "rabat",
-      "justicia"
+      "parlamentaria"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, parlamentaria). El titular/bajada registra indicadores de ejecución contraria o conflicto (pese) frente a la postura original de \"promete\" emitida el 2025-12-10.",
     "generadoEn": "2026-12-06",
     "metodoAnalisis": "motor-determinista"
   }
