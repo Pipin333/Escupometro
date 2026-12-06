@@ -1,48 +1,5 @@
 [
   {
-    "id": "news-2026-12-05-cb95ea566e__dicho-cargos-preparados-sedini",
-    "noticia": {
-      "id": "news-2026-12-05-cb95ea566e",
-      "titulo": "No se va Rabat, pero sí Poduje: Kast le pidió la renuncia tras duras críticas a la Dipres",
-      "bajada": "El Ciudadano Fue la última de sus polémicas. Tras criticar públicamente a la Dirección de Presupuestos (Dipres), el ministro de Vivienda, Iván Poduje, fue removido de su cargo por el Presidente José A. Kast. Recordemos que, hace unos días, en entrevista con El Mercurio, el ahora exministro cuestionó «en duros términos» los índices de ejecución de la […] La entrada No se va Rabat, pero sí Poduje: Kast le pidió la renu",
-      "medio": "El Ciudadano",
-      "fecha": "2026-12-05",
-      "publicadoEn": "2026-12-05T00:13:12.000Z",
-      "url": "https://www.elciudadano.com/chile/no-se-va-rabat-pero-si-poduje-kast-le-pidio-la-renuncia-tras-criticas-a-la-dipres/12/04/"
-    },
-    "dicho": {
-      "id": "dicho-cargos-preparados-sedini",
-      "fecha": "2024-06-15",
-      "rol": "Panelista en Sin Filtros / Cuadro Republicano",
-      "tipoMedio": "prensa",
-      "cita": "El primer y mayor acto de corrupción que un ser humano comete es aceptar un cargo para el cual no está preparado.",
-      "fuenteUrl": "https://www.ellibero.cl",
-      "categoria": "nepotismo",
-      "postura": "condena",
-      "conceptosClave": [
-        "cargo",
-        "corrupcion",
-        "preparado",
-        "vocera",
-        "segegob",
-        "renuncia",
-        "sedini",
-        "gabinete",
-        "ministra",
-        "inexperiencia"
-      ]
-    },
-    "scoreContradiccion": 74,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "cargo",
-      "renuncia"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (cargo, renuncia). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas, renuncia) frente a la postura original de \"condena\" emitida el 2024-06-15.",
-    "generadoEn": "2026-12-05",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-12-05-b4d1da7ccb__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-12-05-b4d1da7ccb",
@@ -83,7 +40,7 @@
       "justicia"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-05",
+    "generadoEn": "2026-12-06",
     "metodoAnalisis": "motor-determinista"
   }
 ]
