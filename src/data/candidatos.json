@@ -1,5 +1,133 @@
 [
   {
+    "id": "news-2026-12-06-f8f190d00a__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-12-06-f8f190d00a",
+      "titulo": "Castración química, tobilleras electrónicas de por vida y multa de $100 millones para las víctimas: la polémica propuesta de Parisi contra los delitos sexuales",
+      "bajada": "En medio de la controversia por las rebajas de condenas firmadas por el ministro de Justicia, Fernando Rabat, el líder del Partido de la Gente propuso establecer un registro público de agresores sexuales, siguiendo el modelo estadounidense, e incorporar a las víctimas y sus familiares en la discusión sobre eventuales indultos. The post Castración química, tobilleras electrónicas de por vida y multa de $100 millones p",
+      "medio": "The Clinic",
+      "fecha": "2026-12-06",
+      "publicadoEn": "2026-12-06T17:56:50.000Z",
+      "url": "https://www.theclinic.cl/2026/12/06/castracion-quimica-tobilleras-electronicas-de-por-vida-y-multa-de-100-millones-para-las-victimas-la-polemica-propuesta-de-parisi-contra-los-delitos-sexuales/"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 86,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rabat",
+      "rebaja",
+      "condena",
+      "justicia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rabat, rebaja, condena, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-06",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-06-82d4f1b935__tweet-1800623427461771709",
+    "noticia": {
+      "id": "news-2026-12-06-82d4f1b935",
+      "titulo": "Pedro Araya (PPD) se suma a las críticas de Kast contra Mirosevic (PL): \"Creo que efectivamente la agenda de seguridad está trancada\"",
+      "bajada": "El senador PPD, quien en octubre pasado fue reemplazado por Vlado Mirosevic en la presidencia de la Comisión de Constitución del Senado, acusó que desde su salida no se han cumplido los plazos de tramitación legislativa acordados con el Ejecutivo. El parlamentario también abordó las tensiones al interior del Socialismo Democrático y puso en duda la continuidad de la alianza entre el PPD y el Partido Socialista en la ",
+      "medio": "The Clinic",
+      "fecha": "2026-12-06",
+      "publicadoEn": "2026-12-06T20:10:44.000Z",
+      "url": "https://www.theclinic.cl/2026/12/06/pedro-araya-ppd-se-suma-a-las-criticas-de-kast-contra-mirosevic-pl-creo-que-efectivamente-la-agenda-de-seguridad-esta-trancada/"
+    },
+    "dicho": {
+      "id": "tweet-1800623427461771709",
+      "fecha": "2024-06-11",
+      "rol": "Líder de oposición / Candidato presidencial",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Boric se pregunta: ¿Qué sería diferente si yo hubiera ganado la elección presidencial? Por lo pronto, no estaría de gira de estudios con 7 ministros y 10 parlamentarios, sino en La Moneda, trabajando para enfrentar la crisis de seguridad, económica y social.",
+      "fuenteUrl": "https://x.com/joseantoniokast/status/1800623427461771709",
+      "archivoUrl": "https://web.archive.org/web/20240611221136/https://twitter.com/joseantoniokast/status/1800623427461771709",
+      "categoria": "seguridad",
+      "postura": "condena",
+      "conceptosClave": [
+        "seguridad",
+        "gira",
+        "presidencial",
+        "parlamentario",
+        "trabajando",
+        "diferente",
+        "enfrentar",
+        "economica"
+      ]
+    },
+    "scoreContradiccion": 52,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "seguridad",
+      "parlamentario"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (seguridad, parlamentario). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2024-06-11.",
+    "generadoEn": "2026-12-06",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-06-f9a8958609__tweet-1603813010627121152",
+    "noticia": {
+      "id": "news-2026-12-06-f9a8958609",
+      "titulo": "¡Desconexión total!: Mientras Kast llega al 70% de desaprobación, vocero asegura que «chilenos ya sienten cambios radicales para bien»",
+      "bajada": "El Ciudadano Kast enfrenta 70% de desaprobación según Criteria, mientras vocero asegura que chilenos ya sienten «cambios radicales para bien» La distancia entre el discurso del Gobierno y la percepción ciudadana queda expuesta en la última encuesta Agenda Criteria del 6 de diciembre de 2026. La desaprobación a la gestión de Kast alcanza el 70%, seis puntos […] La entrada ¡Desconexión total!: Mientras Kast llega al 70",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-06",
+      "publicadoEn": "2026-12-06T17:26:24.000Z",
+      "url": "https://www.elciudadano.com/actualidad/desconexion-total-mientras-kast-llega-al-70-de-desaprobacion-vocero-asegura-que-chilenos-ya-sienten-cambios-radicales-para-bien/12/06/"
+    },
+    "dicho": {
+      "id": "tweet-1603813010627121152",
+      "fecha": "2022-12-16",
+      "rol": "Líder de oposición / Candidato presidencial",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Desconexión total pic.twitter.com/PkHP3mtJTg",
+      "fuenteUrl": "https://x.com/joseantoniokast/status/1603813010627121152",
+      "archivoUrl": "https://web.archive.org/web/20221220182515/https://twitter.com/joseantoniokast/status/1603813010627121152",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "desconexion",
+        "pkhp3mtjtg",
+        "twitter",
+        "total"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "desconexion",
+      "total"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desconexion, total). Relación directa con el compromiso histórico de 2022-12-16 (Líder de oposición / Candidato presidencial).",
+    "generadoEn": "2026-12-06",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-12-06-640d39f55e__yt-fUfJmxVgttA-t1319",
     "noticia": {
       "id": "news-2026-12-06-640d39f55e",
