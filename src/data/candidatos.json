@@ -1,47 +1,47 @@
 [
   {
-    "id": "news-2026-12-06-f8f190d00a__dicho-indulto-abusadores",
+    "id": "news-2026-12-07-42392d95a0__dicho-giras-extranjero",
     "noticia": {
-      "id": "news-2026-12-06-f8f190d00a",
-      "titulo": "Castración química, tobilleras electrónicas de por vida y multa de $100 millones para las víctimas: la polémica propuesta de Parisi contra los delitos sexuales",
-      "bajada": "En medio de la controversia por las rebajas de condenas firmadas por el ministro de Justicia, Fernando Rabat, el líder del Partido de la Gente propuso establecer un registro público de agresores sexuales, siguiendo el modelo estadounidense, e incorporar a las víctimas y sus familiares en la discusión sobre eventuales indultos. The post Castración química, tobilleras electrónicas de por vida y multa de $100 millones p",
+      "id": "news-2026-12-07-42392d95a0",
+      "titulo": "\"El peor escenario sería que le hicieron la cama al ministro y el Presidente cayó en la trampa\": Las duras críticas de Kaiser a la salida de Poduje, previo a su cita con Kast",
+      "bajada": "El líder del Partido Nacional Libertario acusó una falta de \"transparencia\" por parte de La Moneda para explicar la salida del urbanista. Eso, planteó, ayudaba a generar suspicacias. \"Lo primero que tienes que hacer es matar la crisis. ¿Cómo matas la crisis? Entregando suficiente información para que no siga siendo interesante\", señaló desde el programa digital que realiza los domingos. Sus cuestionamientos los hizo ",
       "medio": "The Clinic",
-      "fecha": "2026-12-06",
-      "publicadoEn": "2026-12-06T17:56:50.000Z",
-      "url": "https://www.theclinic.cl/2026/12/06/castracion-quimica-tobilleras-electronicas-de-por-vida-y-multa-de-100-millones-para-las-victimas-la-polemica-propuesta-de-parisi-contra-los-delitos-sexuales/"
+      "fecha": "2026-12-07",
+      "publicadoEn": "2026-12-07T13:59:27.000Z",
+      "url": "https://www.theclinic.cl/2026/12/07/el-peor-escenario-seria-que-le-hicieron-la-cama-al-ministro-y-el-presidente-cayo-en-la-trampa-las-duras-criticas-de-kaiser-a-la-salida-de-poduje-previo-a-su-cita-con-kast/"
     },
     "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
       "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
       ]
     },
-    "scoreContradiccion": 86,
-    "tipoChoque": "Inversión de postura",
+    "scoreContradiccion": 62,
+    "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "rabat",
-      "rebaja",
-      "condena",
-      "justicia"
+      "crisis",
+      "moneda",
+      "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rabat, rebaja, condena, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (crisis, moneda, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2023-07-18.",
     "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   },
@@ -89,82 +89,91 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-06-f9a8958609__tweet-1603813010627121152",
+    "id": "news-2026-12-07-c3734fb106__dicho-desempleo-crecimiento",
     "noticia": {
-      "id": "news-2026-12-06-f9a8958609",
-      "titulo": "¡Desconexión total!: Mientras Kast llega al 70% de desaprobación, vocero asegura que «chilenos ya sienten cambios radicales para bien»",
-      "bajada": "El Ciudadano Kast enfrenta 70% de desaprobación según Criteria, mientras vocero asegura que chilenos ya sienten «cambios radicales para bien» La distancia entre el discurso del Gobierno y la percepción ciudadana queda expuesta en la última encuesta Agenda Criteria del 6 de diciembre de 2026. La desaprobación a la gestión de Kast alcanza el 70%, seis puntos […] La entrada ¡Desconexión total!: Mientras Kast llega al 70",
+      "id": "news-2026-12-07-c3734fb106",
+      "titulo": "Con el desempleo en 10%, ANEF ya contabiliza 1.550 desvinculaciones en el sector público bajo el Gobierno de Kast",
+      "bajada": "El Ciudadano ANEF reveló que el 65% de las desvinculaciones se registró en cinco áreas estratégicas para el funcionamiento del Estado y la atención directa a la ciudadanía: Educación encabeza la lista con 249 despidos, seguida de Trabajo y Previsión Social con 225, Seguridad Pública e Interior con 192, Desarrollo Social y Familia con 179 y Agricultura con 175. La entrada Con el desempleo en 10%, ANEF ya contabiliza 1",
       "medio": "El Ciudadano",
-      "fecha": "2026-12-06",
-      "publicadoEn": "2026-12-06T17:26:24.000Z",
-      "url": "https://www.elciudadano.com/actualidad/desconexion-total-mientras-kast-llega-al-70-de-desaprobacion-vocero-asegura-que-chilenos-ya-sienten-cambios-radicales-para-bien/12/06/"
+      "fecha": "2026-12-07",
+      "publicadoEn": "2026-12-07T12:14:38.000Z",
+      "url": "https://www.elciudadano.com/actualidad/con-el-desempleo-en-10-anef-ya-contabiliza-1-550-desvinculaciones-en-el-sector-publico-bajo-el-gobierno-de-kast/12/07/"
     },
     "dicho": {
-      "id": "tweet-1603813010627121152",
-      "fecha": "2022-12-16",
-      "rol": "Líder de oposición / Candidato presidencial",
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
       "tipoMedio": "tweet",
       "usuarioTweet": "@joseantoniokast",
-      "cita": "Desconexión total pic.twitter.com/PkHP3mtJTg",
-      "fuenteUrl": "https://x.com/joseantoniokast/status/1603813010627121152",
-      "archivoUrl": "https://web.archive.org/web/20221220182515/https://twitter.com/joseantoniokast/status/1603813010627121152",
-      "categoria": "gasto-publico",
-      "postura": "condena",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
       "conceptosClave": [
-        "desconexion",
-        "pkhp3mtjtg",
-        "twitter",
-        "total"
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
       ]
     },
     "scoreContradiccion": 48,
-    "tipoChoque": "Bumerán retórico",
+    "tipoChoque": "Promesa incumplida",
     "evidenciasLexicas": [
-      "desconexion",
-      "total"
+      "desempleo",
+      "empleo"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desconexion, total). Relación directa con el compromiso histórico de 2022-12-16 (Líder de oposición / Candidato presidencial).",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desempleo, empleo). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
     "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-06-640d39f55e__yt-fUfJmxVgttA-t1319",
+    "id": "news-2026-12-07-ea019f2d4d__dicho-giras-extranjero",
     "noticia": {
-      "id": "news-2026-12-06-640d39f55e",
-      "titulo": "Zandra Parisi, diputada PDG: \"Todos buscan sacar a Franco de la carrera política, pero con esta bancada no lo lograrán\"",
-      "bajada": "La parlamentaria, hermana del excandidato presidencial, descarta que el fallido intento de destituir al ministro Fernando Rabat —en el que su bancada se dividió entre las tres opciones de voto disponibles— haya supuesto un golpe al liderazgo del economista, quien estaba a favor del libelo acusatorio. \"Franco está consolidado con su éxito, como líder dentro del partido y líder dentro de Chile\", afirma, pese al anteced",
-      "medio": "The Clinic",
-      "fecha": "2026-12-06",
-      "publicadoEn": "2026-12-06T11:00:00.000Z",
-      "url": "https://www.theclinic.cl/2026/12/06/zandra-parisi-diputada-pdg-todos-buscan-sacar-a-franco-de-la-carrera-politica-pero-con-esta-bancada-no-lo-lograran/"
+      "id": "news-2026-12-07-ea019f2d4d",
+      "titulo": "Avalanch volverá a Chile en mayo tras publicar su nuevo álbum",
+      "bajada": "El Ciudadano El próximo año tendrá un nuevo capítulo para Avalanch y su relación con el público chileno. La agrupación asturiana volverá a Santiago el 22 de mayo de 2027, en el marco de Epic Rock Fest III, después de que la cancelación de su anterior gira latinoamericana dejara pendiente su visita al país. La presentación encontrará […] La entrada Avalanch volverá a Chile en mayo tras publicar su nuevo álbum se publi",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-07",
+      "publicadoEn": "2026-12-07T12:00:27.000Z",
+      "url": "https://www.elciudadano.com/actualidad/avalanch-volvera-a-chile-en-mayo-tras-publicar-su-nuevo-album/12/07/"
     },
     "dicho": {
-      "id": "yt-fUfJmxVgttA-t1319",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
-      "tipoMedio": "debate",
-      "cita": "que a los de la ley de por droga que tengan delitos penas bajas, los vamos a mandar al extranjero. Aquí no vamos a mandar a nadie al extranjero que sea un delincuente. Van a cumplir la pena en Chile completa. Respecto del tema de los indultos, hoy día hay una discusión parlamentaria, hay una discusión en el",
-      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1319",
-      "categoria": "seguridad",
-      "postura": "promete",
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
       "conceptosClave": [
-        "pena",
-        "delincuente",
-        "indulto",
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
         "extranjero",
-        "discusion",
-        "mandar",
-        "vamo",
-        "parlamentaria"
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
       ]
     },
-    "scoreContradiccion": 44,
-    "tipoChoque": "Promesa incumplida",
+    "scoreContradiccion": 42,
+    "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "rabat",
-      "parlamentaria"
+      "gira",
+      "xi"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, parlamentaria). El titular/bajada registra indicadores de ejecución contraria o conflicto (pese) frente a la postura original de \"promete\" emitida el 2025-12-10.",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (gira, xi). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
     "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   }
