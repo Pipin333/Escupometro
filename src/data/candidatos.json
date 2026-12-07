@@ -42,7 +42,7 @@
       "justicia"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rabat, rebaja, condena, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-06",
+    "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -85,7 +85,7 @@
       "parlamentario"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (seguridad, parlamentario). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2024-06-11.",
-    "generadoEn": "2026-12-06",
+    "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -124,7 +124,7 @@
       "total"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desconexion, total). Relación directa con el compromiso histórico de 2022-12-16 (Líder de oposición / Candidato presidencial).",
-    "generadoEn": "2026-12-06",
+    "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -165,7 +165,7 @@
       "parlamentaria"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rabat, parlamentaria). El titular/bajada registra indicadores de ejecución contraria o conflicto (pese) frente a la postura original de \"promete\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-06",
+    "generadoEn": "2026-12-07",
     "metodoAnalisis": "motor-determinista"
   }
 ]
