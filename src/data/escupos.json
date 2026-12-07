@@ -1,5 +1,108 @@
 [
   {
+    "id": "rabat-se-queda-poduje-se-va-2026",
+    "titulo": "Exigía renuncia en el Minvu para que 'asuman su responsabilidad' vs. Blinda a Rabat y remueve en horas a Poduje por cuestionar a la Dipres",
+    "categoria": "gasto-publico",
+    "fechaIncidente": "2026-12-04",
+    "diasSinEscupoPrevios": 2,
+    "gravedad": "termocéfala",
+    "pasado": {
+      "fecha": "2023-12-05",
+      "rol": "Líder del Partido Republicano (en video difundido en X sobre el Minvu)",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Ministro Carlos Montes ¿Cuándo va a renunciar? Han pasado 6 meses desde que se descubrió el fraude en su ministerio y todavía los verdaderos culpables no asumen su responsabilidad... Llegó la hora de renunciar y dejar que alguien responsable y diligente se haga cargo del ministerio.",
+      "fuenteUrl": "https://www.cnnchile.com/pais/jose-antonio-kast-exige-renuncia-del-ministro-carlos-montes/"
+    },
+    "presente": {
+      "fecha": "2026-12-04",
+      "medio": "BioBioChile / CIPER Chile / El País / The Clinic",
+      "titulo": "Rabat se queda y Poduje se va: Kast blinda a Justicia tras crisis de rebajas, pero remueve en horas al ministro mejor evaluado por cuestionar a la Dipres",
+      "descripcion": "Cuatro días después de desplegar todo el respaldo oficialista para salvar al ministro de Justicia Fernando Rabat en la acusación constitucional por las rebajas de condena —pese a un rechazo ciudadano sobre el 90% en Cadem y Criteria—, Kast destituyó en horas al titular de Vivienda, Iván Poduje, tras una entrevista en El Mercurio donde refutó la cifra de ejecución presupuestaria de la Dipres (47,5% frente a 67,3% y 74,8% en vivienda) y emplazó a su director. Poduje era el ministro mejor evaluado del gabinete en la encuesta CEP (37% de valoración positiva, 17 puntos sobre el propio Kast y 24 sobre el ministro de Hacienda Jorge Quiroz, con 13%). Tres días después, el exministro reavivó la disputa publicando datos de la Biblioteca del Congreso (74,79%) bajo la frase 'Dato mata relato'.",
+      "impacto": "Doble estándar de responsabilidad política dentro del gabinete: blindaje absoluto al ministro de Justicia tras la mayor crisis de la administración, frente a la remoción inmediata del ministro más popular por contradecir públicamente al equipo económico de Hacienda.",
+      "fuenteUrl": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/04/la-paradoja-de-poduje-lideraba-encuestas-pero-no-logro-salvarse-de-la-guillotina-de-kast.shtml"
+    },
+    "veredictoSatirico": "Desde la oposición exigía renuncias ministeriales para que los responsables 'asuman su responsabilidad'; ya en La Moneda, blindó a Rabat tras más de 1.800 rebajas de pena pero echó en horas a su ministro mejor evaluado por discutirle los números a la Dipres.",
+    "votosComunidad": 0
+  },
+  {
+    "id": "camilo-jara-en-la-calle-rebajas-rabat-2026",
+    "titulo": "Prometió 'encerrarlos y aislarlos de por vida' y pregunta '¿por qué están en la calle?' vs. +1.800 decretos de rebaja de condena con libertades y reincidencia",
+    "categoria": "seguridad",
+    "fechaIncidente": "2026-12-02",
+    "diasSinEscupoPrevios": 0,
+    "gravedad": "termocéfala",
+    "pasado": {
+      "fecha": "2025-03-13",
+      "rol": "Candidato Presidencial (en X)",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La pena de muerte es la salida más fácil para los asesinos y para los que se ponen nerviosos con las encuestas. Nosotros proponemos encerrarlos y aislarlos de por vida, en las condiciones más duras posibles. Un régimen tan estricto, que van a desear que exista la pena de muerte.",
+      "fuenteUrl": "https://x.com/joseantoniokast/status/1900171431134089283"
+    },
+    "presente": {
+      "fecha": "2026-12-02",
+      "medio": "El Ciudadano / CIPER Chile / Interferencia / La Cuarta",
+      "titulo": "Tras la muerte del cabo Camilo Jara, Kast emplaza a jueces ('¿por qué están en la calle?') mientras su Ministerio de Justicia firmó más de 1.800 rebajas de pena",
+      "descripcion": "A menos de 48 horas de que su sector salvara al ministro Fernando Rabat de la acusación constitucional, Kast criticó al Poder Judicial en Quilicura tras la muerte del cabo 1° Camilo Jara Dinamarca durante una persecución en la Ruta 5 Norte: 'Salen a circulación prófugos, como el delincuente que ayer asesinó a un carabinero. Tenía antecedentes. Y uno se pregunta ¿Por qué están en la calle?'. La frase desató cuestionamientos inmediatos —incluido José Antonio Neme en vivo— porque el propio Ministerio de Justicia entregó a la Cámara más de 1.800 decretos de rebajas de condena firmados en ocho meses sin orden de la Corte Suprema, incluyendo 56 condenados por delitos sexuales contra menores, narcotraficantes y casos de salida a libertad con reincidencia documentados por Interferencia (como Edixon Escobar García, detenido otra vez por tráfico en Arica tras recibir una rebaja firmada por Rabat).",
+      "impacto": "El mandatario cuestiona a los tribunales por dejar delincuentes en la calle días después de blindar al ministerio que cursó más de 1.800 rebajas de condena, anticipando libertades incluso con alertas de reincidencia.",
+      "fuenteUrl": "https://www.elciudadano.com/actualidad/kast-critica-liberacion-de-reos-tras-muerte-de-carabinero-uno-se-pregunta-por-que-estan-en-la-calle/12/02/"
+    },
+    "veredictoSatirico": "Prometió encerrar y aislar a los delincuentes de por vida y hoy pregunta escandalizado a los jueces '¿por qué están en la calle?', mientras su propio Ministerio de Justicia firmó más de 1.800 rebajas de condena que adelantaron libertades y sumaron casos de reincidencia.",
+    "votosComunidad": 0
+  },
+  {
+    "id": "obstruccion-seguridad-mirosevic-excusas-2026",
+    "titulo": "Exigía a Boric 'basta de excusas, empiece a gobernar' en seguridad vs. Culpa a Mirosevic de 'obstrucción política' y lo desmienten minutas y su propio ministro",
+    "categoria": "seguridad",
+    "fechaIncidente": "2026-12-02",
+    "diasSinEscupoPrevios": 3,
+    "gravedad": "critica",
+    "pasado": {
+      "fecha": "2022-05-15",
+      "rol": "Líder del Partido Republicano (en video difundido en Twitter)",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Creo que el gobierno ya no tiene ninguna excusa para empezar a gobernar. ¿Dónde están? ¿Por qué no gobiernan? ¿Por qué no le dan seguridad a nuestros compatriotas? ... Esto, presidente Boric, debe terminar y usted tiene que comenzar a gobernar.",
+      "fuenteUrl": "https://www.radiosago.cl/jose-antonio-kast-encendio-twitter-basta-de-excusas-presidente-gabriel-boric-empiece-a-gobernar/"
+    },
+    "presente": {
+      "fecha": "2026-12-02",
+      "medio": "The Clinic / El Mostrador / Radio Universidad de Chile",
+      "titulo": "Kast acusa 'obstrucción política' a Vlado Mirosevic por proyectos de seguridad y el senador lo desmiente con minutas, sesiones y elogios del ministro Arrau",
+      "descripcion": "Tras el rechazo de la acusación contra Rabat y con la delincuencia encabezando la encuesta CEP (55%), Kast emplazó por X al senador Vlado Mirosevic (PL) —quien asumió la presidencia de la Comisión de Constitución del Senado el 26 de octubre— acusando que los proyectos de seguridad e inmigración estaban detenidos por 'obstrucción política'. Mirosevic respondió con minutas y un video explicativo demostrando que su comisión ha sesionado hasta tres veces por semana (la más activa del Congreso), despachó iniciativas como responsabilidad penal adolescente y el Servicio de Acceso a la Justicia, y recordó que el propio ministro de Seguridad, Martín Arrau, había destacado públicamente su disposición legislativa.",
+      "impacto": "De rechazar cualquier excusa presidencial frente a la crisis de seguridad a endosar públicamente el estancamiento de su agenda legislativa a un senador que llevaba poco más de un mes presidiendo la comisión.",
+      "fuenteUrl": "https://www.theclinic.cl/2026/12/02/con-minutas-y-video-vlado-mirosevic-se-enfrenta-a-kast-y-desmiente-supuesta-intencion-de-obstruir-agenda-de-seguridad-del-gobierno/"
+    },
+    "veredictoSatirico": "En 2022 le gritaba a Boric 'basta de excusas, empiece a gobernar' por la seguridad; en diciembre de 2026 acusa de 'obstrucción política' a un senador que llevaba cinco semanas en la comisión y a quien su propio ministro de Seguridad había elogiado.",
+    "votosComunidad": 0
+  },
+  {
+    "id": "cambio-radical-100-dias-quiroz-2026",
+    "titulo": "Promete un 'cambio radical en la calidad de vida' en 100 días vs. Su ministro de Hacienda lo corrige en TV: 'En economía las cosas no ocurren así'",
+    "categoria": "gasto-publico",
+    "fechaIncidente": "2026-11-29",
+    "diasSinEscupoPrevios": 10,
+    "gravedad": "critica",
+    "pasado": {
+      "fecha": "2026-11-23",
+      "rol": "Presidente de la República (en consejo de gabinete en La Moneda)",
+      "tipoMedio": "prensa",
+      "cita": "Tenemos hoy día una fecha, que es el 11 de marzo, donde cumplimos un año, y vamos a dar cuenta de cómo ha habido un cambio radical en lo que es la calidad de vida de nuestros compatriotas.",
+      "fuenteUrl": "https://www.latercera.com/politica/noticia/kast-anuncia-rendicion-de-cuentas-para-el-11-de-marzo-y-asegura-que-mostrara-un-cambio-radical/"
+    },
+    "presente": {
+      "fecha": "2026-11-29",
+      "medio": "El Dínamo / La Tercera / T13 (Mesa Central)",
+      "titulo": "Ministro de Hacienda Jorge Quiroz desactiva en TV la promesa de 'cambio radical' en 100 días justo cuando el desempleo llega al 10%",
+      "descripcion": "Seis días después de que Kast —tras el desgaste de su promesa original de campaña 'Desafío 90'— fijara un nuevo plazo de 100 días al 11 de marzo para mostrar un 'cambio radical' con foco en el empleo, el INE informó que el desempleo escaló al 10% (su mayor nivel desde 2021). Al día siguiente, en Mesa Central de Canal 13, su propio ministro de Hacienda, Jorge Quiroz, tomó distancia del compromiso presidencial: 'No sé cuándo el Presidente puede haber dicho exactamente eso del 11 de marzo... En economía las cosas no ocurren así. En economía van de a poco', obligando a La Moneda a recalibrar el relato hacia simples 'tendencias'.",
+      "impacto": "Descoordinación abierta entre el relato presidencial de resultados inmediatos y el diagnóstico de su propio jefe de Hacienda, mientras el 74% de los encuestados por Criteria declara dudar de que el Gobierno cumpla el 'cambio radical' en 100 días.",
+      "fuenteUrl": "https://www.eldinamo.cl/politica/2026/11/29/compromiso-100-dias-quiroz-dice-en-economia-no-es-tan-facil/"
+    },
+    "veredictoSatirico": "Primero venció el 'Desafío 90', luego apostó a un 'cambio radical' en 100 días, y seis días después su propio ministro de Hacienda salió en televisión a avisar que en economía las cosas no ocurren así.",
+    "votosComunidad": 0
+  },
+  {
     "id": "openai-for-chile-cable-chino-2026",
     "titulo": "Rompió la transición por 'falta de transparencia' en el cable chino vs. Acuerdo 'OpenAI for Chile' sin texto público y defendido desde China",
     "categoria": "libertades",
