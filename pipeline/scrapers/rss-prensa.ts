@@ -294,11 +294,26 @@ interface RawRssItem {
   source?: string | { '#text'?: string };
 }
 
+const REGEX_DECLARACION_DTD = /<!(?:DOCTYPE|ENTITY)\b/i;
+
+function validarXmlSinDtd(xml: string): void {
+  const sinCdata = xml.replace(/<!\[CDATA\[[\s\S]*?\]\]>/g, '');
+  if (REGEX_DECLARACION_DTD.test(sinCdata)) {
+    throw new Error('Feed RSS rechazado por contener declaraciones DTD/ENTITY no permitidas');
+  }
+}
+
 /**
  * Extrae y normaliza artículos políticos desde un feed RSS específico.
+ *
+ * @param fuente Configuración del feed RSS a consultar.
+ * @returns Lista de noticias relevantes normalizadas del feed.
+ * @throws Error si la URL es privada/inválida, excede límites de tamaño o contiene declaraciones DTD/ENTITY.
  */
 export async function scrapearFeed(fuente: FuenteRSS): Promise<NoticiaScrapeada[]> {
   const xml = await fetchConTimeout(fuente.url);
+  validarXmlSinDtd(xml);
+
   const parser = new XMLParser({
     ignoreAttributes: false,
     attributeNamePrefix: '@_',
@@ -307,8 +322,8 @@ export async function scrapearFeed(fuente: FuenteRSS): Promise<NoticiaScrapeada[
       enabled: true,
       maxEntitySize: 512,
       maxExpansionDepth: 2,
-      maxTotalExpansions: 200,
-      maxExpandedLength: 20000,
+      maxTotalExpansions: 10_000,
+      maxExpandedLength: 200_000,
       maxEntityCount: 20,
     },
   });

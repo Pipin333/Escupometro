@@ -1,7 +1,12 @@
-import { describe, it, expect } from 'vitest';
-import { esNoticiaRelevante, limpiarHtml } from './rss-prensa';
+import { afterEach, describe, it, expect, vi } from 'vitest';
+import { esNoticiaRelevante, limpiarHtml, scrapearFeed } from './rss-prensa';
 
 describe('Filtro de idioma y relevancia en rss-prensa', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
   it('acepta noticias relevantes en español de medios chilenos', () => {
     expect(
       esNoticiaRelevante(
@@ -51,5 +56,41 @@ describe('Filtro de idioma y relevancia en rss-prensa', () => {
     expect(
       limpiarHtml('Rebajas aprobadas [&#8230;] &ldquo;doctrina Rabat&rdquo; &amp; fallo&#8217;s')
     ).toBe('Rebajas aprobadas […] "doctrina Rabat" & fallo\'s');
+  });
+
+  it('parsea feeds tipo Google News con más de 200 entidades XML estándar en sus descripciones', async () => {
+    const itemsXml = Array.from({ length: 100 }, (_, i) => {
+      const idx = i + 1;
+      return `    <item>
+      <title>Kast aborda reforma política número ${idx} - Diario Chile ${idx}</title>
+      <link>https://news.google.com/rss/articles/item-${idx}?hl=es-419&amp;gl=CL</link>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;a href=&quot;https://news.google.com/rss/articles/item-${idx}&quot; target=&quot;_blank&quot;&gt;Kast aborda reforma política número ${idx}&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=&quot;#6f6f6f&quot;&gt;Diario Chile ${idx}&lt;/font&gt;</description>
+      <source url="https://www.diariochile.cl">Diario Chile ${idx}</source>
+    </item>`;
+    }).join('\n');
+
+    const xmlGoogleNews = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Jose Antonio Kast - Google Noticias</title>
+${itemsXml}
+  </channel>
+</rss>`;
+
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => new Response(xmlGoogleNews, { status: 200 }))
+    );
+
+    const noticias = await scrapearFeed({
+      nombre: 'Google Noticias CL (Kast)',
+      url: 'https://news.google.com/rss/search?q=Jose+Antonio+Kast&hl=es-419&gl=CL&ceid=CL:es-419',
+      esGoogleNews: true,
+    });
+
+    expect(noticias).toHaveLength(100);
+    expect(noticias[0]?.titulo).toBe('Kast aborda reforma política número 1');
+    expect(noticias[0]?.medio).toBe('Diario Chile 1');
   });
 });

@@ -66,6 +66,34 @@ describe('seguridad en scrapers del pipeline', () => {
     expect(noticias[0]?.url).toBe('https://www.biobiochile.cl/noticias/nacional/kast-decreto');
   });
 
+  it('scrapearFeed rechaza feeds XML con declaraciones DOCTYPE o ENTITY', async () => {
+    const xmlConDtd = `<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [
+  <!ENTITY lol "lol">
+]>
+<rss version="2.0">
+  <channel>
+    <item>
+      <title>Kast anuncia &lol;</title>
+      <link>https://www.biobiochile.cl/noticias/nacional/kast-dtd</link>
+      <description>Detalle</description>
+    </item>
+  </channel>
+</rss>`;
+
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => new Response(xmlConDtd, { status: 200 }))
+    );
+
+    await expect(
+      scrapearFeed({
+        nombre: 'FeedDTD',
+        url: 'https://www.biobiochile.cl/lista/categorias/nacional/rss',
+      })
+    ).rejects.toThrow(/DTD\/ENTITY/i);
+  });
+
   it('extraerTweetDesdeHtmlArchivado ignora tweetId malicioso no numérico sin compilar RegExp dinámica', () => {
     const html = `
       <html>
