@@ -1,147 +1,59 @@
 [
   {
-    "id": "news-2026-12-07-42392d95a0__dicho-giras-extranjero",
+    "id": "news-2026-11-05-02c8ddd5c5__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-12-07-42392d95a0",
-      "titulo": "\"El peor escenario sería que le hicieron la cama al ministro y el Presidente cayó en la trampa\": Las duras críticas de Kaiser a la salida de Poduje, previo a su cita con Kast",
-      "bajada": "El líder del Partido Nacional Libertario acusó una falta de \"transparencia\" por parte de La Moneda para explicar la salida del urbanista. Eso, planteó, ayudaba a generar suspicacias. \"Lo primero que tienes que hacer es matar la crisis. ¿Cómo matas la crisis? Entregando suficiente información para que no siga siendo interesante\", señaló desde el programa digital que realiza los domingos. Sus cuestionamientos los hizo ",
-      "medio": "The Clinic",
-      "fecha": "2026-12-07",
-      "publicadoEn": "2026-12-07T13:59:27.000Z",
-      "url": "https://www.theclinic.cl/2026/12/07/el-peor-escenario-seria-que-le-hicieron-la-cama-al-ministro-y-el-presidente-cayo-en-la-trampa-las-duras-criticas-de-kaiser-a-la-salida-de-poduje-previo-a-su-cita-con-kast/"
+      "id": "news-2026-11-05-02c8ddd5c5",
+      "titulo": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas",
+      "bajada": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas La Razón",
+      "medio": "La Razón",
+      "fecha": "2026-11-05",
+      "publicadoEn": "2026-11-05T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0xWZUFmTFRlRHE2QUlENFZpZ3FPa2c3TzBiTi1RaU01cDhrdVdLZXdpdW1Rd2t1Z1VwdHJFRXI0ZHBpT1ozTTV1RWlrd2dfUG93ZUNKelRYVjVXNnl6UGtHQ2d2SjFGTkx2NmlBVWhYU0dVdUVTZ1BQUS1majJ3Y3p3cENYSFUtOEh4cWJjNGNpa3d3WUxrd01pR3FQaXVySEtKeVhxam85bkFhZk9DVGl4c05PaDk2UGJDTkEwWlJ1YnZHNUpDNER4RnRTbGFqOGdSemJ6eVZTVmY30gHwAUFVX3lxTE1vcWoxTVpRd1VsRTFxMlFWQUt5Y0JZSnVjYi1TRzhfZkhQc2hwUkExbTJSeXU3R19TNHdyMkt6eVA4Ty1RWGF4QWFlaTU0eERKYk13MTlsamRWWWtvclByLVA3TDNBeXdtMXpuSFFDUUtFVGVydTVOV1FsSXVBZy1zUzVHUWlnVnlROVdvMVl2bFFQNHc5R2plUUdib3lTQ3BLQ3ZoVWJXdnNxNWNXOFRUYWRWTjJMZFZDLVRtZTB6MjFYRThLNEpvc0hSZW5NYVJhSVRmSmR6Uk5Fckx1T1hKWTVhQkVrTDNndi1MQng2bg?oc=5"
     },
     "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 62,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "crisis",
-      "moneda",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (crisis, moneda, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-07",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-06-82d4f1b935__tweet-1800623427461771709",
-    "noticia": {
-      "id": "news-2026-12-06-82d4f1b935",
-      "titulo": "Pedro Araya (PPD) se suma a las críticas de Kast contra Mirosevic (PL): \"Creo que efectivamente la agenda de seguridad está trancada\"",
-      "bajada": "El senador PPD, quien en octubre pasado fue reemplazado por Vlado Mirosevic en la presidencia de la Comisión de Constitución del Senado, acusó que desde su salida no se han cumplido los plazos de tramitación legislativa acordados con el Ejecutivo. El parlamentario también abordó las tensiones al interior del Socialismo Democrático y puso en duda la continuidad de la alianza entre el PPD y el Partido Socialista en la ",
-      "medio": "The Clinic",
-      "fecha": "2026-12-06",
-      "publicadoEn": "2026-12-06T20:10:44.000Z",
-      "url": "https://www.theclinic.cl/2026/12/06/pedro-araya-ppd-se-suma-a-las-criticas-de-kast-contra-mirosevic-pl-creo-que-efectivamente-la-agenda-de-seguridad-esta-trancada/"
-    },
-    "dicho": {
-      "id": "tweet-1800623427461771709",
-      "fecha": "2024-06-11",
-      "rol": "Líder de oposición / Candidato presidencial",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Boric se pregunta: ¿Qué sería diferente si yo hubiera ganado la elección presidencial? Por lo pronto, no estaría de gira de estudios con 7 ministros y 10 parlamentarios, sino en La Moneda, trabajando para enfrentar la crisis de seguridad, económica y social.",
-      "fuenteUrl": "https://x.com/joseantoniokast/status/1800623427461771709",
-      "archivoUrl": "https://web.archive.org/web/20240611221136/https://twitter.com/joseantoniokast/status/1800623427461771709",
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
       "categoria": "seguridad",
-      "postura": "condena",
+      "postura": "prohibe",
       "conceptosClave": [
-        "seguridad",
-        "gira",
-        "presidencial",
-        "parlamentario",
-        "trabajando",
-        "diferente",
-        "enfrentar",
-        "economica"
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
       ]
     },
-    "scoreContradiccion": 52,
-    "tipoChoque": "Bumerán retórico",
+    "scoreContradiccion": 96,
+    "tipoChoque": "Inversión de postura",
     "evidenciasLexicas": [
-      "seguridad",
-      "parlamentario"
+      "rebaja",
+      "pena",
+      "pederasta"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (seguridad, parlamentario). El titular/bajada registra indicadores de ejecución contraria o conflicto (criticas) frente a la postura original de \"condena\" emitida el 2024-06-11.",
-    "generadoEn": "2026-12-07",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-07-c3734fb106__dicho-desempleo-crecimiento",
+    "id": "news-2026-11-01-3bec9b2f37__dicho-giras-extranjero",
     "noticia": {
-      "id": "news-2026-12-07-c3734fb106",
-      "titulo": "Con el desempleo en 10%, ANEF ya contabiliza 1.550 desvinculaciones en el sector público bajo el Gobierno de Kast",
-      "bajada": "El Ciudadano ANEF reveló que el 65% de las desvinculaciones se registró en cinco áreas estratégicas para el funcionamiento del Estado y la atención directa a la ciudadanía: Educación encabeza la lista con 249 despidos, seguida de Trabajo y Previsión Social con 225, Seguridad Pública e Interior con 192, Desarrollo Social y Familia con 179 y Agricultura con 175. La entrada Con el desempleo en 10%, ANEF ya contabiliza 1",
-      "medio": "El Ciudadano",
-      "fecha": "2026-12-07",
-      "publicadoEn": "2026-12-07T12:14:38.000Z",
-      "url": "https://www.elciudadano.com/actualidad/con-el-desempleo-en-10-anef-ya-contabiliza-1-550-desvinculaciones-en-el-sector-publico-bajo-el-gobierno-de-kast/12/07/"
-    },
-    "dicho": {
-      "id": "dicho-desempleo-crecimiento",
-      "fecha": "2024-08-19",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "impuestos",
-      "postura": "promete",
-      "conceptosClave": [
-        "desempleo",
-        "empleo",
-        "cesantia",
-        "economia",
-        "crecimiento",
-        "ajuste",
-        "inversion",
-        "quiroz",
-        "reforma",
-        "jpmorgan"
-      ]
-    },
-    "scoreContradiccion": 48,
-    "tipoChoque": "Promesa incumplida",
-    "evidenciasLexicas": [
-      "desempleo",
-      "empleo"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desempleo, empleo). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-07",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-07-ea019f2d4d__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-12-07-ea019f2d4d",
-      "titulo": "Avalanch volverá a Chile en mayo tras publicar su nuevo álbum",
-      "bajada": "El Ciudadano El próximo año tendrá un nuevo capítulo para Avalanch y su relación con el público chileno. La agrupación asturiana volverá a Santiago el 22 de mayo de 2027, en el marco de Epic Rock Fest III, después de que la cancelación de su anterior gira latinoamericana dejara pendiente su visita al país. La presentación encontrará […] La entrada Avalanch volverá a Chile en mayo tras publicar su nuevo álbum se publi",
-      "medio": "El Ciudadano",
-      "fecha": "2026-12-07",
-      "publicadoEn": "2026-12-07T12:00:27.000Z",
-      "url": "https://www.elciudadano.com/actualidad/avalanch-volvera-a-chile-en-mayo-tras-publicar-su-nuevo-album/12/07/"
+      "id": "news-2026-11-01-3bec9b2f37",
+      "titulo": "Se reunirá con el Papa León XIV: Presidente Kast inicia gira a Europa en medio de polémica por rebajas de penas",
+      "bajada": "Se reunirá con el Papa León XIV: Presidente Kast inicia gira a Europa en medio de polémica por rebajas de penas ADN Radio",
+      "medio": "ADN Radio",
+      "fecha": "2026-11-01",
+      "publicadoEn": "2026-11-01T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMjFZUUhWMkFJbE12aV93U3pOa3R2UkZHZGsxM3U5MER4T2dDcHE5LVQ4dzBEV3NQV2NKZFZ4VVdqS09MUEF3V0pRYmlxQ3A0cUQ3SFBxUjJiNnhBZ1RfdzRSSS1jeTlZdUVqcXU5NTd3UDRMQll3dzBJanFNeUUycVNMREJ2MG84MUVkOVVISElJY1lISzlsQUdWU2J3OTBWYVpTVm44UlpBcVJGdXZITkZwYVdJc2VvYkxYLU9KYmZFMDRRRUV5cmRNenNWbDlfOU8wMXJ0WmZJSlNfbUVZ0gHzAUFVX3lxTE5NYUR4MkJwNmwwa2RxdDdya290MjhYQWZ3ZzBkVkVjRmNuaFR0akFzWmRwcmFaN0JLdzUwRlNLMjZ0OVUxbERyWU9sY0M5emxMU2FKNjVtOGRTb3N4dWNsNmkzZE5TelNQeVhCY2hoTXZPc0x4NWJibElwOWcyNENqdFExX3RZSE9aemlzaXZ1YS14VllnUTVGZjZyZmtSUWpUb1dCQjRaN1VKaWttb1pBcnFvZ0Z4Ry1yYzJ2OEE2N0FWZ0hORXRZdnRodXNqU2dsVi0tbFk4ZkxWdmVFVU1xYl9PdndlMnV5dHJOdWlKQXdlWQ?oc=5"
     },
     "dicho": {
       "id": "dicho-giras-extranjero",
@@ -167,14 +79,459 @@
         "paro"
       ]
     },
-    "scoreContradiccion": 42,
+    "scoreContradiccion": 96,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
       "gira",
-      "xi"
+      "europa",
+      "xi",
+      "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (gira, xi). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
-    "generadoEn": "2026-12-07",
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-01-0968591316__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-11-01-0968591316",
+      "titulo": "Presidente Kast viaja a Europa en medio de una controversia en Chile: las reuniones clave de su primera gira",
+      "bajada": "Presidente Kast viaja a Europa en medio de una controversia en Chile: las reuniones clave de su primera gira Radio Concierto Chile - Sólo grandes canciones",
+      "medio": "Radio Concierto Chile - Sólo grandes canciones",
+      "fecha": "2026-11-01",
+      "publicadoEn": "2026-11-01T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNS1uekp2ZGlSZnRvZXRnV0k4LXJMUmN2MjhvVzlsWk9ObnMyUUZCcXlkVXdWaVVpT0pwcTdHcU1EVE03bFMtSkd1QjZuWFFzRkM4cWR2NTlSa2g1ZjZDRlg2cU81X1gtN2dzV3Y5ZHhFZTBYQnNYOXBEaEctN3k0SVJjMFExckd0S2NZWTBxRk1YZ1BzMXgwRjdGY1d4YUVNaUlHOVRYZEVyT19Yb3ZiWERpV1hsb2NfWll6SFMyYW5lRHYzeE85eVRKLTRhcUFrVTljNS1RZ0LSAd4BQVVfeXFMTnBoeUxvWnpydUotd3Y3VWxGVWttcXU2Y05kM3R3S3oxekJwUDl2WjBVME5vU0I2WUxMdkRJR0JSRFBEWnV3WWMwcktEUkpWdHRfU25lUWxxclNxQkhyT0dQSmtsNHlQQmlSLXljbHNLWE1Zb2lHdEUxaTV3UDBWSkZVYlpvQVBMdFRCRjhaUFdtclNidThxMlFKV0xXVXJtMGl6V2NPX1BPcjdHSThHVjZaNFM4enZuZzhNRUVMRVhQdzk4U1R1Qmo2NDNXLV9IQTVIYVlHanpaSTFQLS13?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
+      ]
+    },
+    "scoreContradiccion": 96,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "gira",
+      "europa",
+      "presidente"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-26-8cacea93c2__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-26-8cacea93c2",
+      "titulo": "Kast califica de \"error\" la rebaja de la pena a 56 pederastas, pero mantiene a Rabat",
+      "bajada": "Kast califica de \"error\" la rebaja de la pena a 56 pederastas, pero mantiene a Rabat EL PAÍS",
+      "medio": "EL PAÍS",
+      "fecha": "2026-10-26",
+      "publicadoEn": "2026-10-26T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjg3MXpSTTBTSzdBLWowaUlZYkpiTTNKbmYzV0wwbGZ3V3BTZ3NaSjZmRC1VRVU0ZHhzcmh0b25XamRmSG5tRFFsbmxtdmdnNXJ6MURIQ202bVhqYjY3WkE3NlNjbWhpcUNxXzZHa01OLUVJdHRnaHdvM1ZESmJnclZ3VDdFSV9RbmhxNmJHakI0ZlZlYWc5LTg0ZFR3R2g0b2dfMWZiSldkeDNPejJvY0hMWWhFRkczdXRkUlIwTdIB0wFBVV95cUxNWlp1V0E1X1JQYk9ZbDVHZktZcWRGWXVleGFhcVFNNTc0OGpOSzc5b2l3OTBWd2t4QkRHbmhXVkZTU2lXX0NtWHc5QnN3eUxmWWYwbk5FaEF1cV9lWDFOMTVodThWNDZsbmNKckNNME1zd2lIclFPSERnTk9oNUdTYVI0R0ZZSEQyZkUwN3Y2VzFrTWVjSzdvLXQ4RG10SzNCTnlXX2JxV2Z4SDJNWWhZMTY3MDQxUHY2MEdIcDd1X1NXeXlualhNQVhaclN0WWFjcVJR?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 96,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "pederasta",
+      "rabat"
+    ],
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-03-cccad19203__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-03-cccad19203",
+      "titulo": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores",
+      "bajada": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores Página|12",
+      "medio": "Página|12",
+      "fecha": "2026-11-03",
+      "publicadoEn": "2026-11-03T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHdERjkyRGFRRDNFOURRUzhzTlNxR2JSNGV4U3BQS2JGTy1nY2xsY3Q0T3FyNUVjMFJyVmpOXzIxYUlIbEdhbGFJOUNzNEpUbTB6cjViTDNCYkZWSHFSSXBRYnh4QWFtbnN5Z214dW5uS3BPVEJITGNaX3ZRbVJKa2F1WFRuUXpPRXBURHI4MjlNVXFFa1E5M0F0SjNiSVhjRGt5Um5PQlNjUkQyX2dKZTZYTGtITWpiYTJ2dndBWENfQjByOTR0eHZDYWVvbkUzMG40?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "abusador"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-27-a1d6b4540a__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-27-a1d6b4540a",
+      "titulo": "\"Fue un error, el Estado falló\": la crisis en el gobierno de Kast por rebajar las penas a 56 personas condenadas por delitos sexuales contra menores",
+      "bajada": "\"Fue un error, el Estado falló\": la crisis en el gobierno de Kast por rebajar las penas a 56 personas condenadas por delitos sexuales contra menores BBC",
+      "medio": "BBC",
+      "fecha": "2026-10-27",
+      "publicadoEn": "2026-10-27T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EaEFnNDcxYkpvYVJ0Y0cwenlMRjFZMHpXRUtOa0NZajlGNUpLbTZqd2g5Q1VkWkdiRmx1XzhDeGw0bmJ0cnRiSlpzNzJZYmZrem1PVVhvQ1VwSXU50gFiQVVfeXFMT2lwS0o0TUltWkRpYTg3LVRBejk1YUdMb0R1bUFodWFMcnl1UUZkZ1hUNWUyT0Q1d0YzM1llRlNDUGdxMnpyRk4yOHhjTlVkdUFickF0d28xUklBZXZQdzNoUUE?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena",
+      "pena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-01-5acfa55d62__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-12-01-5acfa55d62",
+      "titulo": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo",
+      "bajada": "¿Valió la pena la AC contra Rabat? Presidente Kast y oposición mantienen disputa tras rechazo del libelo Universidad de Chile",
+      "medio": "Universidad de Chile",
+      "fecha": "2026-12-01",
+      "publicadoEn": "2026-12-01T20:58:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2hIRU9wSUdXMmtrM3daUzdac202UXd2MENLSldLLVJoZWdLeGk2M0sySkNGN2lPYmpxdDdLYmVzLWp6N091Y2FPZnNaTFJBcjlwQVB3em0xODRCcU01VEtGY3ZkdFNiblZvSnhlY0h1b2R4LWU4ZnlNVlJTZXdpS0hJYjJEYmhCTEI3MGl2YVc4T3EyTjlFZnZXSW51azFKanU2WWpFVEVRdFdSdWE3cTdOZFRLMHduOEc1dW05cUZWX2VEZ3k3NVVldGdPakh6cVczVA?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "pena",
+      "rabat"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (pena, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-09-7355ab8b31__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-09-7355ab8b31",
+      "titulo": "El Gobierno de Kast hace aguas por un escándalo de rebajas de condenas a agresores sexuales de menores",
+      "bajada": "El Gobierno de Kast hace aguas por un escándalo de rebajas de condenas a agresores sexuales de menores elDiario.es",
+      "medio": "elDiario.es",
+      "fecha": "2026-11-09",
+      "publicadoEn": "2026-11-09T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFpFWXFUTHl4YVBmM2RlVlFNTE9VaEhJa0RqenUxSFRPVTVuLS1BNWlyZks3a3R6S216bTV5S3BFaDVMT21NRWR5czRoNW5MZHZPaTVDVlZNZTd5bXV4MjZxNWZKTzBIVDdzZE04RnlwMEp2eU5FNmVBMUhMSTJTQTF6NjNyeXl5eGpPdDNxcjhHRmhJS0V6YURuMU5YS0ZsTDItS0NBcU52OWpJYVEwOFJOSWVYWHQ4Z085d3hXaVFHcGxHTHfSAcsBQVVfeXFMUGZxbnRBWHRPV3lyc21Yck9PT0M4Tkd4aEMzenBDWWdNSmN5S081ek5pREVldWZUOE9FblBGY2RUQlhTcEo1S0RPYXFlMFM4NjhyRFYtVDJycG54Q0FNdVB5NEk0RjRZUnF6WmQ0YmxmX1QycTdwRUppeW05a0ZUcG5tMEYyd3RJNzJXWFFqQ2EtQVpGcHQ5NnFIdFdvNHMzekFjRFpxejNWMTZoWVdENEZHcE1UcFZkTUdGcjg5NFgwU3NOWGVTUzJMVU0?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-28-889e97e672__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-28-889e97e672",
+      "titulo": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar",
+      "bajada": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar AS Chile",
+      "medio": "AS Chile",
+      "fecha": "2026-10-28",
+      "publicadoEn": "2026-10-28T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaFAzUUFwQ2ZlSXVJTkVQUE1ORUhuVEtKT1pkQk94c3VjWG5aamU1REhhUGRtNTI0ZWh1V1pqMmwwYmZ2S1AwYnktTzdpLWZnbTNFdDFlZWtVZlpheGhEeWw3cEpnVnR2aThuQlZnMTZNei0wME0wY1lpTm02WTVzRVdIXzNsVFFLdkNwV2ZNU3RZNUtZS21NckFfRm81Smk0aUs3TF9jTjRGWmIwLUJ1QTJmU1oyQTVJUFl3TGtmYWtkc2Y1bFdBeGNxTXpLcmtJdVpob2N0R3h0VjgxdUFjcnFwMjZWdW9vUHJwQtIBgAJBVV95cUxON1I1eVN4R2dub0lEWG14VmNxRkstQ0trRGNVb1VPR0pjVUFKYTNoMjdWR0F0Mm5PT0NUeE1maHkySDhkWS1heGhiVVczdjZVV3ZMbXc5bXFQYkQ2STJwVjQ2blJKQ3NBcnJMY3dFZzhEU2tZUERoTkhRZ1FEcVgyVkRsUXdKSWh5OU0yRldwTW1xLVdWSmRvR1ZiOFlvQjdHa09YNUlrLTBZdlprN2JwYnhjMncwSllGci0wMk54V3hEYXkwbmh1Q1hySUIzSTI3c0ljUUd3UGwwSDVfbmswUHd2ZVlYTzZoekc3SXZWdFlqVTM5TDJDMnREV0dqMmtx?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-22-479f7bf8fe__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-22-479f7bf8fe",
+      "titulo": "El Gobierno de Kast rebaja las condenas de 56 sentenciados por delitos sexuales contra menores",
+      "bajada": "El Gobierno de Kast rebaja las condenas de 56 sentenciados por delitos sexuales contra menores EL PAÍS",
+      "medio": "EL PAÍS",
+      "fecha": "2026-10-22",
+      "publicadoEn": "2026-10-22T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnhnaHZQN3BzaWNER3RlSWhuRXVoX0xXS25sX3ppZjJ4WWtRd1hmcnlYS2hkRW9RSlEtbzRYTmFXMlNUb2lFYzBkMG9GcnhYY1p4TTNXenlhZDd4OG5sU204OFVqYk9mdE1iQjI5R2RMRzJrd1FjdTkyZkI1NmVfR2RqMUxNejhsSkFxcjhqV2k2UWpFOTNydkhPR3FUY0Y0emIwRzNnSVJmNlpVbWlmbk9ZcG9CaWprLXdXV1JfQUs3SUlubEdDbVJYaWhmd9IB4gFBVV95cUxPVG8tNGQ0RGdPT09YTFRKdGJiWm00MU80RlBvRDc3T0xYN3JSVkc4UXcwTmRVek9tYmwwdzJuamNTdTAtVmZMOThLNFdIMEstd1V1ZHQ5SElILUVYZXJHTlA2X292c2s0YjhGVENhc1o5RTUyajd5bGthMGw0blVaNlloY2ZXc2s2SFBrZlk5eVIyV05UOUg4Wi1VazY1T0dCdmFUMlAzVE82QnY2dEtBWlFDN3ZNLWlLREdwRTBuZnV1TGM2MVYyWUlfNzNERjRGV1hiMjI1aFZRbTc0U1pkX05R?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-21-4956009ce6__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-21-4956009ce6",
+      "titulo": "Polémica por rebajas de condena a condenados por delitos sexuales en el gobierno de Kast",
+      "bajada": "Polémica por rebajas de condena a condenados por delitos sexuales en el gobierno de Kast Partido Por la Democracia (PPD)",
+      "medio": "Partido Por la Democracia (PPD)",
+      "fecha": "2026-10-21",
+      "publicadoEn": "2026-10-21T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjREdld2eDZyTDNUZFJ2OFpyY2xwWTBRamMyRkcxWG5ueXhlTlZPdHRpemFXRk9Gc05TSDYwRjhwV1d6aFk2U1VDOVFXVjFXb1F1NV9oZ1prT2trYmw4a0w3X0x0SVNuVVdQVm9KU3dHSHdsaFlBSll0RUIxb25YcjVGcGtYZXNiQnlnSEpaVkp5Q213czM4dGFJNUYxZjFDRTRDNkQzblR4SGxiM3o1ZWRMREh5dw?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-03-fe204ae4d8__yt-fUfJmxVgttA-t1336",
+    "noticia": {
+      "id": "news-2026-12-03-fe204ae4d8",
+      "titulo": "Kast confirma revocación de pensiones de gracia: \"Quienes sufrieron lesiones graves y permanentes mantienen los beneficios\"",
+      "bajada": "Kast confirma revocación de pensiones de gracia: \"Quienes sufrieron lesiones graves y permanentes mantienen los beneficios\" Universidad de Chile",
+      "medio": "Universidad de Chile",
+      "fecha": "2026-12-03",
+      "publicadoEn": "2026-12-03T12:30:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeS1Xcko3a1ZCbzdSMDRsQWpNSUwzSXhnaFdhMWlDS2lkSzNUalpseTdyRW1TOWEwY1VCVzh1SzZmN1E1bTdENFFYeWxZX05zZnpUTVpNZ1NOMFg4UURrQ24wYVM1U1Y3SGZ6dlBvTUYwS241ejZHZVd3WEtxSXpyWU94OFMyWXZJaXZSV3Vwb3lYQ1dEQmNiWkc4aEdiUW1ISVNqaGNFai0ycF9QaUR2X1NYUDRZRzlpSXVjcWVyeXhwMGpoYVktSjV4ZVN4eVFNZ0FGQzZmdVdsU0JHREFiX0ZvV2JxVVJZdmlRQw?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t1336",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Senado de la República y el diputado Mesa habló sobre eso, de que alguien quiera extraer una frase de ahí y decir, \"Este señor va a liberar a pedófilo, a esto, lo otro.\" Los únicos que le han dado pensión de gracia a pedófilos son ellos. En ese en esas pensiones de gracias masivas que dieron para los",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1336",
+      "categoria": "constitucion",
+      "postura": "condena",
+      "conceptosClave": [
+        "republica",
+        "senado",
+        "pedofilo",
+        "pension",
+        "gracia",
+        "diputado",
+        "alguien",
+        "extraer"
+      ]
+    },
+    "scoreContradiccion": 72,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "pension",
+      "gracia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (pension, gracia). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, confirma) frente a la postura original de \"condena\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-08",
     "metodoAnalisis": "motor-determinista"
   }
 ]
