@@ -1,14 +1,14 @@
 [
   {
-    "id": "news-2026-11-05-02c8ddd5c5__dicho-indulto-abusadores",
+    "id": "news-2026-12-08-325bc1514f__dicho-indulto-abusadores",
     "noticia": {
-      "id": "news-2026-11-05-02c8ddd5c5",
-      "titulo": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas",
-      "bajada": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas La Razón",
-      "medio": "La Razón",
-      "fecha": "2026-11-05",
-      "publicadoEn": "2026-11-05T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0xWZUFmTFRlRHE2QUlENFZpZ3FPa2c3TzBiTi1RaU01cDhrdVdLZXdpdW1Rd2t1Z1VwdHJFRXI0ZHBpT1ozTTV1RWlrd2dfUG93ZUNKelRYVjVXNnl6UGtHQ2d2SjFGTkx2NmlBVWhYU0dVdUVTZ1BQUS1majJ3Y3p3cENYSFUtOEh4cWJjNGNpa3d3WUxrd01pR3FQaXVySEtKeVhxam85bkFhZk9DVGl4c05PaDk2UGJDTkEwWlJ1YnZHNUpDNER4RnRTbGFqOGdSemJ6eVZTVmY30gHwAUFVX3lxTE1vcWoxTVpRd1VsRTFxMlFWQUt5Y0JZSnVjYi1TRzhfZkhQc2hwUkExbTJSeXU3R19TNHdyMkt6eVA4Ty1RWGF4QWFlaTU0eERKYk13MTlsamRWWWtvclByLVA3TDNBeXdtMXpuSFFDUUtFVGVydTVOV1FsSXVBZy1zUzVHUWlnVnlROVdvMVl2bFFQNHc5R2plUUdib3lTQ3BLQ3ZoVWJXdnNxNWNXOFRUYWRWTjJMZFZDLVRtZTB6MjFYRThLNEpvc0hSZW5NYVJhSVRmSmR6Uk5Fckx1T1hKWTVhQkVrTDNndi1MQng2bg?oc=5"
+      "id": "news-2026-12-08-325bc1514f",
+      "titulo": "«Operación sacrificio»: Califican de show mediático la salida de Poduje del Minvu en medio del escándalo Rabat",
+      "bajada": "El Ciudadano \"El sacrificio del salvador\": Cómo la salida de Poduje tapó el escándalo Rabat y desató un show mediático El escándalo que quedó en segundo plano El caso del ministro de Justicia y Derechos Humanos, Fernando Rabat, estalló por la aplicación de rebajas de condenas a reclusos, incluyendo delincuentes sexuales contra menores y criminales de lesa […] La entrada «Operación sacrificio»: Califican de show mediá",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-08",
+      "publicadoEn": "2026-12-08T13:36:34.000Z",
+      "url": "https://www.elciudadano.com/actualidad/operacion-sacrificio-califican-de-show-mediatico-la-salida-de-poduje-del-minvu-en-medio-del-escandalo-rabat/12/08/"
     },
     "dicho": {
       "id": "dicho-indulto-abusadores",
@@ -36,11 +36,12 @@
     "scoreContradiccion": 96,
     "tipoChoque": "Inversión de postura",
     "evidenciasLexicas": [
+      "rabat",
       "rebaja",
-      "pena",
-      "pederasta"
+      "condena",
+      "justicia"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rabat, rebaja, condena, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
     "generadoEn": "2026-12-08",
     "metodoAnalisis": "motor-determinista"
   },
