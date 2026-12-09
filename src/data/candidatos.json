@@ -229,6 +229,51 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
+    "id": "news-2026-10-24-b7a0d1d8d3__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-24-b7a0d1d8d3",
+      "titulo": "Escándalo en Chile: El gobierno de Kast otorgó rebajas de penas a 56 condenados por abusos sexuales a menores y a dos represores de la dictadura",
+      "bajada": "Escándalo en Chile: El gobierno de Kast otorgó rebajas de penas a 56 condenados por abusos sexuales a menores y a dos represores de la dictadura Gente de Salta",
+      "medio": "Gente de Salta",
+      "fecha": "2026-10-24",
+      "publicadoEn": "2026-10-24T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc0xHUDl2QTJfWWFjVUc1RnFDQ3lPbjAtTGhHWEk3a3g0UjVNenBZUjZ1WWlFVWR4SGJfNUdyamFhenYyY015dXNJYWVWYjJfaFRjbk40cnJPRzdPRVVCRGtiaXU4X0hiVE5tNFNzX2ZPeFhYbTQzMkNCaVpHUGhmVnM2S1Fodk5hZkxFMXhXUTBseHROQXQwZjlxRDdYZkdUWlZzSW5ST0Jtbkx5b210STIyNXJCUG1SMzNxRW1hM0t4aFdSazhFekw3V18waS1kQ0R4OEZEaDZfMnNBOEJ4d0h0VHFVWEg0X2Fz0gHwAUFVX3lxTE43Z2RBNFJhV2hNY28tVmVXMjd1UmRiQ0xsd2FGVTRLdGFrUnc4dV9Cdm1QNjJhalYxU1FQbFZqVXFvenA1WFZHaGZsX2VGQVhBc1lyc2FQb2FkeEZrVEc2bzFhdHFIM3JCWExZZHAxRWdNeERqRUFKMldjVUNiLXFGYlNYVk9mdWNsVEZPLVgyaUZLamlkRm05QjladlI5empWWHZqcE5XeFdtMURKTEVBRXh3a0hhUEw2U3phRFlwV2hkVzlVWVgwTy14NHR4ZF8yeG1TRVdMWGUzRTZoVF9zdlpkbFM4ajhmWEQtc1FpUQ?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena",
+      "pena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-09",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-12-01-5acfa55d62__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-12-01-5acfa55d62",
@@ -486,51 +531,6 @@
       "gracia"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (pension, gracia). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, confirma) frente a la postura original de \"condena\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-09",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-16-7ee4da9c7d__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-11-16-7ee4da9c7d",
-      "titulo": "Lunes 16 de noviembre: El Presidente José Antonio Kast llamó a los empresarios de Vietnam a invertir en Chile",
-      "bajada": "Lunes 16 de noviembre: El Presidente José Antonio Kast llamó a los empresarios de Vietnam a invertir en Chile Tele13 Radio",
-      "medio": "Tele13 Radio",
-      "fecha": "2026-11-16",
-      "publicadoEn": "2026-11-16T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkIxb1RCeTlzQThTUG14VEhKcWpaNHB1TllYYTlRRExKbjVFaWpHZmNJdnlSU2d1Z0xhMGR4cG9hQ3lLOGdWT0gyZGFoNV9oWFd6RWxqRkhLZlRhQnVXR0NMLVhRcDhXN2tqcngwTTIxSW9OVkNVYjZ6TTlhaXBob0MyQ09JejE3VmVmdVlBMF9RQTFNcENVR0lDLXVfUEIxYjhDaFZlcHZVdkpEOW9SOFpmanJsY1FzUTA5V1h3ejdPSEdkS29jZldhbXJaUkE1VU5kNjln?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 72,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "vietnam",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (vietnam, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
     "generadoEn": "2026-12-09",
     "metodoAnalisis": "motor-determinista"
   }
