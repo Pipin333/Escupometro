@@ -450,47 +450,6 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-03-fe204ae4d8__yt-fUfJmxVgttA-t1336",
-    "noticia": {
-      "id": "news-2026-12-03-fe204ae4d8",
-      "titulo": "Kast confirma revocación de pensiones de gracia: \"Quienes sufrieron lesiones graves y permanentes mantienen los beneficios\"",
-      "bajada": "Kast confirma revocación de pensiones de gracia: \"Quienes sufrieron lesiones graves y permanentes mantienen los beneficios\" Universidad de Chile",
-      "medio": "Universidad de Chile",
-      "fecha": "2026-12-03",
-      "publicadoEn": "2026-12-03T12:30:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeS1Xcko3a1ZCbzdSMDRsQWpNSUwzSXhnaFdhMWlDS2lkSzNUalpseTdyRW1TOWEwY1VCVzh1SzZmN1E1bTdENFFYeWxZX05zZnpUTVpNZ1NOMFg4UURrQ24wYVM1U1Y3SGZ6dlBvTUYwS241ejZHZVd3WEtxSXpyWU94OFMyWXZJaXZSV3Vwb3lYQ1dEQmNiWkc4aEdiUW1ISVNqaGNFai0ycF9QaUR2X1NYUDRZRzlpSXVjcWVyeXhwMGpoYVktSjV4ZVN4eVFNZ0FGQzZmdVdsU0JHREFiX0ZvV2JxVVJZdmlRQw?oc=5"
-    },
-    "dicho": {
-      "id": "yt-fUfJmxVgttA-t1336",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
-      "tipoMedio": "debate",
-      "cita": "Senado de la República y el diputado Mesa habló sobre eso, de que alguien quiera extraer una frase de ahí y decir, \"Este señor va a liberar a pedófilo, a esto, lo otro.\" Los únicos que le han dado pensión de gracia a pedófilos son ellos. En ese en esas pensiones de gracias masivas que dieron para los",
-      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1336",
-      "categoria": "constitucion",
-      "postura": "condena",
-      "conceptosClave": [
-        "republica",
-        "senado",
-        "pedofilo",
-        "pension",
-        "gracia",
-        "diputado",
-        "alguien",
-        "extraer"
-      ]
-    },
-    "scoreContradiccion": 72,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "pension",
-      "gracia"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (pension, gracia). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, confirma) frente a la postura original de \"condena\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-11",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-11-16-7ee4da9c7d__dicho-giras-extranjero",
     "noticia": {
       "id": "news-2026-11-16-7ee4da9c7d",
@@ -532,6 +491,51 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (vietnam, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-11",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-19-263378a96d__dicho-desempleo-crecimiento",
+    "noticia": {
+      "id": "news-2026-11-19-263378a96d",
+      "titulo": "🇨🇱 José Antonio Kast llegó al poder prometiendo reactivar la economía de Chile. Pero ocho meses después, el país enfrenta una recesión, un desempleo del 9,6% y una fuerte caída de la minería. ¿Qué pasó? Te contamos en este video. https://bbc.in/4zAThk2",
+      "bajada": "🇨🇱 José Antonio Kast llegó al poder prometiendo reactivar la economía de Chile. Pero ocho meses después, el país enfrenta una recesión, un desempleo del 9,6% y una fuerte caída de la minería. ¿Qué pasó? Te contamos en este video. https://bbc.in/4zAThk2 Facebook",
+      "medio": "Facebook",
+      "fecha": "2026-11-19",
+      "publicadoEn": "2026-11-19T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWtPRGtZYldHWEVMSW5hLXlYRmg0akdEQXdYcDJvT3c5MVhHdm9BbUF1RHNlRXY2aUNVQkh3MVFuTktWRUQ0WEF1aWNDQTZWYUVReUF1cjJhemI0ZXRLU1lUOFY5UlZtS0s2LXpNM1FwVXVFa2xCZE1nVFZqaEwxbDg3WG9UWkZzNmdsYUdwMDV6QXdBWXN4LTR2RW9XM19tZU1zejVVaW5VcmpFR1QwSWNqeWQ2VGctOUFQTzBiTDNtb20xMnAxVHF4YWhSbWFrcWhvZ1NnalJQdmFjU094eFNZQ2s5VUxRR1hndVpB?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
+      "conceptosClave": [
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
+      ]
+    },
+    "scoreContradiccion": 66,
+    "tipoChoque": "Promesa incumplida",
+    "evidenciasLexicas": [
+      "desempleo",
+      "empleo",
+      "economia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
     "generadoEn": "2026-12-11",
     "metodoAnalisis": "motor-determinista"
   }
