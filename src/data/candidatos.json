@@ -43,7 +43,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -89,7 +89,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -135,7 +135,7 @@
       "rabat"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -180,7 +180,7 @@
       "abusador"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -225,7 +225,7 @@
       "pena"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -269,7 +269,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -313,7 +313,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -357,7 +357,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -401,7 +401,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -446,7 +446,51 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (vietnam, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-12-b54548e543__dicho-desempleo-crecimiento",
+    "noticia": {
+      "id": "news-2026-12-12-b54548e543",
+      "titulo": "Matthei arremete contra el Presidente Kast y el rol de Quiroz: 'No sabe de economía y por eso puso toda su confianza en él'",
+      "bajada": "Matthei arremete contra el Presidente Kast y el rol de Quiroz: 'No sabe de economía y por eso puso toda su confianza en él' Meganoticias",
+      "medio": "Meganoticias",
+      "fecha": "2026-12-12",
+      "publicadoEn": "2026-12-12T23:58:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQTZtMmF4bXRpcm51Y2FSUUx2UnhYT0swZ2hWdE1oSGY4Z2FDa1o5R0d0eERXYjV2ZUNDckZaRFRQUmh1WTJqRXNnak1Hal84a3pyaml2UUVCZUxOMjNBdEhYRXJyUmxrRExjd1ZfQ1IybE15aFppNFFJcnVITV9JSUpmSUU4N3NjTGRqYkUwRkRpdUdLYUUwc3ctS0hhazg2eC1uSkN2bGd0aFRhUkhnVHc1dFpySVlVaTh4QkdGcXBRa2d6alNaOWwzTWFZclNkTTFhaU9hYVB4dTdveUQ2eVQyTUPSAeoBQVVfeXFMT29GbjJWMFh6Z2FUMjdOYnJTamlad0RRV1hrLVA5MXUwTlpZTVRIZXBOa0R0b090eWJxQldoTFFwdG5WLXR5V3FTLUxPVFNtdEZoMk5PZVFHSWQ1REppSVlCdEdPNndmRWV5VTMyMHE1by1Uc1FMVjd0eW03cnJjczRJWDItNkM1QWd5Q2R5WkJ4RjBTR3VmQU9PZ3loeW1LUmVRMjhvdGpHVkQwVGdPOXNWQ1FGRW5KY05RM3NHTTNnSXd3al9BeC11dmRLamt4ZWY3OXJlSERqNTFOaUYxOEtJTDMtMzhlRkR3?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
+      "conceptosClave": [
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
+      ]
+    },
+    "scoreContradiccion": 66,
+    "tipoChoque": "Promesa incumplida",
+    "evidenciasLexicas": [
+      "economia",
+      "quiroz"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, quiroz). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -491,52 +535,7 @@
       "economia"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-12",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-11-b0ae2fa27c__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-12-11-b0ae2fa27c",
-      "titulo": "El presidente de Chile José Antonio Kast celebró Janucá en La Moneda",
-      "bajada": "El presidente de Chile José Antonio Kast celebró Janucá en La Moneda JNS",
-      "medio": "JNS",
-      "fecha": "2026-12-11",
-      "publicadoEn": "2026-12-11T15:33:20.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckUwRGNCbVNOQWJkVnFjYlMzSWl0amRfMzRxSjN2ZWlfNC1NMkJkYmFwZUVYVUFZX2taVzhjWXh2VTBzdWd4am1TSWpHb1haS1Q5WWJvZV9qZXF6TVlNRk9jalBGQ1pLNmVqTGJOZTRsX0ZlLW90dFZTa3lJR3p0d2xINzVsejBzaEtWdzRhTndaMkpVSkZELUNtbXVCN3dPTkNQcUl5SnczXzJhMmFVd0swR1V1M1Y2Q1Jn?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 48,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "moneda",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
-    "generadoEn": "2026-12-12",
+    "generadoEn": "2026-12-13",
     "metodoAnalisis": "motor-determinista"
   }
 ]
