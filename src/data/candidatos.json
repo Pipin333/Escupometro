@@ -43,7 +43,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -89,7 +89,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -135,7 +135,54 @@
       "rabat"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-14-0dd655a994__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-12-14-0dd655a994",
+      "titulo": "«Quedan muchas preguntas sin respuesta sobre el rol del ministro Rabat»: Cámara aprueba creación de Comisión Investigadora por rebajas de pena a delincuentes",
+      "bajada": "El Ciudadano Por 80 votos a favor, 42 en contra y 9 abstenciones, la Cámara de Diputados aprobó la creación de una Comisión Investigadora sobre las miles de rebajas de pena a delincuentes, incluyendo violadores y criminales de lesa humanidad, cursadas por el ministro de Justicia del Presidente Kast, Fernando Rabat. Tras la votación, la diputada del […] La entrada «Quedan muchas preguntas sin respuesta sobre el rol de",
+      "medio": "El Ciudadano",
+      "fecha": "2026-12-14",
+      "publicadoEn": "2026-12-14T21:43:55.000Z",
+      "url": "https://www.elciudadano.com/chile/quedan-muchas-preguntas-sin-respuesta-sobre-el-rol-del-ministro-rabat-camara-aprueba-creacion-de-comision-investigadora-por-rebajas-de-pena-a-delincuentes/12/14/"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "violador",
+      "justicia",
+      "rabat"
+    ],
+    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, pena, violador, justicia, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -180,7 +227,7 @@
       "abusador"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -225,7 +272,7 @@
       "pena"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -269,7 +316,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -313,7 +360,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -357,7 +404,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -401,52 +448,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-14",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-16-7ee4da9c7d__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-11-16-7ee4da9c7d",
-      "titulo": "Lunes 16 de noviembre: El Presidente José Antonio Kast llamó a los empresarios de Vietnam a invertir en Chile",
-      "bajada": "Lunes 16 de noviembre: El Presidente José Antonio Kast llamó a los empresarios de Vietnam a invertir en Chile Tele13 Radio",
-      "medio": "Tele13 Radio",
-      "fecha": "2026-11-16",
-      "publicadoEn": "2026-11-16T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkIxb1RCeTlzQThTUG14VEhKcWpaNHB1TllYYTlRRExKbjVFaWpHZmNJdnlSU2d1Z0xhMGR4cG9hQ3lLOGdWT0gyZGFoNV9oWFd6RWxqRkhLZlRhQnVXR0NMLVhRcDhXN2tqcngwTTIxSW9OVkNVYjZ6TTlhaXBob0MyQ09JejE3VmVmdVlBMF9RQTFNcENVR0lDLXVfUEIxYjhDaFZlcHZVdkpEOW9SOFpmanJsY1FzUTA5V1h3ejdPSEdkS29jZldhbXJaUkE1VU5kNjln?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 72,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "vietnam",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (vietnam, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -490,7 +492,7 @@
       "quiroz"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, quiroz). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -535,7 +537,7 @@
       "economia"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-14",
+    "generadoEn": "2026-12-15",
     "metodoAnalisis": "motor-determinista"
   }
 ]
