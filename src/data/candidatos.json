@@ -43,7 +43,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -89,7 +89,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -135,99 +135,7 @@
       "rabat"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-14-0dd655a994__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-12-14-0dd655a994",
-      "titulo": "«Quedan muchas preguntas sin respuesta sobre el rol del ministro Rabat»: Cámara aprueba creación de Comisión Investigadora por rebajas de pena a delincuentes",
-      "bajada": "El Ciudadano Por 80 votos a favor, 42 en contra y 9 abstenciones, la Cámara de Diputados aprobó la creación de una Comisión Investigadora sobre las miles de rebajas de pena a delincuentes, incluyendo violadores y criminales de lesa humanidad, cursadas por el ministro de Justicia del Presidente Kast, Fernando Rabat. Tras la votación, la diputada del […] La entrada «Quedan muchas preguntas sin respuesta sobre el rol de",
-      "medio": "El Ciudadano",
-      "fecha": "2026-12-14",
-      "publicadoEn": "2026-12-14T21:43:55.000Z",
-      "url": "https://www.elciudadano.com/chile/quedan-muchas-preguntas-sin-respuesta-sobre-el-rol-del-ministro-rabat-camara-aprueba-creacion-de-comision-investigadora-por-rebajas-de-pena-a-delincuentes/12/14/"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "violador",
-      "justicia",
-      "rabat"
-    ],
-    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, pena, violador, justicia, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-03-cccad19203__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-03-cccad19203",
-      "titulo": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores",
-      "bajada": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores Página|12",
-      "medio": "Página|12",
-      "fecha": "2026-11-03",
-      "publicadoEn": "2026-11-03T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHdERjkyRGFRRDNFOURRUzhzTlNxR2JSNGV4U3BQS2JGTy1nY2xsY3Q0T3FyNUVjMFJyVmpOXzIxYUlIbEdhbGFJOUNzNEpUbTB6cjViTDNCYkZWSHFSSXBRYnh4QWFtbnN5Z214dW5uS3BPVEJITGNaX3ZRbVJKa2F1WFRuUXpPRXBURHI4MjlNVXFFa1E5M0F0SjNiSVhjRGt5Um5PQlNjUkQyX2dKZTZYTGtITWpiYTJ2dndBWENfQjByOTR0eHZDYWVvbkUzMG40?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "abusador"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -272,7 +180,7 @@
       "pena"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -316,7 +224,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -360,7 +268,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -404,7 +312,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -448,51 +356,53 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-12-b54548e543__dicho-desempleo-crecimiento",
+    "id": "news-2026-11-13-7395f5c3dd__dicho-giras-extranjero",
     "noticia": {
-      "id": "news-2026-12-12-b54548e543",
-      "titulo": "Matthei arremete contra el Presidente Kast y el rol de Quiroz: 'No sabe de economía y por eso puso toda su confianza en él'",
-      "bajada": "Matthei arremete contra el Presidente Kast y el rol de Quiroz: 'No sabe de economía y por eso puso toda su confianza en él' Meganoticias",
-      "medio": "Meganoticias",
-      "fecha": "2026-12-12",
-      "publicadoEn": "2026-12-12T23:58:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQTZtMmF4bXRpcm51Y2FSUUx2UnhYT0swZ2hWdE1oSGY4Z2FDa1o5R0d0eERXYjV2ZUNDckZaRFRQUmh1WTJqRXNnak1Hal84a3pyaml2UUVCZUxOMjNBdEhYRXJyUmxrRExjd1ZfQ1IybE15aFppNFFJcnVITV9JSUpmSUU4N3NjTGRqYkUwRkRpdUdLYUUwc3ctS0hhazg2eC1uSkN2bGd0aFRhUkhnVHc1dFpySVlVaTh4QkdGcXBRa2d6alNaOWwzTWFZclNkTTFhaU9hYVB4dTdveUQ2eVQyTUPSAeoBQVVfeXFMT29GbjJWMFh6Z2FUMjdOYnJTamlad0RRV1hrLVA5MXUwTlpZTVRIZXBOa0R0b090eWJxQldoTFFwdG5WLXR5V3FTLUxPVFNtdEZoMk5PZVFHSWQ1REppSVlCdEdPNndmRWV5VTMyMHE1by1Uc1FMVjd0eW03cnJjczRJWDItNkM1QWd5Q2R5WkJ4RjBTR3VmQU9PZ3loeW1LUmVRMjhvdGpHVkQwVGdPOXNWQ1FGRW5KY05RM3NHTTNnSXd3al9BeC11dmRLamt4ZWY3OXJlSERqNTFOaUYxOEtJTDMtMzhlRkR3?oc=5"
+      "id": "news-2026-11-13-7395f5c3dd",
+      "titulo": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast",
+      "bajada": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast ADN Radio",
+      "medio": "ADN Radio",
+      "fecha": "2026-11-13",
+      "publicadoEn": "2026-11-13T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNampUeHRLQmRkeVJKdDFURGgyLUQ1MlhIOFVaTU9aeGtQNE02aFUtQWV2YldMOXJyWExqQ09oQmY2NmphSFRabmtjQkVKMjAtNTB6ZWVQLWNHYVJ6OFlCLWl6VXZ0UzVuZ2NZYVJHWVJFM3daYmpoR0R2Zl9jMzBnXzVQeFAxTUdpUk42ZVQxLXhkbjdaRkIwUlpQbXg0LWFKTEgtSmIxTDJZaUVwZ3NyYjR3MHBFelFhXzkzVzN2dUFUaHlGT3dXUHR2RVZ2WG1haWtuX3FFY2FTb0130gHwAUFVX3lxTFBHZk8tNURxaWo0bk56WXo1UWE4SkZiTElHNjhqOG9nNmpmdGcwZkw3b3FwWXBuMTZmUEN2OXUwSTB3cDBkeFJ3Tzh6OUhTWlJVWkEyYmZQUU1fZ0dETTJnVDNYWFB5aG5ySExjYlF1WGx5Q1dHN2dxaFpLY1RMdGtQeDdCcUxtVW9fV1ZZcVpNMUc0ckZHdkJpMXE0SHdFUUF6RE1LWm43d2UyQ3hJMk1sMm11cXVrd1ludE9VWjktbTNaMU9lLVpJVVMweGpVd0tnRGF6c1JCNEpEejJqYjVycGRDdVg0d29BVFhrd19kbA?oc=5"
     },
     "dicho": {
-      "id": "dicho-desempleo-crecimiento",
-      "fecha": "2024-08-19",
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
       "rol": "Líder de la Oposición",
       "tipoMedio": "tweet",
       "usuarioTweet": "@joseantoniokast",
-      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
       "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "impuestos",
-      "postura": "promete",
+      "categoria": "gasto-publico",
+      "postura": "condena",
       "conceptosClave": [
-        "desempleo",
-        "empleo",
-        "cesantia",
-        "economia",
-        "crecimiento",
-        "ajuste",
-        "inversion",
-        "quiroz",
-        "reforma",
-        "jpmorgan"
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
       ]
     },
-    "scoreContradiccion": 66,
-    "tipoChoque": "Promesa incumplida",
+    "scoreContradiccion": 72,
+    "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "economia",
-      "quiroz"
+      "gira",
+      "china",
+      "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, quiroz). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-15",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, china, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -537,7 +447,95 @@
       "economia"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-15",
+    "generadoEn": "2026-12-16",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-20-e401a7ce3f__dicho-fundaciones-corrupcion",
+    "noticia": {
+      "id": "news-2026-11-20-e401a7ce3f",
+      "titulo": "Hasta $12 millones: los sueldos de los agregados de Kast en medio de polémica por nombramientos",
+      "bajada": "Hasta $12 millones: los sueldos de los agregados de Kast en medio de polémica por nombramientos BioBioChile",
+      "medio": "BioBioChile",
+      "fecha": "2026-11-20",
+      "publicadoEn": "2026-11-20T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTlQ3OF9wT2hKWWs3VUpBNVFST2ZLZ25Sbi1qRkhhS3o4WUtoY3hjOFViS0lVTjEwal9VYWk2STJaVWFEUWE3RXhITUtEeUNRX2xrZGVlS2t0UktpQUZMeENyRGxCc1IxZGlaVjk5M2RqSXNkbzQzUlFGSG11YzE4bzQ5d3JjRUJvMHVtSlBNcmo3bno5bmdLSmcwSm5oSFYzZ1J1YkR3SllscURXYjN3YU1HazlaUWJhNUJyTTUxWVdpTm5UYXRYNDkxUjdBR1lRMTFFVEVfUzZmZ3JpZXFpaEcybDNqRGwyTllSNTBpaUgzbTA?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-fundaciones-corrupcion",
+      "fecha": "2023-06-28",
+      "rol": "Líder Partido Republicano",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "El escándalo de las fundaciones es la punta del iceberg de la corrupción. No puede haber impunidad ni defensas corporativas. Caiga quien caiga, los que se robaron la plata de los chilenos deben terminar presos.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "fundaciones",
+        "convenios",
+        "fraude",
+        "fisco",
+        "desafuero",
+        "corrupcion",
+        "ojeda",
+        "trato directo",
+        "millones"
+      ]
+    },
+    "scoreContradiccion": 60,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "sueldo",
+      "millones"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (sueldo, millones). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2023-06-28.",
+    "generadoEn": "2026-12-16",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-15-18726c8a2e__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-12-15-18726c8a2e",
+      "titulo": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda",
+      "bajada": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda El Mostrador",
+      "medio": "El Mostrador",
+      "fecha": "2026-12-15",
+      "publicadoEn": "2026-12-15T20:19:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFlHS1lUQUoxa0tSTkVGTzZVb3o4d21rNHQtaC0tb0NtVUhFR3I3clVXNW5lX09McTUyV2NfYkptMVVzMXp3YlJsckRiaTJGcGJWV2VITXB5TlY5LWlMVUFMbXQzUV9FTnBpa1ltdXNWQ0V1RU50UW05WjdrcWtCZ2NGdVhTUHBLZDlDMkdzMUhxdFFaZTZId0M0ekZaRTduQWNTdE5KZUFxUXREbEdlcGdnckJDb3Vxd3pULS1zTVVFYlE5VFVEREpYTXMzMTFQNWc?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "moneda",
+      "presidente"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   }
 ]
