@@ -448,93 +448,84 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-13-7395f5c3dd__dicho-giras-extranjero",
+    "id": "news-2026-12-16-075944a05b__yt-8N9bbBuvDw8-t83",
     "noticia": {
-      "id": "news-2026-11-13-7395f5c3dd",
-      "titulo": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast",
-      "bajada": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast ADN Radio",
-      "medio": "ADN Radio",
-      "fecha": "2026-11-13",
-      "publicadoEn": "2026-11-13T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNampUeHRLQmRkeVJKdDFURGgyLUQ1MlhIOFVaTU9aeGtQNE02aFUtQWV2YldMOXJyWExqQ09oQmY2NmphSFRabmtjQkVKMjAtNTB6ZWVQLWNHYVJ6OFlCLWl6VXZ0UzVuZ2NZYVJHWVJFM3daYmpoR0R2Zl9jMzBnXzVQeFAxTUdpUk42ZVQxLXhkbjdaRkIwUlpQbXg0LWFKTEgtSmIxTDJZaUVwZ3NyYjR3MHBFelFhXzkzVzN2dUFUaHlGT3dXUHR2RVZ2WG1haWtuX3FFY2FTb0130gHwAUFVX3lxTFBHZk8tNURxaWo0bk56WXo1UWE4SkZiTElHNjhqOG9nNmpmdGcwZkw3b3FwWXBuMTZmUEN2OXUwSTB3cDBkeFJ3Tzh6OUhTWlJVWkEyYmZQUU1fZ0dETTJnVDNYWFB5aG5ySExjYlF1WGx5Q1dHN2dxaFpLY1RMdGtQeDdCcUxtVW9fV1ZZcVpNMUc0ckZHdkJpMXE0SHdFUUF6RE1LWm43d2UyQ3hJMk1sMm11cXVrd1ludE9VWjktbTNaMU9lLVpJVVMweGpVd0tnRGF6c1JCNEpEejJqYjVycGRDdVg0d29BVFhrd19kbA?oc=5"
+      "id": "news-2026-12-16-075944a05b",
+      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
+      "bajada": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo La Tercera",
+      "medio": "La Tercera",
+      "fecha": "2026-12-16",
+      "publicadoEn": "2026-12-16T16:37:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaWxNT2ZqTHpaeUlPYndQQjA3bjJCT25BQXVkUWN3cHQxZ1BQSkg4LVh5Tk5DVk15Nkh4c2ZMbC1vNElGRXVqVGlqdlFweERlTkdZdlFrXzNwRTZUSGFHS2tNRW5lSVB4V0Nia05VZWRmUlp6djlYSmhHZi0xX2wzV1BZX1JBaEZWYVN3THZ6RGxvdkQxTkoxdHRKaUU2T1F4YkNrbGJ6clJWSWxzT2JsOFhhdkx0S0d6V2I5S21wWkZNbGQzV1lfVlZpcXhhX3F4c1J0T0pyYVUwbzFuRklLcnA3dmZPNkVLeUNVWNIBjgJBVV95cUxPeEJLWlIwZXpsVTlZMTA1OFJJdXZkTzBFanlnT0JKa2NncldDV2N5aDJiT2x2LWg3UzB6SFJQV0xPUm8tNHZfOVBZQ0c3YnY4SEpydjJJZ28yakxONWtmRUtxSjNiWFZ5SHdmSUlya1dWY29Da01XakJWbU1NWjVHVmhTTF8zNVVHNW5HRzBiX0xfdl9OT2dfWUNMaWpLWjF5cWRBRk93bUVvdktVUVVySjZ4cXJZZGRjcXpoUVpOZXNHeGJ1a2J4eW5JYU5laGMxRFZWa053S19hMlFhdEFIZUhFNWZvQlhiQVlZTEtteFRMSU5PUXVCNmxrZkNRdWhZOVB4VGo2M053dVFHZWc?oc=5"
     },
     "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
+      "id": "yt-8N9bbBuvDw8-t83",
+      "fecha": "2026-05-31",
+      "rol": "Presidente en ejercicio (Meganoticias)",
+      "tipoMedio": "prensa",
+      "cita": "muchos años que no crecemos. juicio que la el deterioro económico es completo y el desempleo es completo responsabilidad del presidente Gabriel Boric o de su administración.",
+      "fuenteUrl": "https://youtu.be/8N9bbBuvDw8?t=83",
       "categoria": "gasto-publico",
       "postura": "condena",
       "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
+        "completo",
+        "responsabilidad",
+        "administracion",
+        "deterioro",
+        "economico",
+        "desempleo",
+        "crecemo",
+        "gabriel"
       ]
     },
-    "scoreContradiccion": 72,
+    "scoreContradiccion": 60,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "gira",
-      "china",
-      "presidente"
+      "economico",
+      "desempleo"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, china, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economico, desempleo). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2026-05-31.",
     "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-19-263378a96d__dicho-desempleo-crecimiento",
+    "id": "news-2026-12-16-4eed73dd69__yt-fUfJmxVgttA-t6682",
     "noticia": {
-      "id": "news-2026-11-19-263378a96d",
-      "titulo": "🇨🇱 José Antonio Kast llegó al poder prometiendo reactivar la economía de Chile. Pero ocho meses después, el país enfrenta una recesión, un desempleo del 9,6% y una fuerte caída de la minería. ¿Qué pasó? Te contamos en este video. https://bbc.in/4zAThk2",
-      "bajada": "🇨🇱 José Antonio Kast llegó al poder prometiendo reactivar la economía de Chile. Pero ocho meses después, el país enfrenta una recesión, un desempleo del 9,6% y una fuerte caída de la minería. ¿Qué pasó? Te contamos en este video. https://bbc.in/4zAThk2 Facebook",
-      "medio": "Facebook",
-      "fecha": "2026-11-19",
-      "publicadoEn": "2026-11-19T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWtPRGtZYldHWEVMSW5hLXlYRmg0akdEQXdYcDJvT3c5MVhHdm9BbUF1RHNlRXY2aUNVQkh3MVFuTktWRUQ0WEF1aWNDQTZWYUVReUF1cjJhemI0ZXRLU1lUOFY5UlZtS0s2LXpNM1FwVXVFa2xCZE1nVFZqaEwxbDg3WG9UWkZzNmdsYUdwMDV6QXdBWXN4LTR2RW9XM19tZU1zejVVaW5VcmpFR1QwSWNqeWQ2VGctOUFQTzBiTDNtb20xMnAxVHF4YWhSbWFrcWhvZ1NnalJQdmFjU094eFNZQ2s5VUxRR1hndVpB?oc=5"
+      "id": "news-2026-12-16-4eed73dd69",
+      "titulo": "\"Cuente con nosotros\": La incómoda actividad de Kast en Antofagasta con ministros que serían parte de un nuevo cambio de gabinete",
+      "bajada": "En medio de los ajustes que prepara el mandatario y que tendrían al titular del Trabajo, Tomás Rau, entre sus principales afectados, el Presidente encabezó una actividad en Antofagasta junto a parte de su equipo económico. Mientras Guillermo Rolando reconoció que los ministros están permanentemente bajo evaluación, Kast felicitó a Rau por la aprobación de la sala cuna universal y recibió de Daniel Mas un explícito \"c",
+      "medio": "The Clinic",
+      "fecha": "2026-12-16",
+      "publicadoEn": "2026-12-16T20:27:36.000Z",
+      "url": "https://www.theclinic.cl/2026/12/16/cuente-con-nosotros-la-incomoda-actividad-de-kast-en-antofagasta-con-ministros-que-serian-parte-de-un-nuevo-cambio-de-gabinete/"
     },
     "dicho": {
-      "id": "dicho-desempleo-crecimiento",
-      "fecha": "2024-08-19",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "impuestos",
+      "id": "yt-fUfJmxVgttA-t6682",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Salacuna universal en un buen proyecto, no uno parchado. Nosotros lo que nos comprometemos es que haya salacuna universal en un buen proyecto en los primeros 90 días de nuestro gobierno.",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=6682",
+      "categoria": "gasto-publico",
       "postura": "promete",
       "conceptosClave": [
-        "desempleo",
-        "empleo",
-        "cesantia",
-        "economia",
-        "crecimiento",
-        "ajuste",
-        "inversion",
-        "quiroz",
-        "reforma",
-        "jpmorgan"
+        "universal",
+        "salacuna",
+        "proyecto",
+        "buen",
+        "comprometemo",
+        "parchado",
+        "nosotro",
+        "primero"
       ]
     },
-    "scoreContradiccion": 66,
+    "scoreContradiccion": 52,
     "tipoChoque": "Promesa incumplida",
     "evidenciasLexicas": [
-      "desempleo",
-      "empleo",
-      "economia"
+      "universal",
+      "nosotro"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (universal, nosotro). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"promete\" emitida el 2025-12-10.",
     "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   }
