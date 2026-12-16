@@ -139,6 +139,94 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
+    "id": "news-2026-11-02-901f597b7c__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-02-901f597b7c",
+      "titulo": "Kast recibe la Medalla Internacional de la Comunidad de Madrid en medio de la polémica por rebajas de condenas",
+      "bajada": "Kast recibe la Medalla Internacional de la Comunidad de Madrid en medio de la polémica por rebajas de condenas El Periodista",
+      "medio": "El Periodista",
+      "fecha": "2026-11-02",
+      "publicadoEn": "2026-11-02T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjFDemhocThSOEtDTzdlWHI1dk9Bc1pNSndjc3dhWkIwOUJ4cHBZaGFUS29haU1BZUJXMm1rQU91d01ZQVJmbUs2Z0REM0tRNHVKS1ZoSHVMU3RJSnd0ZjBzalpZckcwY3Z4NlNYMXFzanFjSm1fSTlJT0xWZzM0bTZBSXB1ajVxdmI3bVROUE04SjcyYUo3RngzYi1jM1ZsbVhfRE5hVXJpcGxJdmlpYzFfVEM4eFFaaWhPYzZfVFg4OHVIOHo1aHB5aWEyZzVSMm8zbkJfbUpSaGVCZG03eg?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 90,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-16",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-01-1a1af7951f__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-01-1a1af7951f",
+      "titulo": "Presidente Kast sorprende con este viaje en medio de polémica por rebajas de condenas",
+      "bajada": "Presidente Kast sorprende con este viaje en medio de polémica por rebajas de condenas AS Chile",
+      "medio": "AS Chile",
+      "fecha": "2026-11-01",
+      "publicadoEn": "2026-11-01T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWV6SVd4M2dQaEdHVjJRTTVoVHNsMER5THNZeXhsTkZBSHoxZ1JoMk1RUVRqMXJLODhsRTVBQ1htenl1V3MwWWVBaFVwdFpOcGlheHJxd3Y3aHF6cUNwZXRseEoxRi0yM1lIcFBnYUFLSGJBYktBbkV3bFdUZmZGdmhHWnV1MmY4clgwdTJ2OEhPbEtHRV9xVFl5SUNfRjVOT3ZCQVMxdzZCMWQ1MWo4LUplN3ZadnJkemkwV0MxcUs4REdFcmZV0gHbAUFVX3lxTFBKdGRjM2VBUHlIQWlIUUQ2aXFmSkdSX1NxMloyWmdFMjR6MThNYUV5UXBPVWg0cDJoRk84UmFoMXczbkVZMy1vQnYxVEQySFRsajdtbmU1YnhfQVIwZ0VrNnJrYUJKZUQ0b1lDWjV2U1pqSzBzNFExbzlfdURQSlBJVmpiTjVkbjRjREo3YUdySWdpdVhMcGhWMWV6QVE3cG1sQkhhVmR0Z1Y4YmNOd0ttbG9UZ2xja0k0VEpERkUzRUpfcVpJcGhVQzJQa2RwdU4yYXVrLWFmS0RnOA?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 90,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-16",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-10-27-a1d6b4540a__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-10-27-a1d6b4540a",
@@ -447,94 +535,6 @@
       "economia"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, economia). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
-    "generadoEn": "2026-12-16",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-20-e401a7ce3f__dicho-fundaciones-corrupcion",
-    "noticia": {
-      "id": "news-2026-11-20-e401a7ce3f",
-      "titulo": "Hasta $12 millones: los sueldos de los agregados de Kast en medio de polémica por nombramientos",
-      "bajada": "Hasta $12 millones: los sueldos de los agregados de Kast en medio de polémica por nombramientos BioBioChile",
-      "medio": "BioBioChile",
-      "fecha": "2026-11-20",
-      "publicadoEn": "2026-11-20T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTlQ3OF9wT2hKWWs3VUpBNVFST2ZLZ25Sbi1qRkhhS3o4WUtoY3hjOFViS0lVTjEwal9VYWk2STJaVWFEUWE3RXhITUtEeUNRX2xrZGVlS2t0UktpQUZMeENyRGxCc1IxZGlaVjk5M2RqSXNkbzQzUlFGSG11YzE4bzQ5d3JjRUJvMHVtSlBNcmo3bno5bmdLSmcwSm5oSFYzZ1J1YkR3SllscURXYjN3YU1HazlaUWJhNUJyTTUxWVdpTm5UYXRYNDkxUjdBR1lRMTFFVEVfUzZmZ3JpZXFpaEcybDNqRGwyTllSNTBpaUgzbTA?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-fundaciones-corrupcion",
-      "fecha": "2023-06-28",
-      "rol": "Líder Partido Republicano",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "El escándalo de las fundaciones es la punta del iceberg de la corrupción. No puede haber impunidad ni defensas corporativas. Caiga quien caiga, los que se robaron la plata de los chilenos deben terminar presos.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "fundaciones",
-        "convenios",
-        "fraude",
-        "fisco",
-        "desafuero",
-        "corrupcion",
-        "ojeda",
-        "trato directo",
-        "millones"
-      ]
-    },
-    "scoreContradiccion": 60,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "sueldo",
-      "millones"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (sueldo, millones). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2023-06-28.",
-    "generadoEn": "2026-12-16",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-15-18726c8a2e__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-12-15-18726c8a2e",
-      "titulo": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda",
-      "bajada": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda El Mostrador",
-      "medio": "El Mostrador",
-      "fecha": "2026-12-15",
-      "publicadoEn": "2026-12-15T20:19:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFlHS1lUQUoxa0tSTkVGTzZVb3o4d21rNHQtaC0tb0NtVUhFR3I3clVXNW5lX09McTUyV2NfYkptMVVzMXp3YlJsckRiaTJGcGJWV2VITXB5TlY5LWlMVUFMbXQzUV9FTnBpa1ltdXNWQ0V1RU50UW05WjdrcWtCZ2NGdVhTUHBLZDlDMkdzMUhxdFFaZTZId0M0ekZaRTduQWNTdE5KZUFxUXREbEdlcGdnckJDb3Vxd3pULS1zTVVFYlE5VFVEREpYTXMzMTFQNWc?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 48,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "moneda",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
     "generadoEn": "2026-12-16",
     "metodoAnalisis": "motor-determinista"
   }
