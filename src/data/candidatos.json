@@ -1,5 +1,50 @@
 [
   {
+    "id": "news-2026-11-05-02c8ddd5c5__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-05-02c8ddd5c5",
+      "titulo": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas",
+      "bajada": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas La Razón",
+      "medio": "La Razón",
+      "fecha": "2026-11-05",
+      "publicadoEn": "2026-11-05T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0xWZUFmTFRlRHE2QUlENFZpZ3FPa2c3TzBiTi1RaU01cDhrdVdLZXdpdW1Rd2t1Z1VwdHJFRXI0ZHBpT1ozTTV1RWlrd2dfUG93ZUNKelRYVjVXNnl6UGtHQ2d2SjFGTkx2NmlBVWhYU0dVdUVTZ1BQUS1majJ3Y3p3cENYSFUtOEh4cWJjNGNpa3d3WUxrd01pR3FQaXVySEtKeVhxam85bkFhZk9DVGl4c05PaDk2UGJDTkEwWlJ1YnZHNUpDNER4RnRTbGFqOGdSemJ6eVZTVmY30gHwAUFVX3lxTE1vcWoxTVpRd1VsRTFxMlFWQUt5Y0JZSnVjYi1TRzhfZkhQc2hwUkExbTJSeXU3R19TNHdyMkt6eVA4Ty1RWGF4QWFlaTU0eERKYk13MTlsamRWWWtvclByLVA3TDNBeXdtMXpuSFFDUUtFVGVydTVOV1FsSXVBZy1zUzVHUWlnVnlROVdvMVl2bFFQNHc5R2plUUdib3lTQ3BLQ3ZoVWJXdnNxNWNXOFRUYWRWTjJMZFZDLVRtZTB6MjFYRThLNEpvc0hSZW5NYVJhSVRmSmR6Uk5Fckx1T1hKWTVhQkVrTDNndi1MQng2bg?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 96,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "pederasta"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-17",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-11-01-3bec9b2f37__dicho-giras-extranjero",
     "noticia": {
       "id": "news-2026-11-01-3bec9b2f37",
@@ -489,52 +534,6 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-17",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-13-7395f5c3dd__dicho-giras-extranjero",
-    "noticia": {
-      "id": "news-2026-11-13-7395f5c3dd",
-      "titulo": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast",
-      "bajada": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast ADN Radio",
-      "medio": "ADN Radio",
-      "fecha": "2026-11-13",
-      "publicadoEn": "2026-11-13T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNampUeHRLQmRkeVJKdDFURGgyLUQ1MlhIOFVaTU9aeGtQNE02aFUtQWV2YldMOXJyWExqQ09oQmY2NmphSFRabmtjQkVKMjAtNTB6ZWVQLWNHYVJ6OFlCLWl6VXZ0UzVuZ2NZYVJHWVJFM3daYmpoR0R2Zl9jMzBnXzVQeFAxTUdpUk42ZVQxLXhkbjdaRkIwUlpQbXg0LWFKTEgtSmIxTDJZaUVwZ3NyYjR3MHBFelFhXzkzVzN2dUFUaHlGT3dXUHR2RVZ2WG1haWtuX3FFY2FTb0130gHwAUFVX3lxTFBHZk8tNURxaWo0bk56WXo1UWE4SkZiTElHNjhqOG9nNmpmdGcwZkw3b3FwWXBuMTZmUEN2OXUwSTB3cDBkeFJ3Tzh6OUhTWlJVWkEyYmZQUU1fZ0dETTJnVDNYWFB5aG5ySExjYlF1WGx5Q1dHN2dxaFpLY1RMdGtQeDdCcUxtVW9fV1ZZcVpNMUc0ckZHdkJpMXE0SHdFUUF6RE1LWm43d2UyQ3hJMk1sMm11cXVrd1ludE9VWjktbTNaMU9lLVpJVVMweGpVd0tnRGF6c1JCNEpEejJqYjVycGRDdVg0d29BVFhrd19kbA?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-giras-extranjero",
-      "fecha": "2023-07-18",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "gasto-publico",
-      "postura": "condena",
-      "conceptosClave": [
-        "gira",
-        "viaje",
-        "europa",
-        "asia",
-        "china",
-        "vietnam",
-        "extranjero",
-        "crisis",
-        "moneda",
-        "presidente",
-        "paro"
-      ]
-    },
-    "scoreContradiccion": 72,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "gira",
-      "china",
-      "presidente"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, china, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
     "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   }
