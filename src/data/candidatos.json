@@ -1,5 +1,50 @@
 [
   {
+    "id": "news-2026-11-05-02c8ddd5c5__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-11-05-02c8ddd5c5",
+      "titulo": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas",
+      "bajada": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas La Razón",
+      "medio": "La Razón",
+      "fecha": "2026-11-05",
+      "publicadoEn": "2026-11-05T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0xWZUFmTFRlRHE2QUlENFZpZ3FPa2c3TzBiTi1RaU01cDhrdVdLZXdpdW1Rd2t1Z1VwdHJFRXI0ZHBpT1ozTTV1RWlrd2dfUG93ZUNKelRYVjVXNnl6UGtHQ2d2SjFGTkx2NmlBVWhYU0dVdUVTZ1BQUS1majJ3Y3p3cENYSFUtOEh4cWJjNGNpa3d3WUxrd01pR3FQaXVySEtKeVhxam85bkFhZk9DVGl4c05PaDk2UGJDTkEwWlJ1YnZHNUpDNER4RnRTbGFqOGdSemJ6eVZTVmY30gHwAUFVX3lxTE1vcWoxTVpRd1VsRTFxMlFWQUt5Y0JZSnVjYi1TRzhfZkhQc2hwUkExbTJSeXU3R19TNHdyMkt6eVA4Ty1RWGF4QWFlaTU0eERKYk13MTlsamRWWWtvclByLVA3TDNBeXdtMXpuSFFDUUtFVGVydTVOV1FsSXVBZy1zUzVHUWlnVnlROVdvMVl2bFFQNHc5R2plUUdib3lTQ3BLQ3ZoVWJXdnNxNWNXOFRUYWRWTjJMZFZDLVRtZTB6MjFYRThLNEpvc0hSZW5NYVJhSVRmSmR6Uk5Fckx1T1hKWTVhQkVrTDNndi1MQng2bg?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 96,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "pederasta"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-17",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-11-01-3bec9b2f37__dicho-giras-extranjero",
     "noticia": {
       "id": "news-2026-11-01-3bec9b2f37",
@@ -43,7 +88,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -89,7 +134,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -135,7 +180,7 @@
       "rabat"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -179,7 +224,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -223,7 +268,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -268,7 +313,7 @@
       "pena"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -312,7 +357,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -356,7 +401,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -400,7 +445,7 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -444,89 +489,53 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-16-075944a05b__yt-8N9bbBuvDw8-t83",
+    "id": "news-2026-11-13-7395f5c3dd__dicho-giras-extranjero",
     "noticia": {
-      "id": "news-2026-12-16-075944a05b",
-      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
-      "bajada": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo La Tercera",
-      "medio": "La Tercera",
-      "fecha": "2026-12-16",
-      "publicadoEn": "2026-12-16T16:37:35.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaWxNT2ZqTHpaeUlPYndQQjA3bjJCT25BQXVkUWN3cHQxZ1BQSkg4LVh5Tk5DVk15Nkh4c2ZMbC1vNElGRXVqVGlqdlFweERlTkdZdlFrXzNwRTZUSGFHS2tNRW5lSVB4V0Nia05VZWRmUlp6djlYSmhHZi0xX2wzV1BZX1JBaEZWYVN3THZ6RGxvdkQxTkoxdHRKaUU2T1F4YkNrbGJ6clJWSWxzT2JsOFhhdkx0S0d6V2I5S21wWkZNbGQzV1lfVlZpcXhhX3F4c1J0T0pyYVUwbzFuRklLcnA3dmZPNkVLeUNVWNIBjgJBVV95cUxPeEJLWlIwZXpsVTlZMTA1OFJJdXZkTzBFanlnT0JKa2NncldDV2N5aDJiT2x2LWg3UzB6SFJQV0xPUm8tNHZfOVBZQ0c3YnY4SEpydjJJZ28yakxONWtmRUtxSjNiWFZ5SHdmSUlya1dWY29Da01XakJWbU1NWjVHVmhTTF8zNVVHNW5HRzBiX0xfdl9OT2dfWUNMaWpLWjF5cWRBRk93bUVvdktVUVVySjZ4cXJZZGRjcXpoUVpOZXNHeGJ1a2J4eW5JYU5laGMxRFZWa053S19hMlFhdEFIZUhFNWZvQlhiQVlZTEtteFRMSU5PUXVCNmxrZkNRdWhZOVB4VGo2M053dVFHZWc?oc=5"
+      "id": "news-2026-11-13-7395f5c3dd",
+      "titulo": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast",
+      "bajada": "\"Una falta de respeto\": China arremete contra Chile por alianza con Bélgica y tensiona gira del Presidente Kast ADN Radio",
+      "medio": "ADN Radio",
+      "fecha": "2026-11-13",
+      "publicadoEn": "2026-11-13T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNampUeHRLQmRkeVJKdDFURGgyLUQ1MlhIOFVaTU9aeGtQNE02aFUtQWV2YldMOXJyWExqQ09oQmY2NmphSFRabmtjQkVKMjAtNTB6ZWVQLWNHYVJ6OFlCLWl6VXZ0UzVuZ2NZYVJHWVJFM3daYmpoR0R2Zl9jMzBnXzVQeFAxTUdpUk42ZVQxLXhkbjdaRkIwUlpQbXg0LWFKTEgtSmIxTDJZaUVwZ3NyYjR3MHBFelFhXzkzVzN2dUFUaHlGT3dXUHR2RVZ2WG1haWtuX3FFY2FTb0130gHwAUFVX3lxTFBHZk8tNURxaWo0bk56WXo1UWE4SkZiTElHNjhqOG9nNmpmdGcwZkw3b3FwWXBuMTZmUEN2OXUwSTB3cDBkeFJ3Tzh6OUhTWlJVWkEyYmZQUU1fZ0dETTJnVDNYWFB5aG5ySExjYlF1WGx5Q1dHN2dxaFpLY1RMdGtQeDdCcUxtVW9fV1ZZcVpNMUc0ckZHdkJpMXE0SHdFUUF6RE1LWm43d2UyQ3hJMk1sMm11cXVrd1ludE9VWjktbTNaMU9lLVpJVVMweGpVd0tnRGF6c1JCNEpEejJqYjVycGRDdVg0d29BVFhrd19kbA?oc=5"
     },
     "dicho": {
-      "id": "yt-8N9bbBuvDw8-t83",
-      "fecha": "2026-05-31",
-      "rol": "Presidente en ejercicio (Meganoticias)",
-      "tipoMedio": "prensa",
-      "cita": "muchos años que no crecemos. juicio que la el deterioro económico es completo y el desempleo es completo responsabilidad del presidente Gabriel Boric o de su administración.",
-      "fuenteUrl": "https://youtu.be/8N9bbBuvDw8?t=83",
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
       "categoria": "gasto-publico",
       "postura": "condena",
       "conceptosClave": [
-        "completo",
-        "responsabilidad",
-        "administracion",
-        "deterioro",
-        "economico",
-        "desempleo",
-        "crecemo",
-        "gabriel"
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
       ]
     },
-    "scoreContradiccion": 60,
+    "scoreContradiccion": 72,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "economico",
-      "desempleo"
+      "gira",
+      "china",
+      "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economico, desempleo). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2026-05-31.",
-    "generadoEn": "2026-12-16",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-16-4eed73dd69__yt-fUfJmxVgttA-t6682",
-    "noticia": {
-      "id": "news-2026-12-16-4eed73dd69",
-      "titulo": "\"Cuente con nosotros\": La incómoda actividad de Kast en Antofagasta con ministros que serían parte de un nuevo cambio de gabinete",
-      "bajada": "En medio de los ajustes que prepara el mandatario y que tendrían al titular del Trabajo, Tomás Rau, entre sus principales afectados, el Presidente encabezó una actividad en Antofagasta junto a parte de su equipo económico. Mientras Guillermo Rolando reconoció que los ministros están permanentemente bajo evaluación, Kast felicitó a Rau por la aprobación de la sala cuna universal y recibió de Daniel Mas un explícito \"c",
-      "medio": "The Clinic",
-      "fecha": "2026-12-16",
-      "publicadoEn": "2026-12-16T20:27:36.000Z",
-      "url": "https://www.theclinic.cl/2026/12/16/cuente-con-nosotros-la-incomoda-actividad-de-kast-en-antofagasta-con-ministros-que-serian-parte-de-un-nuevo-cambio-de-gabinete/"
-    },
-    "dicho": {
-      "id": "yt-fUfJmxVgttA-t6682",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
-      "tipoMedio": "debate",
-      "cita": "Salacuna universal en un buen proyecto, no uno parchado. Nosotros lo que nos comprometemos es que haya salacuna universal en un buen proyecto en los primeros 90 días de nuestro gobierno.",
-      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=6682",
-      "categoria": "gasto-publico",
-      "postura": "promete",
-      "conceptosClave": [
-        "universal",
-        "salacuna",
-        "proyecto",
-        "buen",
-        "comprometemo",
-        "parchado",
-        "nosotro",
-        "primero"
-      ]
-    },
-    "scoreContradiccion": 52,
-    "tipoChoque": "Promesa incumplida",
-    "evidenciasLexicas": [
-      "universal",
-      "nosotro"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (universal, nosotro). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"promete\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-16",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, china, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-17",
     "metodoAnalisis": "motor-determinista"
   }
 ]
