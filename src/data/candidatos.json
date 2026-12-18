@@ -231,51 +231,6 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-17-6f9d61132c__dicho-desempleo-crecimiento",
-    "noticia": {
-      "id": "news-2026-12-17-6f9d61132c",
-      "titulo": "KAST SACA AL MINISTRO DEL TRABAJO EN MEDIO DE ALZA DEL DESEMPLEO Y MUEVE EL AJUSTE DE GABINETE PARA ESTE VIERNES",
-      "bajada": "KAST SACA AL MINISTRO DEL TRABAJO EN MEDIO DE ALZA DEL DESEMPLEO Y MUEVE EL AJUSTE DE GABINETE PARA ESTE VIERNES Vilas Radio",
-      "medio": "Vilas Radio",
-      "fecha": "2026-12-17",
-      "publicadoEn": "2026-12-17T13:23:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFk3LUlwQUg1ODg1a3d6WWE2Qzd3bWV2NVlrV2lxOG1kdldBMzFleEtkTmcwOGc5X3ZEdWs3dmMtRmM1Q3A0YmhzMmprWWZRQS1EckVCUjd6SDVFVHNSM1M4M2hFOU5sLTc0UU1wTmxLemxxaXBOWTlNaTlEVEJmaTJpd3pVemNveVFwa1RFTkZmVXFrZlhUVnRVRmZOZEFLZGJ0b0haYzhRb29sczVMZ2F0WjlBMnl5WUJ5Ql94Qzh6N3lkSkREeDRDR0c5QlNF?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-desempleo-crecimiento",
-      "fecha": "2024-08-19",
-      "rol": "Líder de la Oposición",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "impuestos",
-      "postura": "promete",
-      "conceptosClave": [
-        "desempleo",
-        "empleo",
-        "cesantia",
-        "economia",
-        "crecimiento",
-        "ajuste",
-        "inversion",
-        "quiroz",
-        "reforma",
-        "jpmorgan"
-      ]
-    },
-    "scoreContradiccion": 90,
-    "tipoChoque": "Promesa incumplida",
-    "evidenciasLexicas": [
-      "desempleo",
-      "empleo",
-      "ajuste"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, ajuste). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio, alza) frente a la postura original de \"promete\" emitida el 2024-08-19.",
-    "generadoEn": "2026-12-18",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-11-02-901f597b7c__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-11-02-901f597b7c",
@@ -508,6 +463,50 @@
       "fecha": "2026-11-09",
       "publicadoEn": "2026-11-09T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFpFWXFUTHl4YVBmM2RlVlFNTE9VaEhJa0RqenUxSFRPVTVuLS1BNWlyZks3a3R6S216bTV5S3BFaDVMT21NRWR5czRoNW5MZHZPaTVDVlZNZTd5bXV4MjZxNWZKTzBIVDdzZE04RnlwMEp2eU5FNmVBMUhMSTJTQTF6NjNyeXl5eGpPdDNxcjhHRmhJS0V6YURuMU5YS0ZsTDItS0NBcU52OWpJYVEwOFJOSWVYWHQ4Z085d3hXaVFHcGxHTHfSAcsBQVVfeXFMUGZxbnRBWHRPV3lyc21Yck9PT0M4Tkd4aEMzenBDWWdNSmN5S081ek5pREVldWZUOE9FblBGY2RUQlhTcEo1S0RPYXFlMFM4NjhyRFYtVDJycG54Q0FNdVB5NEk0RjRZUnF6WmQ0YmxmX1QycTdwRUppeW05a0ZUcG5tMEYyd3RJNzJXWFFqQ2EtQVpGcHQ5NnFIdFdvNHMzekFjRFpxejNWMTZoWVdENEZHcE1UcFZkTUdGcjg5NFgwU3NOWGVTUzJMVU0?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 78,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-18",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-28-889e97e672__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-28-889e97e672",
+      "titulo": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar",
+      "bajada": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar AS Chile",
+      "medio": "AS Chile",
+      "fecha": "2026-10-28",
+      "publicadoEn": "2026-10-28T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaFAzUUFwQ2ZlSXVJTkVQUE1ORUhuVEtKT1pkQk94c3VjWG5aamU1REhhUGRtNTI0ZWh1V1pqMmwwYmZ2S1AwYnktTzdpLWZnbTNFdDFlZWtVZlpheGhEeWw3cEpnVnR2aThuQlZnMTZNei0wME0wY1lpTm02WTVzRVdIXzNsVFFLdkNwV2ZNU3RZNUtZS21NckFfRm81Smk0aUs3TF9jTjRGWmIwLUJ1QTJmU1oyQTVJUFl3TGtmYWtkc2Y1bFdBeGNxTXpLcmtJdVpob2N0R3h0VjgxdUFjcnFwMjZWdW9vUHJwQtIBgAJBVV95cUxON1I1eVN4R2dub0lEWG14VmNxRkstQ0trRGNVb1VPR0pjVUFKYTNoMjdWR0F0Mm5PT0NUeE1maHkySDhkWS1heGhiVVczdjZVV3ZMbXc5bXFQYkQ2STJwVjQ2blJKQ3NBcnJMY3dFZzhEU2tZUERoTkhRZ1FEcVgyVkRsUXdKSWh5OU0yRldwTW1xLVdWSmRvR1ZiOFlvQjdHa09YNUlrLTBZdlprN2JwYnhjMncwSllGci0wMk54V3hEYXkwbmh1Q1hySUIzSTI3c0ljUUd3UGwwSDVfbmswUHd2ZVlYTzZoekc3SXZWdFlqVTM5TDJDMnREV0dqMmtx?oc=5"
     },
     "dicho": {
       "id": "dicho-indulto-abusadores",
