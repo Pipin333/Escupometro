@@ -1,106 +1,188 @@
 [
   {
-    "id": "news-2026-10-27-2145c313a3__dicho-indulto-abusadores",
+    "id": "news-2026-12-17-b34810d5a6__dicho-desempleo-crecimiento",
     "noticia": {
-      "id": "news-2026-10-27-2145c313a3",
-      "titulo": "BBC News Mundo. . 🇨🇱 Abusaron y violaron a niños, fueron condenados y ahora el Estado les redujo las penas por \"buena conducta\". El escándalo que ha sacudido a Chile comenzó con una publicación del medio digital Interferencia que reveló que, en los últimos meses, decenas de condenados por delitos sexuales contra menores recibieron rebajas de pena. Esto pese a que una reforma legal de 2022 buscaba impedir precisamente ese beneficio para abusadores de menores. Tras días de polémica, el presidente José Antonio Kast reconoció el error. \"El estado les falló\" dijo el presidente chileno. En este video @anamariaroura te explica más de este caso. #Chile #Justicia #AbusoInfantil #Kast #BBCMundo",
-      "bajada": "BBC News Mundo. . 🇨🇱 Abusaron y violaron a niños, fueron condenados y ahora el Estado les redujo las penas por \"buena conducta\". El escándalo que ha sacudido a Chile comenzó con una publicación del medio digital Interferencia que reveló que, en los últimos meses, decenas de condenados por delitos sexuales contra menores recibieron rebajas de pena. Esto pese a que una reforma legal de 2022 buscaba impedir precisamen",
-      "medio": "Facebook",
-      "fecha": "2026-10-27",
-      "publicadoEn": "2026-10-27T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNczFXNTYzaFFJQ29aMzVTRVVZSEIwSDNiTkFYYm5xUE1SSjZGTHZaUTJROTJISXhia2hONmtqdkhzTmdqZ2txNHA3QnktSEw0U3hZeEs5QlVSS0pGQm1xQm5WNVV2YXh0R2NKYXZkbUdxV19HMmtPUkFleDFyYjZRY0taZERGRWEtbU1nb09hbmJ5Z0FtdU1uWUh0YXZiY0VKRmtVNlJ3MnVKMDlGV21WMnF4STlSM0RldXI1NS1lMzRPb1FSNUI5Vk5PT2JVNUNxSXJScUJ1M0s3dWpZbGE5QlVR?oc=5"
+      "id": "news-2026-12-17-b34810d5a6",
+      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
+      "bajada": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete La Tercera",
+      "medio": "La Tercera",
+      "fecha": "2026-12-17",
+      "publicadoEn": "2026-12-17T00:11:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGcwMnJodWR1RVpxdmhCRTVCdWEzN0JmQ1lIMVdjTWlYMzItYS1rd2tFRXBWSXNsS3QwRlg2MVpELWk1T2VRTEx4Q3JDUHVhcHF4amUzZEVKaWlIUWZBS1pkUVJaeWtDNTN4dE1rUk1FbFJ3NmgzN1JtR1ZJS0FSd25jbW1WVjRvNDYxYU9fRldpYk04eEFUVzQ5NXJVOWV4MmpHTG9pTEwyTGludXgxLWlINzhvVk1YOTRTb3lOQmdDUW9PejRPM0RQdllkaDdvaDF0QTE0dEdhU1kzcElqRm9Qbk9wQzVpRnhN0gGMAkFVX3lxTE1JZ0UzU3RDNUVDQUw0Sm5Tekd4VlhyRzJ6S0hTckxLM2FEc0dnOEc4NkpXTHB5eTlUMG1KZGxNUHlsY3VDck82MEYzVW0xUEpVUEs3eGdLSE9Gekx5aDhYRTFCbzRNejB4QUNZbGs1ZDJfRGJzempZa2lwSEFCeW9ocm1pR3U3SThCcGhKZUh1VG9Vb1QwYk9HUk5CWlR3Q0VubFhZUU1fc0dNSks1RU9kVEFreVMtckFPNG02eWpTX2hJakM4RHd3UWhMUFV3M1VQbmd6UGoxQTB4YnE0eDlGNWJBOVYwSm5fUVVvQkFRTWRCMEpqMERxMW8ta044MFdxVm5FdU9WU1lDQzk?oc=5"
     },
     "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
       "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
       ]
     },
-    "scoreContradiccion": 99,
-    "tipoChoque": "Inversión de postura",
+    "scoreContradiccion": 66,
+    "tipoChoque": "Promesa incumplida",
     "evidenciasLexicas": [
-      "rebaja",
-      "condena",
-      "pena",
-      "abusador",
-      "justicia"
+      "desempleo",
+      "empleo",
+      "ajuste"
     ],
-    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, condena, pena, abusador, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (desempleo, empleo, ajuste). Relación directa con el compromiso histórico de 2024-08-19 (Líder de la Oposición).",
+    "generadoEn": "2026-12-20",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-05-02c8ddd5c5__dicho-indulto-abusadores",
+    "id": "news-2026-12-18-aa61242295__dicho-desempleo-crecimiento",
     "noticia": {
-      "id": "news-2026-11-05-02c8ddd5c5",
-      "titulo": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas",
-      "bajada": "Kast descarta una crisis de Gobierno pese al escándalo por las rebajas de penas a pederastas La Razón",
-      "medio": "La Razón",
-      "fecha": "2026-11-05",
-      "publicadoEn": "2026-11-05T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0xWZUFmTFRlRHE2QUlENFZpZ3FPa2c3TzBiTi1RaU01cDhrdVdLZXdpdW1Rd2t1Z1VwdHJFRXI0ZHBpT1ozTTV1RWlrd2dfUG93ZUNKelRYVjVXNnl6UGtHQ2d2SjFGTkx2NmlBVWhYU0dVdUVTZ1BQUS1majJ3Y3p3cENYSFUtOEh4cWJjNGNpa3d3WUxrd01pR3FQaXVySEtKeVhxam85bkFhZk9DVGl4c05PaDk2UGJDTkEwWlJ1YnZHNUpDNER4RnRTbGFqOGdSemJ6eVZTVmY30gHwAUFVX3lxTE1vcWoxTVpRd1VsRTFxMlFWQUt5Y0JZSnVjYi1TRzhfZkhQc2hwUkExbTJSeXU3R19TNHdyMkt6eVA4Ty1RWGF4QWFlaTU0eERKYk13MTlsamRWWWtvclByLVA3TDNBeXdtMXpuSFFDUUtFVGVydTVOV1FsSXVBZy1zUzVHUWlnVnlROVdvMVl2bFFQNHc5R2plUUdib3lTQ3BLQ3ZoVWJXdnNxNWNXOFRUYWRWTjJMZFZDLVRtZTB6MjFYRThLNEpvc0hSZW5NYVJhSVRmSmR6Uk5Fckx1T1hKWTVhQkVrTDNndi1MQng2bg?oc=5"
+      "id": "news-2026-12-18-aa61242295",
+      "titulo": "Kast cambió a su ministro de Trabajo en medio de cifras de desempleo récord en Chile",
+      "bajada": "Kast cambió a su ministro de Trabajo en medio de cifras de desempleo récord en Chile Los Andes",
+      "medio": "Los Andes",
+      "fecha": "2026-12-18",
+      "publicadoEn": "2026-12-18T13:19:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlBPQkJHR2R5dE1NdmxNN3NLNmVyRTRxNUlMdEZjWW9HbGdCN0JUUEtDbU53SUN4ZldBN3k0WUpEc0stQVNfQlBENWhQQVVPcDdMTmtWamMzUTdwSWY0S3o3ZTN5V2FaemhQSmctUWc4Q19wcFVYU2owU3J1YWtGRktDRmo3QjhtX0cwRXdPTk5ha1lod0RGVWhoNE1qSnZrZWZjVWJSRjhCN2ZTNG1N?oc=5"
     },
     "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
       "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
       ]
     },
-    "scoreContradiccion": 96,
-    "tipoChoque": "Inversión de postura",
+    "scoreContradiccion": 60,
+    "tipoChoque": "Promesa incumplida",
     "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "pederasta"
+      "desempleo",
+      "empleo"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desempleo, empleo). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"promete\" emitida el 2024-08-19.",
+    "generadoEn": "2026-12-20",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-01-3bec9b2f37__dicho-giras-extranjero",
+    "id": "news-2026-12-17-8925a149b6__dicho-desempleo-crecimiento",
     "noticia": {
-      "id": "news-2026-11-01-3bec9b2f37",
-      "titulo": "Se reunirá con el Papa León XIV: Presidente Kast inicia gira a Europa en medio de polémica por rebajas de penas",
-      "bajada": "Se reunirá con el Papa León XIV: Presidente Kast inicia gira a Europa en medio de polémica por rebajas de penas ADN Radio",
-      "medio": "ADN Radio",
-      "fecha": "2026-11-01",
-      "publicadoEn": "2026-11-01T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMjFZUUhWMkFJbE12aV93U3pOa3R2UkZHZGsxM3U5MER4T2dDcHE5LVQ4dzBEV3NQV2NKZFZ4VVdqS09MUEF3V0pRYmlxQ3A0cUQ3SFBxUjJiNnhBZ1RfdzRSSS1jeTlZdUVqcXU5NTd3UDRMQll3dzBJanFNeUUycVNMREJ2MG84MUVkOVVISElJY1lISzlsQUdWU2J3OTBWYVpTVm44UlpBcVJGdXZITkZwYVdJc2VvYkxYLU9KYmZFMDRRRUV5cmRNenNWbDlfOU8wMXJ0WmZJSlNfbUVZ0gHzAUFVX3lxTE5NYUR4MkJwNmwwa2RxdDdya290MjhYQWZ3ZzBkVkVjRmNuaFR0akFzWmRwcmFaN0JLdzUwRlNLMjZ0OVUxbERyWU9sY0M5emxMU2FKNjVtOGRTb3N4dWNsNmkzZE5TelNQeVhCY2hoTXZPc0x4NWJibElwOWcyNENqdFExX3RZSE9aemlzaXZ1YS14VllnUTVGZjZyZmtSUWpUb1dCQjRaN1VKaWttb1pBcnFvZ0Z4Ry1yYzJ2OEE2N0FWZ0hORXRZdnRodXNqU2dsVi0tbFk4ZkxWdmVFVU1xYl9PdndlMnV5dHJOdWlKQXdlWQ?oc=5"
+      "id": "news-2026-12-17-8925a149b6",
+      "titulo": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo en Chile",
+      "bajada": "Kast destituye a su ministro de Trabajo en medio de la crisis de desempleo en Chile El Comercio Perú",
+      "medio": "El Comercio Perú",
+      "fecha": "2026-12-17",
+      "publicadoEn": "2026-12-17T14:38:29.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc2x3dW13UGNwWlREVGtlc0UyZHd3V3ItM0Fkc3A0QnVNWjJYZWVEbmtjLVZINXp4R3BMTXJtd05xUXNjaW11UUktazJWbmtZaXRIb19OaWdRR1dTaWdraXQxdEZKZmdmQUwwRUtFbXc2dmxJQ2x3U0pyRFROaFQxcTYyZU5VUnVQcml3UWZDNXlZTGhWVndZaGlrNm43aGJLemFEeWFHcTl2OXA1eFJLVDJLZ0U1SVcyLTF3UHFvaXdSNnREWVVjN1RTTjNvcUNhTHhDelhQT01ZMm5saUNhcl9GODFCd0cyZ0NROW5FV2FaUnQwWFRldtIBjAJBVV95cUxPRUs4NEtwOEt3WGJSRk9BQ01lMjczNXJvS2ZGSno5YkpiWW9WdkxRTDRReW1NTjYwaXcwZjlSb3ZxVkljcXJ6NXRrdTRBaGlvZ3lrYllrdnRsaHNuckN4QUZUOEw0Yl9PRTdPM3h4dHZmUkFqWTJFTnBOYldvT3ZtVTZvcENtR01rQXhNTlNCU3pSeVJaNklMRmtucXhLNGEycl85QkdrbnhPUExtQjJlckdhbmo4MzM5SVZrcTd4U0RicEVSaU9WSTBMLUViMEhyR3hQWmpMNW1WSUFTcEVpT1ZPUjl0WDdCU2dNU1lhS1RHZHEwS0hXT3h2d0ljNkhOQXE2S0YzeFVaSXFI?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-desempleo-crecimiento",
+      "fecha": "2024-08-19",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "La incapacidad económica del gobierno tiene al país estancado y destruyendo empleos. Con orden y sentido común vamos a recuperar la inversión y el trabajo de las familias chilenas desde el primer día.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "impuestos",
+      "postura": "promete",
+      "conceptosClave": [
+        "desempleo",
+        "empleo",
+        "cesantia",
+        "economia",
+        "crecimiento",
+        "ajuste",
+        "inversion",
+        "quiroz",
+        "reforma",
+        "jpmorgan"
+      ]
+    },
+    "scoreContradiccion": 60,
+    "tipoChoque": "Promesa incumplida",
+    "evidenciasLexicas": [
+      "desempleo",
+      "empleo"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (desempleo, empleo). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"promete\" emitida el 2024-08-19.",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-16-075944a05b__yt-8N9bbBuvDw8-t83",
+    "noticia": {
+      "id": "news-2026-12-16-075944a05b",
+      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
+      "bajada": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo La Tercera",
+      "medio": "La Tercera",
+      "fecha": "2026-12-16",
+      "publicadoEn": "2026-12-16T16:37:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaWxNT2ZqTHpaeUlPYndQQjA3bjJCT25BQXVkUWN3cHQxZ1BQSkg4LVh5Tk5DVk15Nkh4c2ZMbC1vNElGRXVqVGlqdlFweERlTkdZdlFrXzNwRTZUSGFHS2tNRW5lSVB4V0Nia05VZWRmUlp6djlYSmhHZi0xX2wzV1BZX1JBaEZWYVN3THZ6RGxvdkQxTkoxdHRKaUU2T1F4YkNrbGJ6clJWSWxzT2JsOFhhdkx0S0d6V2I5S21wWkZNbGQzV1lfVlZpcXhhX3F4c1J0T0pyYVUwbzFuRklLcnA3dmZPNkVLeUNVWNIBjgJBVV95cUxPeEJLWlIwZXpsVTlZMTA1OFJJdXZkTzBFanlnT0JKa2NncldDV2N5aDJiT2x2LWg3UzB6SFJQV0xPUm8tNHZfOVBZQ0c3YnY4SEpydjJJZ28yakxONWtmRUtxSjNiWFZ5SHdmSUlya1dWY29Da01XakJWbU1NWjVHVmhTTF8zNVVHNW5HRzBiX0xfdl9OT2dfWUNMaWpLWjF5cWRBRk93bUVvdktVUVVySjZ4cXJZZGRjcXpoUVpOZXNHeGJ1a2J4eW5JYU5laGMxRFZWa053S19hMlFhdEFIZUhFNWZvQlhiQVlZTEtteFRMSU5PUXVCNmxrZkNRdWhZOVB4VGo2M053dVFHZWc?oc=5"
+    },
+    "dicho": {
+      "id": "yt-8N9bbBuvDw8-t83",
+      "fecha": "2026-05-31",
+      "rol": "Presidente en ejercicio (Meganoticias)",
+      "tipoMedio": "prensa",
+      "cita": "muchos años que no crecemos. juicio que la el deterioro económico es completo y el desempleo es completo responsabilidad del presidente Gabriel Boric o de su administración.",
+      "fuenteUrl": "https://youtu.be/8N9bbBuvDw8?t=83",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "completo",
+        "responsabilidad",
+        "administracion",
+        "deterioro",
+        "economico",
+        "desempleo",
+        "crecemo",
+        "gabriel"
+      ]
+    },
+    "scoreContradiccion": 60,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "economico",
+      "desempleo"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economico, desempleo). El titular/bajada registra indicadores de ejecución contraria o conflicto (medio) frente a la postura original de \"condena\" emitida el 2026-05-31.",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-17-715f1988f3__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-12-17-715f1988f3",
+      "titulo": "Presidente José Antonio Kast encabezará cuarto cambio de gabinete este viernes en el Palacio de La Moneda",
+      "bajada": "Presidente José Antonio Kast encabezará cuarto cambio de gabinete este viernes en el Palacio de La Moneda laconexion.cl",
+      "medio": "laconexion.cl",
+      "fecha": "2026-12-17",
+      "publicadoEn": "2026-12-17T15:48:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORnpJSHFkSFdpUGxMNEJwNVluc21Fd19EZmJXR29pQ3VhRVQ5WnVsWjlISTc1cXhqM2pCd3lKY0lTdjQ5eTJyb3pMLUtFUTJYajl5ZFNiRjJOVWFlSHdVXzQ4YjBTaV90cVF0dlVZQUdkb1NtYWVSRUpFU29LUVZ1bDBvajdLZlAtVTVOS2tQTWNzTS1xWmpncVVEVnhxUm1HeTVWaTJ5YUJwT3FOeEhZR1Q3YWtXSDFkaDM0SEVtbXZtRURKWkRN?oc=5"
     },
     "dicho": {
       "id": "dicho-giras-extranjero",
@@ -126,28 +208,277 @@
         "paro"
       ]
     },
-    "scoreContradiccion": 96,
+    "scoreContradiccion": 58,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "gira",
-      "europa",
+      "xi",
+      "moneda",
+      "presidente"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (xi, moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-18-49f9537e53__yt-fUfJmxVgttA-t7145",
+    "noticia": {
+      "id": "news-2026-12-18-49f9537e53",
+      "titulo": "Presidente José Antonio Kast concretó nuevo cambio de gabinete con modificaciones en Trabajo, Economía y Energía",
+      "bajada": "Presidente José Antonio Kast concretó nuevo cambio de gabinete con modificaciones en Trabajo, Economía y Energía La Región Hoy",
+      "medio": "La Región Hoy",
+      "fecha": "2026-12-18",
+      "publicadoEn": "2026-12-18T18:17:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcklVSXNjZm5lZkNyd09PbGQyMV9FSWZrcFRMSnBNQjBvOU8xb1ktcmE0WHVldFAzLWQ1azVDQ2VOdl9pU0tnanp0YmRJQmZ3cFpCTVRzOE5xLVFDcUg1U3RYWHNTNjh4TVFXM1Zmd1Y2OFVkVXpQRjJIbVJ3Xzg0RzR6S1BZdVdENEFERGhMM2xYZ0RIVlhGMjRYVS13THNiY2hFZUJSYXVYa3d6YkE0SHkxRlQzZW01X0M1ZWpsOWMzd3Exa1JNR0Y3NzFObEExYUkzd2lING1ZYUppUEcw?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t7145",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Yo separaría medio ambiente, eh, pero sí creo que sería interesante pensar en un ministerio que pueda abordar economía, minería y energía,",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=7145",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "ministerio",
+        "interesante",
+        "separaria",
+        "ambiente",
+        "economia",
+        "abordar",
+        "mineria",
+        "energia"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "economia",
+      "energia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, energia). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL 2025)).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-18-fe5791d268__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-12-18-fe5791d268",
+      "titulo": "Vuelco con Ximena Rincón en el Gobierno del presidente José Antonio Kast",
+      "bajada": "Vuelco con Ximena Rincón en el Gobierno del presidente José Antonio Kast AS Chile",
+      "medio": "AS Chile",
+      "fecha": "2026-12-18",
+      "publicadoEn": "2026-12-18T12:07:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSW1sN3FHZWRIV0p1cUlEdFRjTFJtUVJxZGJ5RmlCQlAycGo5anVoQWRRWnFvWGxkYVpnejRFLUJfVmN3OEQ5bFJyb0JpakFSVHRRUlo5Y1NReWpOTmM0NFEwQ2FYclFYY1pzNXBYdDd5X0F2X0p0cUlfY3BJczZuQXZRLWhHZEp1U0pmNk9hMGc4cDl3MFItLWphOURWbWlka1pTVXU2aVQxT3NHcGtpS3VKVlJNZ9IBygFBVV95cUxNanpzX0tzYzlTUmtDU01GWGl1RU1ZWmZQaG05c2FMZklzYlZRUmhCRWFYQVBGbEppM3dLZEF6c1haQjczWXVyY2lBSWU2eVVnRHljTW9UaGViQ0RSeEhDMkNRQTVtaW5KbGhvbG9DZTZVWHhQTTlFLTcyRVVLTjRIeV9NS1libEZyV2xSU1Brclc1TVlyeW92Wm1VMUFFamFqcEZfY3ZhR0hYTWdyU3QzczhUYWEtUGdKNEJzYUpiUk9hTTU5TVI2cUNR?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
       "xi",
       "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-19",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (xi, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-20",
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-11-01-0968591316__dicho-giras-extranjero",
+    "id": "news-2026-12-18-71cc710e95__yt-fUfJmxVgttA-t7145",
     "noticia": {
-      "id": "news-2026-11-01-0968591316",
-      "titulo": "Presidente Kast viaja a Europa en medio de una controversia en Chile: las reuniones clave de su primera gira",
-      "bajada": "Presidente Kast viaja a Europa en medio de una controversia en Chile: las reuniones clave de su primera gira Radio Concierto Chile - Sólo grandes canciones",
-      "medio": "Radio Concierto Chile - Sólo grandes canciones",
-      "fecha": "2026-11-01",
-      "publicadoEn": "2026-11-01T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNS1uekp2ZGlSZnRvZXRnV0k4LXJMUmN2MjhvVzlsWk9ObnMyUUZCcXlkVXdWaVVpT0pwcTdHcU1EVE03bFMtSkd1QjZuWFFzRkM4cWR2NTlSa2g1ZjZDRlg2cU81X1gtN2dzV3Y5ZHhFZTBYQnNYOXBEaEctN3k0SVJjMFExckd0S2NZWTBxRk1YZ1BzMXgwRjdGY1d4YUVNaUlHOVRYZEVyT19Yb3ZiWERpV1hsb2NfWll6SFMyYW5lRHYzeE85eVRKLTRhcUFrVTljNS1RZ0LSAd4BQVVfeXFMTnBoeUxvWnpydUotd3Y3VWxGVWttcXU2Y05kM3R3S3oxekJwUDl2WjBVME5vU0I2WUxMdkRJR0JSRFBEWnV3WWMwcktEUkpWdHRfU25lUWxxclNxQkhyT0dQSmtsNHlQQmlSLXljbHNLWE1Zb2lHdEUxaTV3UDBWSkZVYlpvQVBMdFRCRjhaUFdtclNidThxMlFKV0xXVXJtMGl6V2NPX1BPcjdHSThHVjZaNFM4enZuZzhNRUVMRVhQdzk4U1R1Qmo2NDNXLV9IQTVIYVlHanpaSTFQLS13?oc=5"
+      "id": "news-2026-12-18-71cc710e95",
+      "titulo": "Presidente José Antonio Kast concreta su cuarto cambio de gabinete e incorpora nuevos ministros en Economía, Trabajo y Energía",
+      "bajada": "Presidente José Antonio Kast concreta su cuarto cambio de gabinete e incorpora nuevos ministros en Economía, Trabajo y Energía musicaynoticias.cl",
+      "medio": "musicaynoticias.cl",
+      "fecha": "2026-12-18",
+      "publicadoEn": "2026-12-18T11:50:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1dZN2VhdlFONHplUWJjZ1o3TTFmWnY1aG9LQUNLcXZIS3dyN3k5VlZFNW9GVDNsYi1rdlJSZlZsREV4cWhMbzUyQWx2RDQ3UDBlc2kxbGplNkdyU2hpVDkyUnpvcWl4d25PUVZVTTJCVWZqY0haQjFYRFVfdnFOX21MdVl1R2ZfRXVUX3l2WlpvTDlWREhnaURob3NIeDZNSWJUNV9DNnFoRF9vdmpoeWhtZ0E0enVTRFdJU3RDQ2QxaVhQMHpwbW5EaHFsdXJsXzdaRmNiekJRMFBkZEloWmxvS1pHQTNqbFZ1aHJFVldSR2hz?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t7145",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Yo separaría medio ambiente, eh, pero sí creo que sería interesante pensar en un ministerio que pueda abordar economía, minería y energía,",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=7145",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "ministerio",
+        "interesante",
+        "separaria",
+        "ambiente",
+        "economia",
+        "abordar",
+        "mineria",
+        "energia"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "economia",
+      "energia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, energia). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL 2025)).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-18-a3116352e4__yt-fUfJmxVgttA-t7145",
+    "noticia": {
+      "id": "news-2026-12-18-a3116352e4",
+      "titulo": "José Antonio Kast concretó nuevo cambio de gabinete con modificaciones en Trabajo, Economía y Energía",
+      "bajada": "José Antonio Kast concretó nuevo cambio de gabinete con modificaciones en Trabajo, Economía y Energía Meganoticias",
+      "medio": "Meganoticias",
+      "fecha": "2026-12-18",
+      "publicadoEn": "2026-12-18T11:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0VJSlFjek5UenV1NmhZUVlxOUlfRm1vVlg3NEJoNTJVUHo1S1pDY2dab2luNXQ3VWxXZTV2R2phdnJZQWlVYzBBTjJtTldndS1vRTNkRnZLWWhxY0NpUElRbGprY1dRSmpWSkZCYlAtZkFJUHk4YkRHMlM3eFZPaHp4UXRLZTV6S1FHYjNZM3JsZHR2bG1ZWEw3YzVyblY3R0dLblN4TTJPdGlRaWQ1VDJtWE50UdIBuwFBVV95cUxNc2g4ckJBSGhxLUU2UENqeldnZ1F1WVlEempuOWpWVE5VbnZLUHdkVWNwMHlmTW5RMU9CTUI3a1VxcFJaenA0ejVQdEkyeDBhekNyTlNxTUkwTGZsUHhwX09pZGFTcHZEc21VdXFubGs3ZWRjbjNYcnZnN3JZUmQ1MWYzb2dsUC1LUlA4ZTZ3dUdKQnU0cGc2bzVhODNTT0NfRjZ3U05sdTY1aWx2WDJWN1hFbUJ0cUtNZFRF?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t7145",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Yo separaría medio ambiente, eh, pero sí creo que sería interesante pensar en un ministerio que pueda abordar economía, minería y energía,",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=7145",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "ministerio",
+        "interesante",
+        "separaria",
+        "ambiente",
+        "economia",
+        "abordar",
+        "mineria",
+        "energia"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "economia",
+      "energia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, energia). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL 2025)).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-17-7f225075d2__yt-fUfJmxVgttA-t7145",
+    "noticia": {
+      "id": "news-2026-12-17-7f225075d2",
+      "titulo": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía",
+      "bajada": "Kast reagenda cambio de gabinete para este viernes por reprogramación de vuelo de Rincón: ministra pasa de Energía a Economía La Tercera",
+      "medio": "La Tercera",
+      "fecha": "2026-12-17",
+      "publicadoEn": "2026-12-17T12:47:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOckd5MTYtNURVQTM2dUxoRUJMd01zWGhEMkc3YjlxZEllNEszdFhBRHBScTFaLTRiRHFpbW5lQUJEN25PTG8yX2Z5RTY3a0p1V0RnWkRLZ3A4OVlCcEpLbnRjWks4eF80SUpLVDEydXdQMzF0eU9lUW5xaWswTjc0NXJvc2JWSTYzNlRoWDRiTlpIc21pUTRGTnFFSmdCRGlOaHVydGJHNVgwaFJIV0J5eW5aQzJQTEwwNmlNNjFEZmxITlR0eVk2SXJBbHVtdUJpMGlIcjFjcUs0Tm94ajhUX1lfcHpRWmVaZ0hxemxVRkUyUmN0WGdGeGdYa3TSAZ4CQVVfeXFMTU5tcjdReUJidnlwUzB5UGNoLVpJMVN3VGVIMDkzUUszUS1OOVl4Y0VSWjlxMDJaMzNtY1F5VGNBU2M1ekd6ZVdRMjYxRzdOU1RrTmY3d0lGS1AwX1JvN0hwQldoTFJteHJlbDE5OXJIVUctVFltYVpGY1F0ZDFqbTRTUDcyR19oRWg4TGZmVVhiczdRSlVGSEN4UFBBcUg2WGVsSG8xS1I5ZFhrTFVlX282NjZ0d3F1bnlFNkNrUXpZaEkwa09nNkZ4NDFnam5pMmVxZ29oX3FwTlI0OUUwUUlIamZxTjh4YzRhQmhuNkplQ0xoZlZhTEJ3eFBnUzhKS3ZVRWd2cllDMVpENy16SGlzd2FVOHQzMTdkUzRzUQ?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t7145",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "Yo separaría medio ambiente, eh, pero sí creo que sería interesante pensar en un ministerio que pueda abordar economía, minería y energía,",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=7145",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "ministerio",
+        "interesante",
+        "separaria",
+        "ambiente",
+        "economia",
+        "abordar",
+        "mineria",
+        "energia"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "economia",
+      "energia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (economia, energia). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL 2025)).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-16-f2a923c49c__yt-fUfJmxVgttA-t1782",
+    "noticia": {
+      "id": "news-2026-12-16-f2a923c49c",
+      "titulo": "Comisiones unidas del Senado aprueban nómina de Kast para consejo directivo de Agencia de Protección de Datos Personales",
+      "bajada": "Comisiones unidas del Senado aprueban nómina de Kast para consejo directivo de Agencia de Protección de Datos Personales La Tercera",
+      "medio": "La Tercera",
+      "fecha": "2026-12-16",
+      "publicadoEn": "2026-12-16T14:33:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2paX1FMMGY2RFpSLTRQMFU4MVNxVFJKRFhtUHJ5U1lOdC03ckZ5VDNzOVVTZXpBQ0JxaUpTaXZTSXptclQxWVV0YUVRWHl5ZUhuTHBPenpUcFZ0NndxUXhSQWhnRUZZOXNDdndVRnJpazM4Vml0akRGNHBKdHpxUV9HRFp5SlZ4X1FRU1Nnd2I4YkFvY1c0VnZZenJZbGhaeE5qd0ZKNlctTnNHbC15Q1lPRHpBaFJ3SkZDVHE1Si15T2k5eUlkaS0xUlN4SXFpcE1BQTdweHJ1RENaNHR3ZHpGc202eXFOX2gyMWZRamIwdlg2ekVB0gGYAkFVX3lxTE1DaUZsZ09aSnpuY0s0c3dTWmhmYk92SzhUa3lpeGpvR2lQdlAtUm9oZkY3WjQzNnZOZEhFSHUxNnhIOEwwN3dBLW9kNUQtREE3WnNqaFlJTXRCcFdSNzhLRW5mcVV3b3BXMXphVWFFWUlSLVUzYmUyWC1GTWg3Um5rZHdJMGNzVURZeHFBY1BHdW9heElva2RsemI4M2lkMk1TWFRnQ1I0anBXVFJsNUdvUkhVTkQ4RTJyYWQtd1c1Zk9rcHhTYmp4TDNQSFp0eVFvQXdzbTBWQWVXQ3A1WEtJbWpoTEFBV0R6Wk9oVjRUZXpsLXpWWERfQkpVUGJIYzFPTnJock11eEoxQm05bHo3ZTItQnU3U0g?oc=5"
+    },
+    "dicho": {
+      "id": "yt-fUfJmxVgttA-t1782",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL 2025)",
+      "tipoMedio": "debate",
+      "cita": "les estamos señalando que les quedan 92 días y después de los 92 días la persona que vaya a resolicitar cualquier recurso del Estado, sea en salud, sea en educación, sea en transporte, sea para una remesa, sea para un contrato, sea para vender algo, esa persona va a quedar registrada y va a ser invitada a",
+      "fuenteUrl": "https://youtu.be/fUfJmxVgttA?t=1782",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "estado",
+        "para",
+        "persona",
+        "dias",
+        "resolicitar",
+        "transporte",
+        "registrada",
+        "senalando"
+      ]
+    },
+    "scoreContradiccion": 48,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "para",
+      "persona"
+    ],
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (para, persona). Relación directa con el compromiso histórico de 2025-12-10 (Candidato Presidencial (Debate ANATEL 2025)).",
+    "generadoEn": "2026-12-20",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-12-15-18726c8a2e__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-12-15-18726c8a2e",
+      "titulo": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda",
+      "bajada": "Presidente José Antonio Kast encabezó entrega de los Premios Nacionales 2026 en La Moneda El Mostrador",
+      "medio": "El Mostrador",
+      "fecha": "2026-12-15",
+      "publicadoEn": "2026-12-15T20:19:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFlHS1lUQUoxa0tSTkVGTzZVb3o4d21rNHQtaC0tb0NtVUhFR3I3clVXNW5lX09McTUyV2NfYkptMVVzMXp3YlJsckRiaTJGcGJWV2VITXB5TlY5LWlMVUFMbXQzUV9FTnBpa1ltdXNWQ0V1RU50UW05WjdrcWtCZ2NGdVhTUHBLZDlDMkdzMUhxdFFaZTZId0M0ekZaRTduQWNTdE5KZUFxUXREbEdlcGdnckJDb3Vxd3pULS1zTVVFYlE5VFVEREpYTXMzMTFQNWc?oc=5"
     },
     "dicho": {
       "id": "dicho-giras-extranjero",
@@ -173,372 +504,14 @@
         "paro"
       ]
     },
-    "scoreContradiccion": 96,
+    "scoreContradiccion": 48,
     "tipoChoque": "Bumerán retórico",
     "evidenciasLexicas": [
-      "gira",
-      "europa",
+      "moneda",
       "presidente"
     ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-26-8cacea93c2__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-26-8cacea93c2",
-      "titulo": "Kast califica de \"error\" la rebaja de la pena a 56 pederastas, pero mantiene a Rabat",
-      "bajada": "Kast califica de \"error\" la rebaja de la pena a 56 pederastas, pero mantiene a Rabat EL PAÍS",
-      "medio": "EL PAÍS",
-      "fecha": "2026-10-26",
-      "publicadoEn": "2026-10-26T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjg3MXpSTTBTSzdBLWowaUlZYkpiTTNKbmYzV0wwbGZ3V3BTZ3NaSjZmRC1VRVU0ZHhzcmh0b25XamRmSG5tRFFsbmxtdmdnNXJ6MURIQ202bVhqYjY3WkE3NlNjbWhpcUNxXzZHa01OLUVJdHRnaHdvM1ZESmJnclZ3VDdFSV9RbmhxNmJHakI0ZlZlYWc5LTg0ZFR3R2g0b2dfMWZiSldkeDNPejJvY0hMWWhFRkczdXRkUlIwTdIB0wFBVV95cUxNWlp1V0E1X1JQYk9ZbDVHZktZcWRGWXVleGFhcVFNNTc0OGpOSzc5b2l3OTBWd2t4QkRHbmhXVkZTU2lXX0NtWHc5QnN3eUxmWWYwbk5FaEF1cV9lWDFOMTVodThWNDZsbmNKckNNME1zd2lIclFPSERnTk9oNUdTYVI0R0ZZSEQyZkUwN3Y2VzFrTWVjSzdvLXQ4RG10SzNCTnlXX2JxV2Z4SDJNWWhZMTY3MDQxUHY2MEdIcDd1X1NXeXlualhNQVhaclN0WWFjcVJR?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 96,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "pederasta",
-      "rabat"
-    ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-02-901f597b7c__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-02-901f597b7c",
-      "titulo": "Kast recibe la Medalla Internacional de la Comunidad de Madrid en medio de la polémica por rebajas de condenas",
-      "bajada": "Kast recibe la Medalla Internacional de la Comunidad de Madrid en medio de la polémica por rebajas de condenas El Periodista",
-      "medio": "El Periodista",
-      "fecha": "2026-11-02",
-      "publicadoEn": "2026-11-02T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjFDemhocThSOEtDTzdlWHI1dk9Bc1pNSndjc3dhWkIwOUJ4cHBZaGFUS29haU1BZUJXMm1rQU91d01ZQVJmbUs2Z0REM0tRNHVKS1ZoSHVMU3RJSnd0ZjBzalpZckcwY3Z4NlNYMXFzanFjSm1fSTlJT0xWZzM0bTZBSXB1ajVxdmI3bVROUE04SjcyYUo3RngzYi1jM1ZsbVhfRE5hVXJpcGxJdmlpYzFfVEM4eFFaaWhPYzZfVFg4OHVIOHo1aHB5aWEyZzVSMm8zbkJfbUpSaGVCZG03eg?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 90,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-01-1a1af7951f__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-01-1a1af7951f",
-      "titulo": "Presidente Kast sorprende con este viaje en medio de polémica por rebajas de condenas",
-      "bajada": "Presidente Kast sorprende con este viaje en medio de polémica por rebajas de condenas AS Chile",
-      "medio": "AS Chile",
-      "fecha": "2026-11-01",
-      "publicadoEn": "2026-11-01T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWV6SVd4M2dQaEdHVjJRTTVoVHNsMER5THNZeXhsTkZBSHoxZ1JoMk1RUVRqMXJLODhsRTVBQ1htenl1V3MwWWVBaFVwdFpOcGlheHJxd3Y3aHF6cUNwZXRseEoxRi0yM1lIcFBnYUFLSGJBYktBbkV3bFdUZmZGdmhHWnV1MmY4clgwdTJ2OEhPbEtHRV9xVFl5SUNfRjVOT3ZCQVMxdzZCMWQ1MWo4LUplN3ZadnJkemkwV0MxcUs4REdFcmZV0gHbAUFVX3lxTFBKdGRjM2VBUHlIQWlIUUQ2aXFmSkdSX1NxMloyWmdFMjR6MThNYUV5UXBPVWg0cDJoRk84UmFoMXczbkVZMy1vQnYxVEQySFRsajdtbmU1YnhfQVIwZ0VrNnJrYUJKZUQ0b1lDWjV2U1pqSzBzNFExbzlfdURQSlBJVmpiTjVkbjRjREo3YUdySWdpdVhMcGhWMWV6QVE3cG1sQkhhVmR0Z1Y4YmNOd0ttbG9UZ2xja0k0VEpERkUzRUpfcVpJcGhVQzJQa2RwdU4yYXVrLWFmS0RnOA?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 90,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-03-cccad19203__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-03-cccad19203",
-      "titulo": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores",
-      "bajada": "Se derrumba la popularidad de Kast, arrastrada por el escándalo de la rebaja de penas a abusadores Página|12",
-      "medio": "Página|12",
-      "fecha": "2026-11-03",
-      "publicadoEn": "2026-11-03T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHdERjkyRGFRRDNFOURRUzhzTlNxR2JSNGV4U3BQS2JGTy1nY2xsY3Q0T3FyNUVjMFJyVmpOXzIxYUlIbEdhbGFJOUNzNEpUbTB6cjViTDNCYkZWSHFSSXBRYnh4QWFtbnN5Z214dW5uS3BPVEJITGNaX3ZRbVJKa2F1WFRuUXpPRXBURHI4MjlNVXFFa1E5M0F0SjNiSVhjRGt5Um5PQlNjUkQyX2dKZTZYTGtITWpiYTJ2dndBWENfQjByOTR0eHZDYWVvbkUzMG40?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "pena",
-      "abusador"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-27-a1d6b4540a__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-27-a1d6b4540a",
-      "titulo": "\"Fue un error, el Estado falló\": la crisis en el gobierno de Kast por rebajar las penas a 56 personas condenadas por delitos sexuales contra menores",
-      "bajada": "\"Fue un error, el Estado falló\": la crisis en el gobierno de Kast por rebajar las penas a 56 personas condenadas por delitos sexuales contra menores BBC",
-      "medio": "BBC",
-      "fecha": "2026-10-27",
-      "publicadoEn": "2026-10-27T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EaEFnNDcxYkpvYVJ0Y0cwenlMRjFZMHpXRUtOa0NZajlGNUpLbTZqd2g5Q1VkWkdiRmx1XzhDeGw0bmJ0cnRiSlpzNzJZYmZrem1PVVhvQ1VwSXU50gFiQVVfeXFMT2lwS0o0TUltWkRpYTg3LVRBejk1YUdMb0R1bUFodWFMcnl1UUZkZ1hUNWUyT0Q1d0YzM1llRlNDUGdxMnpyRk4yOHhjTlVkdUFickF0d28xUklBZXZQdzNoUUE?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena",
-      "pena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-24-7c58b061cb__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-24-7c58b061cb",
-      "titulo": "Chile: rebaja de condenas a 56 pederastas enfrenta al Gobierno de Kast con el Poder Judicial",
-      "bajada": "Chile: rebaja de condenas a 56 pederastas enfrenta al Gobierno de Kast con el Poder Judicial France 24",
-      "medio": "France 24",
-      "fecha": "2026-10-24",
-      "publicadoEn": "2026-10-24T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaE5VOTRwWXVIZFk1eFVYSkxPeTg5ZXR0UXBpTmRKRE9CWW1mbmRjdzJOWkFMV2Y1V3Q1MGRzUjlWMFZMdzFETUJHSmN0QTRKVWszVGdoOHFvTWVlRnh5a2tYdkJqaFpKX05KZTVwMXg4TUZzWmFMQm1Sdmx1Z19BaWpmSk1FUUxURTkzNWtqWVNrdHRQX2ZxZzRtQVpFQUpnLXNQOFpKS1JaREdfWFN4RDA1VUFGaDJsSGk5c2d5cmhZSnlSU1hMR2NFZXJJc3RjSmFuSEd4NENIcE9KNTU5WHdB?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena",
-      "pederasta"
-    ],
-    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-11-09-7355ab8b31__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-11-09-7355ab8b31",
-      "titulo": "El Gobierno de Kast hace aguas por un escándalo de rebajas de condenas a agresores sexuales de menores",
-      "bajada": "El Gobierno de Kast hace aguas por un escándalo de rebajas de condenas a agresores sexuales de menores elDiario.es",
-      "medio": "elDiario.es",
-      "fecha": "2026-11-09",
-      "publicadoEn": "2026-11-09T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFpFWXFUTHl4YVBmM2RlVlFNTE9VaEhJa0RqenUxSFRPVTVuLS1BNWlyZks3a3R6S216bTV5S3BFaDVMT21NRWR5czRoNW5MZHZPaTVDVlZNZTd5bXV4MjZxNWZKTzBIVDdzZE04RnlwMEp2eU5FNmVBMUhMSTJTQTF6NjNyeXl5eGpPdDNxcjhHRmhJS0V6YURuMU5YS0ZsTDItS0NBcU52OWpJYVEwOFJOSWVYWHQ4Z085d3hXaVFHcGxHTHfSAcsBQVVfeXFMUGZxbnRBWHRPV3lyc21Yck9PT0M4Tkd4aEMzenBDWWdNSmN5S081ek5pREVldWZUOE9FblBGY2RUQlhTcEo1S0RPYXFlMFM4NjhyRFYtVDJycG54Q0FNdVB5NEk0RjRZUnF6WmQ0YmxmX1QycTdwRUppeW05a0ZUcG5tMEYyd3RJNzJXWFFqQ2EtQVpGcHQ5NnFIdFdvNHMzekFjRFpxejNWMTZoWVdENEZHcE1UcFZkTUdGcjg5NFgwU3NOWGVTUzJMVU0?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 78,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-28-889e97e672__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-28-889e97e672",
-      "titulo": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar",
-      "bajada": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar AS Chile",
-      "medio": "AS Chile",
-      "fecha": "2026-10-28",
-      "publicadoEn": "2026-10-28T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaFAzUUFwQ2ZlSXVJTkVQUE1ORUhuVEtKT1pkQk94c3VjWG5aamU1REhhUGRtNTI0ZWh1V1pqMmwwYmZ2S1AwYnktTzdpLWZnbTNFdDFlZWtVZlpheGhEeWw3cEpnVnR2aThuQlZnMTZNei0wME0wY1lpTm02WTVzRVdIXzNsVFFLdkNwV2ZNU3RZNUtZS21NckFfRm81Smk0aUs3TF9jTjRGWmIwLUJ1QTJmU1oyQTVJUFl3TGtmYWtkc2Y1bFdBeGNxTXpLcmtJdVpob2N0R3h0VjgxdUFjcnFwMjZWdW9vUHJwQtIBgAJBVV95cUxON1I1eVN4R2dub0lEWG14VmNxRkstQ0trRGNVb1VPR0pjVUFKYTNoMjdWR0F0Mm5PT0NUeE1maHkySDhkWS1heGhiVVczdjZVV3ZMbXc5bXFQYkQ2STJwVjQ2blJKQ3NBcnJMY3dFZzhEU2tZUERoTkhRZ1FEcVgyVkRsUXdKSWh5OU0yRldwTW1xLVdWSmRvR1ZiOFlvQjdHa09YNUlrLTBZdlprN2JwYnhjMncwSllGci0wMk54V3hEYXkwbmh1Q1hySUIzSTI3c0ljUUd3UGwwSDVfbmswUHd2ZVlYTzZoekc3SXZWdFlqVTM5TDJDMnREV0dqMmtx?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 78,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-19",
+    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (moneda, presidente). Relación directa con el compromiso histórico de 2023-07-18 (Líder de la Oposición).",
+    "generadoEn": "2026-12-20",
     "metodoAnalisis": "motor-determinista"
   }
 ]
