@@ -409,6 +409,51 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
+    "id": "news-2026-10-27-4a036eb449__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-27-4a036eb449",
+      "titulo": "Escándalo nacional: Revelan identidad de 33 condenados por delitos sexuales infantiles beneficiados con rebajas de penas por el Gobierno de Kast",
+      "bajada": "Escándalo nacional: Revelan identidad de 33 condenados por delitos sexuales infantiles beneficiados con rebajas de penas por el Gobierno de Kast Resumen.cl",
+      "medio": "Resumen.cl",
+      "fecha": "2026-10-27",
+      "publicadoEn": "2026-10-27T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOV3hiNHMyd1JadTd1U0ROaWVpZGhnX3JadmZWVTdONU9majdXUU82OXRuQmdwU3ktSFl4dU9QdnNLWjk3bndWMUVnMzNLbllEQm1oZjZHaTlHZnE4X1hyRkpjTGR6VU1RRkhzbmJUdWxGWjN4cFY0bzVqbXpESmU3cUJiOTFHTlR5ZDU1RjgyQl8zSjZ6QWl4ZmxWd0gxNlNYb3BaSGNhaG9wX3F3SDcxb3A3WEtWSjZOVDQwbm5pNzZyTHUxNlhoUTNic0M2WVY4S2JmcU1IbnVQa194LUs0eDREQzJWQkVtVk9ZRzJodG81LVlLLXlHTDFmclZJQ3FoblE?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena",
+      "pena"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-21",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-10-24-7c58b061cb__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-10-24-7c58b061cb",
@@ -463,50 +508,6 @@
       "fecha": "2026-11-09",
       "publicadoEn": "2026-11-09T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdFpFWXFUTHl4YVBmM2RlVlFNTE9VaEhJa0RqenUxSFRPVTVuLS1BNWlyZks3a3R6S216bTV5S3BFaDVMT21NRWR5czRoNW5MZHZPaTVDVlZNZTd5bXV4MjZxNWZKTzBIVDdzZE04RnlwMEp2eU5FNmVBMUhMSTJTQTF6NjNyeXl5eGpPdDNxcjhHRmhJS0V6YURuMU5YS0ZsTDItS0NBcU52OWpJYVEwOFJOSWVYWHQ4Z085d3hXaVFHcGxHTHfSAcsBQVVfeXFMUGZxbnRBWHRPV3lyc21Yck9PT0M4Tkd4aEMzenBDWWdNSmN5S081ek5pREVldWZUOE9FblBGY2RUQlhTcEo1S0RPYXFlMFM4NjhyRFYtVDJycG54Q0FNdVB5NEk0RjRZUnF6WmQ0YmxmX1QycTdwRUppeW05a0ZUcG5tMEYyd3RJNzJXWFFqQ2EtQVpGcHQ5NnFIdFdvNHMzekFjRFpxejNWMTZoWVdENEZHcE1UcFZkTUdGcjg5NFgwU3NOWGVTUzJMVU0?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 78,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-21",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-28-889e97e672__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-28-889e97e672",
-      "titulo": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar",
-      "bajada": "Se agranda el escándalo por la rebaja de condenas en el gobierno del Presidente Kast: involucran al Tren de Ar AS Chile",
-      "medio": "AS Chile",
-      "fecha": "2026-10-28",
-      "publicadoEn": "2026-10-28T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaFAzUUFwQ2ZlSXVJTkVQUE1ORUhuVEtKT1pkQk94c3VjWG5aamU1REhhUGRtNTI0ZWh1V1pqMmwwYmZ2S1AwYnktTzdpLWZnbTNFdDFlZWtVZlpheGhEeWw3cEpnVnR2aThuQlZnMTZNei0wME0wY1lpTm02WTVzRVdIXzNsVFFLdkNwV2ZNU3RZNUtZS21NckFfRm81Smk0aUs3TF9jTjRGWmIwLUJ1QTJmU1oyQTVJUFl3TGtmYWtkc2Y1bFdBeGNxTXpLcmtJdVpob2N0R3h0VjgxdUFjcnFwMjZWdW9vUHJwQtIBgAJBVV95cUxON1I1eVN4R2dub0lEWG14VmNxRkstQ0trRGNVb1VPR0pjVUFKYTNoMjdWR0F0Mm5PT0NUeE1maHkySDhkWS1heGhiVVczdjZVV3ZMbXc5bXFQYkQ2STJwVjQ2blJKQ3NBcnJMY3dFZzhEU2tZUERoTkhRZ1FEcVgyVkRsUXdKSWh5OU0yRldwTW1xLVdWSmRvR1ZiOFlvQjdHa09YNUlrLTBZdlprN2JwYnhjMncwSllGci0wMk54V3hEYXkwbmh1Q1hySUIzSTI3c0ljUUd3UGwwSDVfbmswUHd2ZVlYTzZoekc3SXZWdFlqVTM5TDJDMnREV0dqMmtx?oc=5"
     },
     "dicho": {
       "id": "dicho-indulto-abusadores",
