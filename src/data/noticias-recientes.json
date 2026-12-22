@@ -1,5 +1,23 @@
 [
   {
+    "id": "news-2026-12-22-5ffe5cf5ce",
+    "titulo": "NBD emite bonos en rupias: India y la financiación en moneda local",
+    "bajada": "El Ciudadano El Nuevo Banco de Desarrollo (NBD) ha aprobado su primera emisión de bonos denominados en rupias indias en el mercado nacional de India. La decisión, adoptada durante la reunión de su Consejo de Administración celebrada los días 9 y 10 de diciembre en Shanghái, supone un paso estratégico para ampliar las operaciones del banco en […] La entrada NBD emite bonos en rupias: India y la financiación en moneda ",
+    "medio": "El Ciudadano",
+    "fecha": "2026-12-22",
+    "publicadoEn": "2026-12-22T00:22:47.000Z",
+    "url": "https://www.elciudadano.com/brics/nbd-emite-bonos-en-rupias-india-y-la-financiacion-en-moneda-local/12/21/"
+  },
+  {
+    "id": "news-2026-12-21-105aaa121c",
+    "titulo": "«Gobierno de Kast en su primer año sacó 27 fiscalizadores de la Dirección General de Aguas»: Senador Ibáñez",
+    "bajada": "El Ciudadano En medio de la crisis generada en el río Mapocho por las acciones de la minera Los Bronces, el senador Diego Ibáñez (FA) recordó que en su primer año de gobierno, José A. Kast «sacó 27 fiscalizadores de la DGA (Dirección General de Aguas) y bajó sus metas de fiscalización hasta en un 40%». Se […] La entrada «Gobierno de Kast en su primer año sacó 27 fiscalizadores de la Dirección General de Aguas»: Senad",
+    "medio": "El Ciudadano",
+    "fecha": "2026-12-21",
+    "publicadoEn": "2026-12-21T23:55:02.000Z",
+    "url": "https://www.elciudadano.com/chile/gobierno-de-kast-en-su-primer-ano-saco-27-fiscalizadores-de-la-direccion-general-de-aguas-senador-ibanez/12/21/"
+  },
+  {
     "id": "news-2026-12-21-888a4f0f66",
     "titulo": "Presidente José Antonio Kast entrega los Premios Nacionales 2026 a cinco destacadas figuras de la cultura, las artes y las ciencias.",
     "bajada": "Presidente José Antonio Kast entrega los Premios Nacionales 2026 a cinco destacadas figuras de la cultura, las artes y las ciencias. OvejeroNoticias",
@@ -29,20 +47,11 @@
   {
     "id": "news-2026-12-21-b3c46e94ff",
     "titulo": "Chile: José Antonio Kast calificó de \"máxima gravedad\" la contaminación del río Mapocho y pidió sancionar a la empresa Anglo American",
-    "bajada": "Chile: José Antonio Kast calificó de \"máxima gravedad\" la contaminación del río Mapocho y pidió sancionar a la empresa Anglo American Clarin.com",
-    "medio": "Clarin.com",
+    "bajada": "Chile: José Antonio Kast calificó de \"máxima gravedad\" la contaminación del río Mapocho y pidió sancionar a la empresa Anglo American Clarín",
+    "medio": "Clarín",
     "fecha": "2026-12-21",
     "publicadoEn": "2026-12-21T19:22:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZElkSXRYTzVrR3A0X0MySzJ5NkZCM0l0S1BxSlJnUGRuV09kdXR3UW96dlE1SDNPdDZxTTRhV2ljd3FFSnBDR3BudV9BX1NqNEc4LV93TUVYUlREeUZvaXVicEFvVVVOSUowYWR0OVFJUnQ1Sm9kd3lWaHpkM3VPSmJmWEJIVzNjemFubHh4d0hyVURZZHVIWjBVYjdkXzV0T3p0cVFOVWY5QkJiS1lCd2xzVllaZXp2Qk9EMWh5SlJoWTVUSE4zdjhXeEcxb25reTFqSW9iRl9rcEUzRm9RaFRvSmpDODlNMzVJaWRkbXVWZw?oc=5"
-  },
-  {
-    "id": "news-2026-12-21-a04c1d26ce",
-    "titulo": "Chile: tras derrames de minera británica en la cuenca del río Mapocho, Kast anuncia acciones judiciales",
-    "bajada": "Chile: tras derrames de minera británica en la cuenca del río Mapocho, Kast anuncia acciones judiciales Mongabay",
-    "medio": "Mongabay",
-    "fecha": "2026-12-21",
-    "publicadoEn": "2026-12-21T18:16:28.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUxMUE9OemV6dmZMOEJySkRYenZBU3g2eGRxYlZpUFNySWVidmNzTTI4cUlJSXZtUExpc1VLcl9rRXF2U3l5M1E4RGg0eklSQ0E2Wl9mNXZWVDIxMnl4RmNFZm52VDY3WDU0Wm5Scm9fRXlidnM4cHQ0eWJndEtSQlFvVEYxWnloaktJM044eTZWNjFjOHJydmpWS283c3hPZjlDWHNESVV1eWpMQTBMdzkwTldNS044LWlUdnIzVlA?oc=5"
   },
   {
     "id": "news-2026-12-21-c39c4f83e7",
@@ -61,6 +70,24 @@
     "fecha": "2026-12-21",
     "publicadoEn": "2026-12-21T16:53:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQUp0LWJBSy1VXzdPUVVyTl82bWJrNmNhU2dxYWZseVBvRm1nVkdCRTVKb3RsV0ZJaEVrcUd1enFxWWJkRzJBOWJ4WmFabVlqRTFFcEZaOG1yZ1g4aHVlNnVRYkJGNzFkYkVSOG90bFBvZkxwd2dteG9oTW1Ndy1aZ1JmX281TG1OVklLZTcxTGVTYlZmd2Z4OW1rM3pYMzF6d1NiVTd2QWROejZZbnhDN1FQVG44U1dDajB0Rlh0T095NVFZSVZyUDg4LW0xa2NSbUd0cjFCME9iUnN6UzkwUnFSV2V1OVUyNC1n0gH_AUFVX3lxTFBzUW1pdXJBeEd0bDg2eVZkcjFET3JoemZFUkxtWmEyazBBRFB6cU93RlZlWjdFNjNpVEs0V0ROcWVhUU1xcFdLR3dYZHdSdWNPMG1WLXdYTWZoS1lpaDhpb1A2UXN3QzhuRzFXWjJoYUpsTy1YYVB2M1JjZWFESENnTUZTVE53S2pEWEtXMjFpTF9uZlJJcTdBUTU5dU5DcEFLRC1yT3pJY1dYTmhuR2hmNVlMbnR2cXBNX3FVRW5XTU1MYzhpQlB4eGVsNFdPQTdzZWozdlpzal83MEtXMElUcy1VNFJGNlhpR1Z3bnhLSGxrcjV2TTlDNGo1YnBwbw?oc=5"
+  },
+  {
+    "id": "news-2026-12-21-6940b68868",
+    "titulo": "Anglo American y sus vínculos con gobierno de Kast: los antecedentes que involucran al presidente y ministros",
+    "bajada": "Anglo American y sus vínculos con gobierno de Kast: los antecedentes que involucran al presidente y ministros El Desconcierto",
+    "medio": "El Desconcierto",
+    "fecha": "2026-12-21",
+    "publicadoEn": "2026-12-21T16:38:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHJWQ3d5WF9KblFndGJ4MWl3N0pUU3pzVHp3X0ZSVWhCeEVVdmd4U01Zd3JCMDItcEVJT3VUY0I0SEZ6UEVOaTVQOFI5cThsR1k2NHdnRDFBVjhscEZfeVZXaXNzVm03eEMybThjUkRraWpzaHZSXzdLeklQdF9Ha0ZkRzRoeThGN29uNk5uRVlwc0RNMFZCOTJJMDA2ZHF3VnNyYkNYZS1QNDA1NWdQTVpnN09WX0V0YXNCRFJ1enYzNVAwamhUUEJNNVhvTVNPU3kzMDNyaTMwUmxfZ1JuSw?oc=5"
+  },
+  {
+    "id": "news-2026-12-21-86dfcec195",
+    "titulo": "Bono de hasta $100 mil por hijo sin postulación: estos son los requisitos para recibir el beneficio anunciado por Kast",
+    "bajada": "Bono de hasta $100 mil por hijo sin postulación: estos son los requisitos para recibir el beneficio anunciado por Kast Rock&Pop",
+    "medio": "Rock&Pop",
+    "fecha": "2026-12-21",
+    "publicadoEn": "2026-12-21T16:02:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcV9sN2ZaNThtSElIRFRtN0JvSTBDQmR3dzA1bVFmdEtLdjVCVVRkNkpoVlZkYVZxdmdWblhrUkVna1hiblA4Um9fdE85bmc4N3NnNDkycGVlbmQyN09UdFc3ckRaVVN5VlhkQUFFdVR4WjFMU3FncHZ0ZHEwUDdQcW5JSW51Z3VyUTRLYUw3YnpyWEV5YUI4dGg3S3ZfUzU3NGV0YU45Rlo0c1NDd0l0UEcxRjJCZE9IcXhhUjMwZ0RBeWVSaGdXMnlBU3lHNWl3QUV2U1psZ1oyOUF1X0N3bVVHSzN2QdIB6wFBVV95cUxPbUJOTFdRcm1rQVRoNnNTdmZtR2lvVW5xUzVubXBPNkM0Z1ZCRUoyWGw4Q2ZjWDlELWdiWXNPQ09fcUZoUm9sa01VVzh6eDFDWVNSaVNQdnd4dVl4RGpQVi1oWXlnOXFsZjdXV0lRRjV6R3BmcGpQYWtLZ1Z0WkFsZG9pako5VVJvZjJYZkpHRXJJd2tFU29MZU9lMHlyUlNESExTWFlNYXp3UEtmSndZSEY4Z1lkTGpzUlhiaGZUaTROTGFGdVQ2c0ltZWtnakFYa2Y2NjdPUDJrcHZGSkkybGotNDdkaEFHVVFz?oc=5"
   },
   {
     "id": "news-2026-12-21-57d24d8a0b",
@@ -126,6 +153,15 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3BUS2t4OTFBWjRWU1NJeW1KZTFPM3FZUnpJTzQ0UjItdkdfVW85NDlqakdtSVg5R3ZndkIwWFpMalVBeDFEQ1NweDZpRGNQelduX25aRElkWnpWSUctMUtzX01jNllCd3ZxTXBOMlQtRzVCM2FTYVM5OGU5RldybVBTdnhhVlVJSzhDUGh3cUNLNHNFeGVJY1hZc2hWRTBFR1Y3ckladjdvWTVUR1AyM2E2bzdPY1Jy0gG-AUFVX3lxTE50SnEzMzYwSTZVSGJvMVgtWE1EZnFWUW5nRkwwVkwzNWFQWVpzZVNGRFlGU3dFT0IzUFhQQU5ySnpYMFMzMlR1aXVUS0NfN3VxQUdyOURKdkZjQ0dULVpkQ0p5aW1YOTN5Q3E2eDZCS2YyTmFMb2tZUjcyOE1JNTBPOEpOOUIyd2RabDl3MjdVZ0xIbm5mdnlRTjNsNWwxajZ3elhmVXNjRFRTOG5FWGE1S3hpZVRoeUM4VFBRekE?oc=5"
   },
   {
+    "id": "news-2026-12-21-c58ae75fbc",
+    "titulo": "Crisis en el río Mapocho: Kast acude a grandes mineras y pide sanciones ejemplares contra Anglo American",
+    "bajada": "Crisis en el río Mapocho: Kast acude a grandes mineras y pide sanciones ejemplares contra Anglo American El Desconcierto",
+    "medio": "El Desconcierto",
+    "fecha": "2026-12-21",
+    "publicadoEn": "2026-12-21T13:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU0ZOeTNlVVZHeVdJb0JuSGpSLUszUFBubEQyNUZBSWZLRl9Hd2o0bTF0ZHVMb0N6c2VNSFViRXVZUk5JWnRKdEZCZ1hVaEpVNUtHWWc3OTM0SHl4M0VLLTdaSWhPR0sxMFczRTVDell5NUJGVDUwVWo1Z1gwdTZ4Z3BaNndHUkNJdVhPVzFEaTlnZGtMSE14SDlvdjctRDJsWW1PQVVpU3RJVGV2T2tuZmFsS2o0ZVJtUy1NaVFzbVBYRzF4V2RmQ0t3VEc4YXpFYkhiWUJNNXUzZ0hR?oc=5"
+  },
+  {
     "id": "news-2026-12-21-a5ac2c63d3",
     "titulo": "\"No puede quedar impune\": Kast endurece postura contra Anglo American por derrames en el río Mapocho",
     "bajada": "\"No puede quedar impune\": Kast endurece postura contra Anglo American por derrames en el río Mapocho Mega.cl",
@@ -169,15 +205,6 @@
     "fecha": "2026-12-21",
     "publicadoEn": "2026-12-21T03:40:44.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmtCT1EzY21XbkQtZ3F0NjBHN3FBcHU0RGg1MDk4eHU0VVRMZjlXTF9TY05Lb25rV0J4bHFRLW1Lb0pBRzBvRk5pTW1FUDBudVdhNThlaktuX1ZBVGtTdENvVzc1VHhrMzFSR0NHVkVqaHBQM1Nvdkl6NFRSSkxvTGN4aXJlVTNWdFlhcW0xMzZUQ19wLUNhVDdkcXVLT3Y2alpQRTU4UU43aFhMa0U5Q0gzOA?oc=5"
-  },
-  {
-    "id": "news-2026-12-21-b81abe2dd8",
-    "titulo": "Cadem: Desaprobación de José Antonio Kast alcanza un 75%",
-    "bajada": "Cadem: Desaprobación de José Antonio Kast alcanza un 75% Epicentro Chile",
-    "medio": "Epicentro Chile",
-    "fecha": "2026-12-21",
-    "publicadoEn": "2026-12-21T01:04:03.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnV2ZVMzNlBQYmVzSEI5N3EzM21ZTjhRUVJsOGM2Y295V0NweXZISE9qcEIwYmVLQXhvdHRFTWRzd2VHOXpLelZ3QWIyeVN5YVI3dWotaHlBVWswd3B2TkFkYkNXejAxV1hndWFtR3d4bTN4aXduUWJtd0Q1S1dnNnNjSlByMDc4TkN4Z0xhSXIwS0o4bFlnVkdVaWVUUQ?oc=5"
   },
   {
     "id": "news-2026-12-21-627339a5f5",
@@ -241,32 +268,5 @@
     "fecha": "2026-12-20",
     "publicadoEn": "2026-12-20T07:24:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNk9pRzd2ZkNKNXp1Zi15Rk5GVWZKeVJJTEVqVmFvcHR4MS1NUXNqTUN1cTZHRmdFOHRZT2FrU2p4MTdjNHA4S3diQTR4WndRT21RdWdlMXhhdFFIT0lRNFQyOWNKcUxnN0lFT0JpUWlNTm1PNDF4c2dHTnRiX245SG9NTTY3UXR3V2xSM1dQY2U2MXJOUVZ5QWRsMy1ETVgySnZHaGg4VjRIQkZiaXBZcUFuTUx4Z2RYY0V0MDJTSFdaeEdJd3fSAcsBQVVfeXFMUFNMTFZ6V2ZrTVJqZ2ZfVThBamxiMkxnM1pFRGJqLUZrZFJvMFN2TktuMGstZ2JoTW55NV9MMG5MRmdhNy1nSV9ZaFVZYTl1VUZjOUlKdkJlNzV5QzZFbnpsUjlLRWtrMDVoRzRFWkRuVmM3M1pfMl9jOGJoQ2xoSXVlTTkyaFJvbkxRd2ZNaW1LVFdzOEk4NWdlR2xmZHdla0x2MDRwUVZuTmxWTXpqSjExNWRDWXhIUWlJdlh1R19BbXVrTVZCQS01Qmc?oc=5"
-  },
-  {
-    "id": "news-2026-12-20-ca43480ccf",
-    "titulo": "Siete palabras claves para entender el primer año del gobierno de José Antonio Kast",
-    "bajada": "Siete palabras claves para entender el primer año del gobierno de José Antonio Kast El Mostrador",
-    "medio": "El Mostrador",
-    "fecha": "2026-12-20",
-    "publicadoEn": "2026-12-20T03:50:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONXNjM1R2MzRRT01heU9Ibk1tOFBjWEtrUWd6UDVqVmd2emZpRlViTW8wSDBpdkdyTVlrWVlZdU40c3YydkMxT3hGdmdsSUQwMEg4dzJfQW5JQ1lhV2JTRGpqalZtVzMzNVRwTURQM01fNk1nT3phNURVZVdFTGhmRmd1dHJ0SVZHY0Y0elhlTkdYWjhWbTFTYzNDQjdTWGZwN3V0bTZjTXJENFZDT2h2SFhQcWVFdE9zTzJQQzNLa0NQWHNMRDYwLTVDbm1COG5JaC1JcWtMR0FKRFZUVU5fZ1VR?oc=5"
-  },
-  {
-    "id": "news-2026-12-19-db82ba09bd",
-    "titulo": "Kast cede en su diseño original y aumenta presencia de Chile Vamos en su gabinete",
-    "bajada": "Kast cede en su diseño original y aumenta presencia de Chile Vamos en su gabinete La Tercera",
-    "medio": "La Tercera",
-    "fecha": "2026-12-19",
-    "publicadoEn": "2026-12-19T09:00:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzBjbks5MWlJdHI0TWdrY0hHRkNLUmUxdndaMDBtWXJrY2kxVmZnNkkyY0dGS2tlcGUxWjB1RTRfLTFWWmNyYTVBdDhtWXVMMzRKdWhXcm8xRlJRTHlDTkVFQ3JvWmhhTEpDZHBuc0pfLWFoam1Bc2R6OTd1NklZa3paN3NnVURaOVFvWkZmZ1A1MnV6M053elFHUVpXb2xKSWRYWElad1dDZVA4Uy1yRDJnRElRdWprdUNtWE93TkZLY3PSAeQBQVVfeXFMT2xsOVdTVnNNX0RlbmZqc1pZaTNpTFotMUNGTmJLN3RDWjA5aWJQUWU0RkhMbW0zSTBXeTQ3YjZaY0EyMlFQREV4UlIybzJLUUMxemYxOHZRdjJqczhTMXAxZ0JaaXhFb0ptYjBPZ1YzNDE5NDJ4MEpQbDdfeUVLOVp2ZVRYYjdkZjJ2UXlheGN5amhTUnVrSFN6QWVsRUVBR2JhMDBMazhldFFobDNXWF9rMEF0YWVseGM1N1JlN3VrUHpHUE9jNHBtWGVNb1VfZFRlcDE0NUpqRk5zU0tTQWQ2RE1D?oc=5"
-  },
-  {
-    "id": "news-2026-12-18-8afb1aecca",
-    "titulo": "Cambio de gabinete: ¿Quiénes son los nuevos ministros que asumen en el Gobierno de José Antonio Kast?",
-    "bajada": "Cambio de gabinete: ¿Quiénes son los nuevos ministros que asumen en el Gobierno de José Antonio Kast? Sabes.cl",
-    "medio": "Sabes.cl",
-    "fecha": "2026-12-18",
-    "publicadoEn": "2026-12-18T21:11:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2xGbVlmYWdUcHJ3MGhfVWNPR2lvNFZQZ2lwM3B1bDFqM1d1MUxBX2k3NEw0cHpzelFyZXZwOXJHamg1Nnp6SUttZ2ZJbFQ2RDlQWC01VFJWcVJ4X3NLWEowbmxFMDY4TDVLcFJ0VEJtcU9oREl2LW4yWUJTbHc0MC02ekhfYUtkSlZpejJZSHNRdjhVZUVsSWI1WkpxY1dEY3cyd0FvMm53Y09jdUxlRnkxVmNqMVhwREtORzhMVlJCZGhJRHc?oc=5"
   }
 ]
