@@ -275,53 +275,6 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
-    "id": "news-2026-12-30-f8a65f882e__dicho-bencinas-impuestos",
-    "noticia": {
-      "id": "news-2026-12-30-f8a65f882e",
-      "titulo": "Gremios de camioneros envían carta a Kast acusando \"falta de voluntad\" para cumplir acuerdos que pusieron fin al paro en noviembre",
-      "bajada": "En una misiva firmada por los líderes de la Confederación Nacional de Dueños de Camiones y la Confederación Nacional de Transportes de Carga, los transportistas alegan un estancamiento en las mesas de trabajos para avanzar en seguridad, precio de combustibles y construcción de áreas de descanso en rutas. The post Gremios de camioneros envían carta a Kast acusando \"falta de voluntad\" para cumplir acuerdos que pusieron",
-      "medio": "The Clinic",
-      "fecha": "2026-12-30",
-      "publicadoEn": "2026-12-30T00:25:48.000Z",
-      "url": "https://www.theclinic.cl/2026/12/29/gremios-de-camioneros-envian-carta-a-kast-acusando-falta-de-voluntad-para-cumplir-acuerdos-que-pusieron-fin-al-paro-en-noviembre/"
-    },
-    "dicho": {
-      "id": "dicho-bencinas-impuestos",
-      "fecha": "2022-06-14",
-      "rol": "Ex Candidato Presidencial",
-      "tipoMedio": "tweet",
-      "usuarioTweet": "@joseantoniokast",
-      "cita": "La gente no aguanta más el alza brutal de las bencinas y el costo de la vida. El Gobierno tiene el deber de actuar, rebajar el impuesto específico y aliviar a las familias trabajadoras.",
-      "fuenteUrl": "https://x.com/joseantoniokast",
-      "categoria": "impuestos",
-      "postura": "exige",
-      "conceptosClave": [
-        "bencina",
-        "combustible",
-        "alza",
-        "impuesto",
-        "camioneros",
-        "paro",
-        "transporte",
-        "diesel",
-        "precio",
-        "bencinazo"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Promesa incumplida",
-    "evidenciasLexicas": [
-      "camioneros",
-      "combustible",
-      "paro",
-      "transporte",
-      "precio"
-    ],
-    "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (camioneros, combustible, paro, transporte, precio). El titular/bajada registra indicadores de ejecución contraria o conflicto (paro) frente a la postura original de \"exige\" emitida el 2022-06-14.",
-    "generadoEn": "2026-12-30",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
     "id": "news-2026-11-03-cccad19203__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-11-03-cccad19203",
@@ -543,6 +496,52 @@
       "pederasta"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2026-12-30",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-10-24-0a079f4a24__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-24-0a079f4a24",
+      "titulo": "El Gobierno de Kast rebaja las condenas de 56 pederastas y desata una crisis con la Justicia",
+      "bajada": "El Gobierno de Kast rebaja las condenas de 56 pederastas y desata una crisis con la Justicia La Vanguardia",
+      "medio": "La Vanguardia",
+      "fecha": "2026-10-24",
+      "publicadoEn": "2026-10-24T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnpWa1N5bG9yRG44d3R1a1d0SjdaQWUydnZLVTcteHlGX3diRjVSb1k1ZGlZZWxfRWM0X29LaXZmM3UzNEZBQWU2UGJfNmxSejEwS0VfbGxEMnU3TlJxZ3A3ZTlQRG14YjdCVklNUzY2RWJRZ2FRMHJxeDZRczlvazVGX0FCcmZPemtIdGNfUWwzSVpFdlItdWZsSFM1dDRLSmF0bFlqNmlnOTBMRXpZNm54YTBVYTE1MU1IWlVIYXBYZEtsel9qdkFHS2PSAdIBQVVfeXFMTmE0NlkxWmNNLXNuVXdwLWV5bXF2Ynd1clVkX1JpcjExc0xKckoyc1d3UWVGRDh5ZXBib2FiSDI4Qi1FX2VhQjZ6MVEtWk96c0h0eU9henZHVWFNcFgwcWpWeGlmZjl3U2d1SmFXZHU1RUZWZkNSeEhxM3l0NkppeXA0VTBteTVVNFhaYjFLREliUVdJMWlSeGF5SUdXYVpuYnJSdlF0TXVlbWtDSF9ObUVJT1FiNWlBUU5nZFNTcFpuUm5BeTYtX0VfQ3BUd3k4SzZn?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "condena",
+      "pederasta",
+      "justicia"
+    ],
+    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, condena, pederasta, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
     "generadoEn": "2026-12-30",
     "metodoAnalisis": "motor-determinista"
   }
