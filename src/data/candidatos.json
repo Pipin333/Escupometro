@@ -43,7 +43,7 @@
       "justicia"
     ],
     "explicacionMotor": "Coincidencia temática en 5 concepto(s) clave (rebaja, condena, pena, abusador, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -88,7 +88,7 @@
       "pederasta"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, pese) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -135,7 +135,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (gira, europa, xi, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -181,7 +181,7 @@
       "presidente"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, europa, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (viaja, medio) frente a la postura original de \"condena\" emitida el 2023-07-18.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -227,7 +227,7 @@
       "rabat"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, pena, pederasta, rabat). El titular/bajada registra indicadores de ejecución contraria o conflicto (mantiene, rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -271,7 +271,53 @@
       "condena"
     ],
     "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (rebaja, condena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja, medio) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
+    "id": "news-2026-11-12-c8a2ad0691__dicho-giras-extranjero",
+    "noticia": {
+      "id": "news-2026-11-12-c8a2ad0691",
+      "titulo": "Pese a las presiones: Presidente Kast iniciará gira a Asia este viernes",
+      "bajada": "Pese a las presiones: Presidente Kast iniciará gira a Asia este viernes Universidad de Chile",
+      "medio": "Universidad de Chile",
+      "fecha": "2026-11-12",
+      "publicadoEn": "2026-11-12T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkdtVlB4bWVPRHRQSWVJa2JBZ1RuX2J2YVVDV0hleDUzbGNTVjVTQTd6MXdYdzJBSTJXcnk2RFZkWWN1ZUNmOHZZSVRRYzRWNHI2RWdhN01BR0trdy1lZ1VSZmVqU29oemlYM0djZ0xxT0NHS3k1eV9iNEtsc0pEMDJPUEhsdEFmTzJuYTJYODN0Tll5Zk4zXzJmOXczY1dQRG5RX0U2NGxMQQ?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-giras-extranjero",
+      "fecha": "2023-07-18",
+      "rol": "Líder de la Oposición",
+      "tipoMedio": "tweet",
+      "usuarioTweet": "@joseantoniokast",
+      "cita": "Mientras Chile sufre una crisis grave de seguridad y escándalos internos, el Presidente no puede seguir en giras de estudio por Europa. Su obligación es quedarse en La Moneda ordenando la casa.",
+      "fuenteUrl": "https://x.com/joseantoniokast",
+      "categoria": "gasto-publico",
+      "postura": "condena",
+      "conceptosClave": [
+        "gira",
+        "viaje",
+        "europa",
+        "asia",
+        "china",
+        "vietnam",
+        "extranjero",
+        "crisis",
+        "moneda",
+        "presidente",
+        "paro"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Bumerán retórico",
+    "evidenciasLexicas": [
+      "gira",
+      "asia",
+      "presidente"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (gira, asia, presidente). El titular/bajada registra indicadores de ejecución contraria o conflicto (pese) frente a la postura original de \"condena\" emitida el 2023-07-18.",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -316,7 +362,7 @@
       "abusador"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, abusador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -361,7 +407,7 @@
       "pederasta"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -406,7 +452,7 @@
       "violador"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, violador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -451,7 +497,7 @@
       "pena"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pena). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   },
   {
@@ -496,53 +542,7 @@
       "pederasta"
     ],
     "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, condena, pederasta). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-10-24-0a079f4a24__dicho-indulto-abusadores",
-    "noticia": {
-      "id": "news-2026-10-24-0a079f4a24",
-      "titulo": "El Gobierno de Kast rebaja las condenas de 56 pederastas y desata una crisis con la Justicia",
-      "bajada": "El Gobierno de Kast rebaja las condenas de 56 pederastas y desata una crisis con la Justicia La Vanguardia",
-      "medio": "La Vanguardia",
-      "fecha": "2026-10-24",
-      "publicadoEn": "2026-10-24T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdnpWa1N5bG9yRG44d3R1a1d0SjdaQWUydnZLVTcteHlGX3diRjVSb1k1ZGlZZWxfRWM0X29LaXZmM3UzNEZBQWU2UGJfNmxSejEwS0VfbGxEMnU3TlJxZ3A3ZTlQRG14YjdCVklNUzY2RWJRZ2FRMHJxeDZRczlvazVGX0FCcmZPemtIdGNfUWwzSVpFdlItdWZsSFM1dDRLSmF0bFlqNmlnOTBMRXpZNm54YTBVYTE1MU1IWlVIYXBYZEtsel9qdkFHS2PSAdIBQVVfeXFMTmE0NlkxWmNNLXNuVXdwLWV5bXF2Ynd1clVkX1JpcjExc0xKckoyc1d3UWVGRDh5ZXBib2FiSDI4Qi1FX2VhQjZ6MVEtWk96c0h0eU9henZHVWFNcFgwcWpWeGlmZjl3U2d1SmFXZHU1RUZWZkNSeEhxM3l0NkppeXA0VTBteTVVNFhaYjFLREliUVdJMWlSeGF5SUdXYVpuYnJSdlF0TXVlbWtDSF9ObUVJT1FiNWlBUU5nZFNTcFpuUm5BeTYtX0VfQ3BUd3k4SzZn?oc=5"
-    },
-    "dicho": {
-      "id": "dicho-indulto-abusadores",
-      "fecha": "2025-12-10",
-      "rol": "Candidato Presidencial (Debate ANATEL)",
-      "tipoMedio": "debate",
-      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
-      "fuenteUrl": "https://www.anatel.cl",
-      "categoria": "seguridad",
-      "postura": "prohibe",
-      "conceptosClave": [
-        "indulto",
-        "rebaja",
-        "condena",
-        "pena",
-        "abusador",
-        "pederasta",
-        "violador",
-        "justicia",
-        "rabat",
-        "reos",
-        "carcel"
-      ]
-    },
-    "scoreContradiccion": 84,
-    "tipoChoque": "Inversión de postura",
-    "evidenciasLexicas": [
-      "rebaja",
-      "condena",
-      "pederasta",
-      "justicia"
-    ],
-    "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, condena, pederasta, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2026-12-30",
+    "generadoEn": "2026-12-31",
     "metodoAnalisis": "motor-determinista"
   }
 ]
