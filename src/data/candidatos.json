@@ -365,6 +365,51 @@
     "metodoAnalisis": "motor-determinista"
   },
   {
+    "id": "news-2026-10-28-793148457e__dicho-indulto-abusadores",
+    "noticia": {
+      "id": "news-2026-10-28-793148457e",
+      "titulo": "Polémica en Chile por la rebaja de penas a violadores: Kast presentó un proyecto para modificar la ley",
+      "bajada": "Polémica en Chile por la rebaja de penas a violadores: Kast presentó un proyecto para modificar la ley Clarin.com",
+      "medio": "Clarin.com",
+      "fecha": "2026-10-28",
+      "publicadoEn": "2026-10-28T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM1dRNGZVZlRjUmI4V0p4V2VMcUJRT3BEQ2dxMmIzX2U5ZXQ4TXNTTTBoSkVYcUlyc2w5UDU0NFQxSzFSN21oM0VTUEhOTk1XX0RzRkEzaE9LY2h5S2ttc1d2QS1JT0t3a1kxbV9oVURtbGdiQ0EtaFRkUTVyNnBVMmNXcFlXZGMwUWIxMzVsbTQ4bTYtNk9RdXhZb0RGWTFsTVhaMlZMX3dfVUdVcTVMb3FVenpCcDlTeHU0U3NBbw?oc=5"
+    },
+    "dicho": {
+      "id": "dicho-indulto-abusadores",
+      "fecha": "2025-12-10",
+      "rol": "Candidato Presidencial (Debate ANATEL)",
+      "tipoMedio": "debate",
+      "cita": "Jamás indultaría a un abusador de niños. Jamás. Se les acabó la fiesta a los delincuentes y a quienes atentan contra la infancia.",
+      "fuenteUrl": "https://www.anatel.cl",
+      "categoria": "seguridad",
+      "postura": "prohibe",
+      "conceptosClave": [
+        "indulto",
+        "rebaja",
+        "condena",
+        "pena",
+        "abusador",
+        "pederasta",
+        "violador",
+        "justicia",
+        "rabat",
+        "reos",
+        "carcel"
+      ]
+    },
+    "scoreContradiccion": 84,
+    "tipoChoque": "Inversión de postura",
+    "evidenciasLexicas": [
+      "rebaja",
+      "pena",
+      "violador"
+    ],
+    "explicacionMotor": "Coincidencia temática en 3 concepto(s) clave (rebaja, pena, violador). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
+    "generadoEn": "2027-01-01",
+    "metodoAnalisis": "motor-determinista"
+  },
+  {
     "id": "news-2026-10-27-a1d6b4540a__dicho-indulto-abusadores",
     "noticia": {
       "id": "news-2026-10-27-a1d6b4540a",
@@ -497,49 +542,6 @@
       "justicia"
     ],
     "explicacionMotor": "Coincidencia temática en 4 concepto(s) clave (rebaja, condena, pederasta, justicia). El titular/bajada registra indicadores de ejecución contraria o conflicto (rebaja) frente a la postura original de \"prohibe\" emitida el 2025-12-10.",
-    "generadoEn": "2027-01-01",
-    "metodoAnalisis": "motor-determinista"
-  },
-  {
-    "id": "news-2026-12-31-3cc15070b6__dicho-cargos-preparados-sedini",
-    "noticia": {
-      "id": "news-2026-12-31-3cc15070b6",
-      "titulo": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
-      "bajada": "Ya son al menos 66 las autoridades, entre delegados, seremis y ministros, que dejaron su cargo este 2026, el primer año de José Antonio Kast en La Moneda. The post Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo appeared first on The Clinic .",
-      "medio": "The Clinic",
-      "fecha": "2026-12-31",
-      "publicadoEn": "2026-12-31T21:35:27.000Z",
-      "url": "https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/"
-    },
-    "dicho": {
-      "id": "dicho-cargos-preparados-sedini",
-      "fecha": "2024-06-15",
-      "rol": "Panelista en Sin Filtros / Cuadro Republicano",
-      "tipoMedio": "prensa",
-      "cita": "El primer y mayor acto de corrupción que un ser humano comete es aceptar un cargo para el cual no está preparado.",
-      "fuenteUrl": "https://www.ellibero.cl",
-      "categoria": "nepotismo",
-      "postura": "condena",
-      "conceptosClave": [
-        "cargo",
-        "corrupcion",
-        "preparado",
-        "vocera",
-        "segegob",
-        "renuncia",
-        "sedini",
-        "gabinete",
-        "ministra",
-        "inexperiencia"
-      ]
-    },
-    "scoreContradiccion": 78,
-    "tipoChoque": "Bumerán retórico",
-    "evidenciasLexicas": [
-      "cargo",
-      "renuncia"
-    ],
-    "explicacionMotor": "Coincidencia temática en 2 concepto(s) clave (cargo, renuncia). El titular/bajada registra indicadores de ejecución contraria o conflicto (renuncia) frente a la postura original de \"condena\" emitida el 2024-06-15.",
     "generadoEn": "2027-01-01",
     "metodoAnalisis": "motor-determinista"
   }
